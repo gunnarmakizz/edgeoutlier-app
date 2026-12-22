@@ -294,6 +294,31 @@
         </div>
       </div>
 
+      <!-- Live Cloud Slate (Auto-Updated from GitHub Cloud) -->
+      <div id="liveCloudSlateCard" class="surface-card overflow-hidden">
+        <div class="px-4 py-3 border-b border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-bold text-sm sm:text-base flex items-center gap-2">
+              Live Cloud Slate
+              <span id="cloudSlateCountBadge" class="text-xs font-semibold px-2 py-0.5 rounded-full" style="background:color-mix(in srgb,var(--success) 14%,transparent);color:var(--success);">Auto-Synced</span>
+            </h2>
+            <p id="cloudSlateMeta" class="text-xs text-[var(--muted-foreground)] mt-0.5">Real NFL, NBA &amp; NHL schedules, scores &amp; best available sportsbook moneylines from GitHub Cloud.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="inline-flex rounded-md border border-[var(--border)] overflow-hidden bg-[var(--background)]" id="cloudLeagueBar">
+              <button data-clg="ALL" type="button" class="clg-pill px-2.5 py-1 text-xs font-semibold">All</button>
+              <button data-clg="NFL" type="button" class="clg-pill px-2.5 py-1 text-xs font-semibold border-l border-[var(--border)]">NFL</button>
+              <button data-clg="NBA" type="button" class="clg-pill px-2.5 py-1 text-xs font-semibold border-l border-[var(--border)]">NBA</button>
+              <button data-clg="NHL" type="button" class="clg-pill px-2.5 py-1 text-xs font-semibold border-l border-[var(--border)]">NHL</button>
+            </div>
+            <button id="cloudSlateRefreshBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] text-xs font-semibold hover:border-[var(--primary)] transition">↻ Refresh</button>
+          </div>
+        </div>
+        <div id="cloudSlateBody" class="p-4 space-y-5">
+          <div class="text-xs text-[var(--muted-foreground)]">Loading live cloud slate…</div>
+        </div>
+      </div>
+
       <!-- Browse by League -->
       <div class="space-y-3">
         <div class="flex items-center justify-between">
@@ -672,7 +697,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.3.1 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.4.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -746,7 +771,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.3.1</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.4.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -2977,6 +3002,117 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     // Settings, Backup Export/Import, Clear Data & Age Gate
     let clearConfirmArmed = false, clearConfirmTimer = null;
     const DEFAULT_CLOUD_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/live-data.json';
+    const CLOUD_CACHE_KEY = 'edgeoutlier_cloud_cache_v1';
+    let cloudLeagueFilter = 'ALL';
+    let cloudSnapshot = null;
+    try {
+      const cached = localStorage.getItem(CLOUD_CACHE_KEY);
+      if (cached) cloudSnapshot = JSON.parse(cached);
+    } catch (e) {}
+    function fmtAmerOdds(n) {
+      if (typeof n !== 'number' || !Number.isFinite(n)) return '—';
+      return n > 0 ? `+${n}` : String(n);
+    }
+    function bestMoneylineFor(books, teamName) {
+      if (!books || !teamName) return null;
+      let best = null;
+      for (const [key, b] of Object.entries(books)) {
+        const price = b && b.h2h && b.h2h[teamName];
+        if (typeof price !== 'number' || !Number.isFinite(price)) continue;
+        if (!best || price > best.price) {
+          best = { price, book: (b.title || key).replace(/\s*\(US\)\s*/i, '') };
+        }
+      }
+      return best;
+    }
+    function fmtCloudTime(iso) {
+      if (!iso) return 'TBD';
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return 'TBD';
+      return d.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    }
+    function renderLiveCloudSlate() {
+      const body = $('cloudSlateBody');
+      const badge = $('cloudSlateCountBadge');
+      const meta = $('cloudSlateMeta');
+      if (!body) return;
+
+      document.querySelectorAll('.clg-pill').forEach(btn => {
+        const active = btn.dataset.clg === cloudLeagueFilter;
+        btn.style.background = active ? 'var(--primary)' : 'transparent';
+        btn.style.color = active ? 'var(--primary-foreground)' : 'var(--foreground)';
+      });
+
+      const games = cloudSnapshot && Array.isArray(cloudSnapshot.games) ? cloudSnapshot.games : [];
+      if (!games.length) {
+        if (badge) badge.textContent = 'Syncing…';
+        body.innerHTML = `<div class="text-xs text-[var(--muted-foreground)]">Tap <strong>↻ Refresh</strong> to load live NFL, NBA &amp; NHL schedules and moneylines from GitHub Cloud.</div>`;
+        return;
+      }
+
+      if (badge) badge.textContent = `${games.length} Games · Live Cloud`;
+      if (meta) {
+        const updated = cloudSnapshot.updatedAt ? new Date(cloudSnapshot.updatedAt).toLocaleString() : 'just now';
+        const rem = cloudSnapshot.quota && cloudSnapshot.quota.remaining != null ? ` · ${cloudSnapshot.quota.remaining} API credits left` : '';
+        meta.textContent = `Updated ${updated}${rem} · Best available US moneyline shown in green`;
+      }
+
+      const leagues = cloudLeagueFilter === 'ALL' ? ['NFL', 'NBA', 'NHL'] : [cloudLeagueFilter];
+      const sections = leagues.map(lg => {
+        const lgGames = games.filter(g => g.sport === lg);
+        if (!lgGames.length) return '';
+        const lgColor = (LEAGUES[lg] && LEAGUES[lg].color) || 'var(--primary)';
+        const cards = lgGames.slice(0, 12).map(g => {
+          const awayBest = bestMoneylineFor(g.books, g.awayTeam);
+          const homeBest = bestMoneylineFor(g.books, g.homeTeam);
+          const scores = Array.isArray(g.scores) ? g.scores : null;
+          const aScoreObj = scores && scores.find(s => s.name === g.awayTeam);
+          const hScoreObj = scores && scores.find(s => s.name === g.homeTeam);
+          const hasScores = aScoreObj && hScoreObj && aScoreObj.score != null && hScoreObj.score != null;
+          const statusLabel = g.completed ? 'FINAL' : (hasScores ? 'LIVE' : fmtCloudTime(g.commenceTime));
+          const statusStyle = g.completed
+            ? 'color:var(--muted-foreground);'
+            : hasScores
+              ? 'color:var(--success);font-weight:700;'
+              : 'color:var(--muted-foreground);';
+          return `<div class="rounded-lg border border-[var(--card-border)] p-3 flex flex-col gap-2" style="background:color-mix(in srgb,var(--content) 35%,transparent);">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-bold" style="color:${lgColor};">${lg}</span>
+              <span class="tabular-nums" style="${statusStyle}">${hasScores && !g.completed ? '● ' : ''}${esc(statusLabel)}</span>
+            </div>
+            <div class="space-y-1.5 text-xs sm:text-sm">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold truncate">${esc(g.awayTeam)}</span>
+                <span class="flex items-center gap-2 shrink-0 tabular-nums">
+                  ${hasScores ? `<strong class="text-sm">${esc(String(aScoreObj.score))}</strong>` : ''}
+                  ${awayBest ? `<span class="text-xs font-bold px-1.5 py-0.5 rounded" style="background:color-mix(in srgb,var(--success) 13%,transparent);color:var(--success);">${fmtAmerOdds(awayBest.price)} · ${esc(awayBest.book)}</span>` : `<span class="text-xs text-[var(--muted-foreground)]">—</span>`}
+                </span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold truncate">${esc(g.homeTeam)}</span>
+                <span class="flex items-center gap-2 shrink-0 tabular-nums">
+                  ${hasScores ? `<strong class="text-sm">${esc(String(hScoreObj.score))}</strong>` : ''}
+                  ${homeBest ? `<span class="text-xs font-bold px-1.5 py-0.5 rounded" style="background:color-mix(in srgb,var(--success) 13%,transparent);color:var(--success);">${fmtAmerOdds(homeBest.price)} · ${esc(homeBest.book)}</span>` : `<span class="text-xs text-[var(--muted-foreground)]">—</span>`}
+                </span>
+              </div>
+            </div>
+          </div>`;
+        }).join('');
+        const extra = lgGames.length > 12 ? `<div class="text-xs text-[var(--muted-foreground)]">Showing next 12 of ${lgGames.length} ${lg} games.</div>` : '';
+        return `<div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full" style="background:${lgColor};"></span>
+              <h3 class="font-bold text-xs uppercase tracking-wider">${lg} (${lgGames.length})</h3>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">${cards}</div>
+          ${extra}
+        </div>`;
+      }).filter(Boolean).join('');
+
+      body.innerHTML = sections || `<div class="text-xs text-[var(--muted-foreground)]">No games in this league filter.</div>`;
+    }
     function normalizeFeedUrl(raw) {
       const s = String(raw || '').trim().replace(/\/+$/, '');
       if (!s) return '';
@@ -3017,6 +3153,8 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         const resp = await fetch(`${DEFAULT_CLOUD_FEED}?t=${cacheBust}`, { headers: { Accept: 'application/json' } });
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const snap = await resp.json();
+        cloudSnapshot = snap;
+        try { localStorage.setItem(CLOUD_CACHE_KEY, JSON.stringify(snap)); } catch (e) {}
         const games = Array.isArray(snap && snap.games) ? snap.games : [];
         let updated = 0;
         for (const ev of games) {
@@ -3027,10 +3165,12 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         const rem = snap && snap.quota && snap.quota.remaining != null ? ` · ${snap.quota.remaining} API credits left` : '';
         const stamp = new Date(state.lastLiveSyncAt).toLocaleString();
         setLiveFeedStatus(`Cloud feed ready · ${games.length} games${rem} (${stamp})`, 'ok');
+        renderLiveCloudSlate();
         if (updated > 0) switchView(state.view);
         if (!silent) toast(`Cloud synced (${games.length} games loaded)`);
         return true;
       } catch (err) {
+        renderLiveCloudSlate();
         if (!silent) {
           setLiveFeedStatus(`Offline fallback: ${err.message || err}`, 'err');
           toast('Cloud unreachable — using local data');
@@ -3267,16 +3407,25 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
 
     setInterval(() => { if (state.autoLive) tickLiveQuotes(); }, 15000);
 
+    document.querySelectorAll('.clg-pill').forEach(btn => btn.onclick = () => {
+      cloudLeagueFilter = btn.dataset.clg || 'ALL';
+      renderLiveCloudSlate();
+    });
+    if ($('cloudSlateRefreshBtn')) {
+      $('cloudSlateRefreshBtn').onclick = () => syncCloudFeedSnapshot(false);
+    }
+
     applyThemeMode();
     $('slipBadge').textContent = state.slip.length;
     updateSlipHeaderTabs();
     updateTimestampUI();
     renderTicker();
+    renderLiveCloudSlate();
     switchView('leagues');
     if (!state.ageVerified) {
       $('ageGateBackdrop').classList.remove('opacity-0', 'pointer-events-none');
     }
-    if (!state.liveFeedUrl) syncCloudFeedSnapshot(true);
+    syncCloudFeedSnapshot(true);
     if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
   })();
   </script>
