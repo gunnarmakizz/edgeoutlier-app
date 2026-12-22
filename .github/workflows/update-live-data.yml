@@ -1,0 +1,40 @@
+name: Update Live Sports Data
+
+on:
+  schedule:
+    # Twice daily (8:00 AM PT & 4:00 PM PT) => ~360 credits/month (under 500 free limit)
+    - cron: '0 16 * * *'
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch NFL, NBA, and NHL scores & odds
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: node scripts/fetch-live-data.mjs
+
+      - name: Commit updated live-data.json
+        run: |
+          if git diff --quiet data/live-data.json; then
+            echo "No changes to live-data.json"
+            exit 0
+          fi
+          git config user.name "EdgeOutlier Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/live-data.json
+          git commit -m "chore: auto-update live sports data"
+          git push
