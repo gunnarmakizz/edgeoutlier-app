@@ -7,7 +7,9 @@
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     :root{--background:#f7f8fa;--foreground:#111827;--card:#fff;--content:#eef0f4;--border:#d5d9e0;--card-border:#e2e5ea;--primary:#2563eb;--primary-foreground:#fff;--muted-foreground:#5b6472;--link:#1d4ed8;--accent:#e2e8f0;--success:#15803d;--warning:#b45309;--error:#dc2626;--chart-1:#2563eb;--chart-2:#16a34a;--chart-3:#d97706;--chart-4:#9333ea;--chart-5:#dc2626;}
-    @media (prefers-color-scheme:dark){:root{--background:#0b0f17;--foreground:#e5e7eb;--card:#121826;--content:#1b2333;--border:#2c3649;--card-border:#232c3d;--primary:#3b82f6;--muted-foreground:#98a2b3;--link:#93c5fd;--accent:#2a3447;--success:#4ade80;--warning:#fbbf24;--error:#f87171;}}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--background:#0b0f17;--foreground:#e5e7eb;--card:#121826;--content:#1b2333;--border:#2c3649;--card-border:#232c3d;--primary:#3b82f6;--muted-foreground:#98a2b3;--link:#93c5fd;--accent:#2a3447;--success:#4ade80;--warning:#fbbf24;--error:#f87171;}}
+    :root[data-theme="dark"]{--background:#0b0f17;--foreground:#e5e7eb;--card:#121826;--content:#1b2333;--border:#2c3649;--card-border:#232c3d;--primary:#3b82f6;--muted-foreground:#98a2b3;--link:#93c5fd;--accent:#2a3447;--success:#4ade80;--warning:#fbbf24;--error:#f87171;}
+    :root[data-theme="light"]{--background:#f7f8fa;--foreground:#111827;--card:#fff;--content:#eef0f4;--border:#d5d9e0;--card-border:#e2e5ea;--primary:#2563eb;--primary-foreground:#fff;--muted-foreground:#5b6472;--link:#1d4ed8;--accent:#e2e8f0;--success:#15803d;--warning:#b45309;--error:#dc2626;}
 * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; }
     body {
@@ -179,6 +181,9 @@
           </button>
           <button id="openFavModalBtn" type="button" title="Choose your favorite teams" class="px-2.5 py-1.5 rounded-md border border-[var(--border)] text-xs font-semibold hover:border-[var(--primary)] transition whitespace-nowrap">
             <span style="color: var(--warning);">★</span> <span class="hidden sm:inline">My Teams</span> <span id="favCountBadge" class="tabular-nums text-[var(--muted-foreground)]">0</span>
+          </button>
+          <button id="openSettingsBtn" type="button" title="Settings, Backup &amp; Privacy" aria-label="Settings and About" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
           </button>
           <button id="openSlipBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold transition" style="background: var(--primary); color: var(--primary-foreground);">
             <span>Slip</span>
@@ -631,8 +636,12 @@
     </section>
 
     <footer class="pt-4 pb-6 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
-      <span>Real 2026–27 rosters, Dec 20–21, 2026 scoreboard &amp; <strong>source-verified historical trends</strong>. Live odds ticks &amp; 20-game arrays are modeled in-browser.</span>
-      <span>Gamble responsibly (1-800-GAMBLER).</span>
+      <span>Informational sports research only · no real-money wagering. <strong>1-800-GAMBLER</strong></span>
+      <div class="flex items-center gap-3">
+        <a href="https://github.com/gunnarmakizz/edgeoutlier-app/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--foreground)] underline">Privacy</a>
+        <a href="https://github.com/gunnarmakizz/edgeoutlier-app/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--foreground)] underline">Terms</a>
+        <button id="footerSettingsBtn" type="button" class="hover:text-[var(--foreground)] underline">Settings &amp; About</button>
+      </div>
     </footer>
   </main>
 
@@ -642,7 +651,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Choose Your Favorite Teams</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Select any teams below — saved automatically in your browser</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Select any teams below — saved automatically on your device</p>
         </div>
         <button id="closeFavModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]">✕</button>
       </div>
@@ -654,6 +663,86 @@
           <button id="doneFavModalBtn" type="button" class="px-4 py-1.5 rounded-md font-semibold" style="background: var(--primary); color: var(--primary-foreground);">Done</button>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Settings, Backup & Compliance Modal -->
+  <div id="settingsBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/50 opacity-0 pointer-events-none flex items-center justify-center p-4">
+    <div id="settingsModal" class="surface-card w-full max-w-lg max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
+        <div>
+          <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.1.0 · com.edgeoutlier.app</p>
+        </div>
+        <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
+      </div>
+      <div class="p-4 overflow-y-auto space-y-4 text-xs">
+        <!-- Appearance -->
+        <div class="space-y-2">
+          <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Appearance</div>
+          <div class="grid grid-cols-3 gap-2" id="themeModeGroup">
+            <button type="button" data-theme-opt="system" class="theme-opt-btn py-2 rounded-lg border font-semibold transition">System</button>
+            <button type="button" data-theme-opt="light" class="theme-opt-btn py-2 rounded-lg border font-semibold transition">Light</button>
+            <button type="button" data-theme-opt="dark" class="theme-opt-btn py-2 rounded-lg border font-semibold transition">Dark</button>
+          </div>
+        </div>
+
+        <!-- Local Data Backup -->
+        <div class="space-y-2 pt-3 border-t border-[var(--card-border)]">
+          <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Backup &amp; Export (Local Only)</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">Your favorite teams, active slip, bankroll settings, and tracked bets stay on this device. Export a copy anytime before switching phones.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <button id="exportJsonBtn" type="button" class="py-2 px-3 rounded-lg border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Export JSON Backup</button>
+            <button id="exportCsvBtn" type="button" class="py-2 px-3 rounded-lg border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Export Ledger CSV</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <input id="importJsonInput" type="file" accept=".json,application/json" class="hidden" />
+            <button id="importJsonBtn" type="button" class="w-full py-2 px-3 rounded-lg border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Import JSON Backup</button>
+          </div>
+        </div>
+
+        <!-- Clear Data -->
+        <div class="space-y-2 pt-3 border-t border-[var(--card-border)]">
+          <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Reset Device Data</div>
+          <button id="clearAllDataBtn" type="button" class="w-full py-2 px-3 rounded-lg border font-semibold transition" style="border-color:color-mix(in srgb,var(--error) 45%,var(--border));color:var(--error);">Clear All Saved Data</button>
+        </div>
+
+        <!-- Legal & Responsible Gaming -->
+        <div class="space-y-2 pt-3 border-t border-[var(--card-border)]">
+          <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Legal &amp; Responsible Gaming</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">EdgeOutlier is an informational sports analytics and research app. It does <strong>not</strong> accept wagers, handle deposits, or guarantee betting outcomes. Must be 21+ (or legal age in your jurisdiction) to use for sports-betting research.</p>
+          <p class="text-[var(--foreground)] font-semibold">Problem gambling support: <a href="https://www.ncpgambling.org/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] underline">1-800-GAMBLER · NCPG ↗</a></p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="https://github.com/gunnarmakizz/edgeoutlier-app/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Privacy Policy ↗</a>
+            <a href="https://github.com/gunnarmakizz/edgeoutlier-app/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Terms of Use ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="px-4 py-3 border-t border-[var(--border)] flex justify-end">
+        <button id="doneSettingsModalBtn" type="button" class="px-4 py-1.5 rounded-md text-xs font-semibold" style="background: var(--primary); color: var(--primary-foreground);">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- First-Launch Age Gate & Informational Notice -->
+  <div id="ageGateBackdrop" class="drawer-backdrop fixed inset-0 z-[60] bg-black/75 opacity-0 pointer-events-none flex items-center justify-center p-4 backdrop-blur-sm">
+    <div id="ageGateModal" role="dialog" aria-modal="true" aria-labelledby="ageGateTitle" class="surface-card w-full max-w-md p-5 space-y-4 shadow-2xl">
+      <div class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg flex items-center justify-center shrink-0" style="background: color-mix(in srgb, var(--primary) 14%, transparent); border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><circle cx="21" cy="7" r="2" fill="var(--primary)"/></svg>
+        </span>
+        <div>
+          <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.1.0</p>
+        </div>
+      </div>
+      <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
+        <p><strong class="text-[var(--foreground)]">Research &amp; Entertainment Only:</strong> EdgeOutlier does not accept bets, process money, or provide guaranteed picks. Some odds, clocks, and player logs are sample/modeled values.</p>
+        <p><strong class="text-[var(--foreground)]">Privacy First:</strong> Your favorite teams, slip, and tracked bets are stored only on your device.</p>
+        <p>By continuing, you confirm you are <strong class="text-[var(--foreground)]">21+</strong> (or of legal age in your jurisdiction) and agree to the <a href="https://github.com/gunnarmakizz/edgeoutlier-app/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] underline">Terms</a> and <a href="https://github.com/gunnarmakizz/edgeoutlier-app/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] underline">Privacy Policy</a>.</p>
+      </div>
+      <button id="ageGateAcceptBtn" type="button" class="w-full py-2.5 rounded-lg text-sm font-bold transition" style="background: var(--primary); color: var(--primary-foreground);">I Am 21+ — Enter EdgeOutlier</button>
+      <p class="text-xs text-center text-[var(--muted-foreground)]">If you or someone you know has a gambling problem, call <strong>1-800-GAMBLER</strong>.</p>
     </div>
   </div>
 
@@ -1266,9 +1355,34 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
       bankroll: (typeof rawSaved.bankroll === 'number' && Number.isFinite(rawSaved.bankroll) && rawSaved.bankroll >= 10) ? rawSaved.bankroll : 1000,
       kellyMult: [0.25, 0.5, 1].includes(rawSaved.kellyMult) ? rawSaved.kellyMult : 0.25,
       maxCap: [0.02, 0.03, 0.05, 0.1].includes(rawSaved.maxCap) ? rawSaved.maxCap : 0.03,
+      themeMode: ['system', 'light', 'dark'].includes(rawSaved.themeMode) ? rawSaved.themeMode : 'system',
+      ageVerified: rawSaved.ageVerified === true,
       slipOpen: false
     };
-    const persist = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ favTeams:state.favTeams, slip:state.slip, trackedBets:state.trackedBets, parlayStake:state.parlayStake, bankroll:state.bankroll, kellyMult:state.kellyMult, maxCap:state.maxCap })); } catch (e) {} };
+    const persist = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ favTeams:state.favTeams, slip:state.slip, trackedBets:state.trackedBets, parlayStake:state.parlayStake, bankroll:state.bankroll, kellyMult:state.kellyMult, maxCap:state.maxCap, themeMode:state.themeMode, ageVerified:state.ageVerified })); } catch (e) {} };
+    function applyThemeMode() {
+      const root = document.documentElement;
+      if (root && root.setAttribute && root.removeAttribute) {
+        if (state.themeMode === 'system') root.removeAttribute('data-theme');
+        else root.setAttribute('data-theme', state.themeMode);
+      }
+      document.querySelectorAll('.theme-opt-btn').forEach(b => {
+        const a = b.dataset.themeOpt === state.themeMode;
+        b.style.background = a ? 'var(--primary)' : 'transparent';
+        b.style.color = a ? 'var(--primary-foreground)' : 'var(--foreground)';
+        b.style.borderColor = a ? 'var(--primary)' : 'var(--border)';
+      });
+    }
+    function nativeShareOrCopy(title, text, okMsg) {
+      if (window.EdgeNative && typeof window.EdgeNative.share === 'function') {
+        try { window.EdgeNative.share(title, text); return; } catch (e) {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => toast(okMsg || 'Copied')).catch(() => toast('Clipboard unavailable'));
+      } else {
+        toast('Ready to share');
+      }
+    }
     const $ = id => document.getElementById(id);
     const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
     const gradeColor = g => g === 'A' ? 'var(--success)' : g === 'B' ? 'var(--primary)' : 'var(--warning)';
@@ -2426,8 +2540,7 @@ return true;
         </div>`;
       $('copyLedgerBtn').onclick = () => {
         const txt = bets.map(b => `${b.status} | ${b.player} ${b.dir} ${b.line} ${b.stat} (${b.bookCode} ${fmtOdds(b.odds)}) | Stake $${fmtNum(b.stake,2)} | Payout $${fmtNum(b.payout,2)}`).join('\n');
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => toast('Copied bet ledger')).catch(() => toast('Clipboard unavailable'));
-        else toast('Ledger ready');
+        nativeShareOrCopy('EdgeOutlier Bet Ledger', txt, 'Copied bet ledger');
       };
       const cs = $('clearSettledBtn');
       if (cs) cs.onclick = () => { state.trackedBets = state.trackedBets.filter(b => b.status === 'PENDING'); persist(); updateSlipHeaderTabs(); renderTrackerTab(); toast('Cleared settled bets'); };
@@ -2595,8 +2708,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         };
         $('copySlipBtn').onclick = () => {
           const t = computedRows.map(row => `${row.r.prop.sport} | ${row.r.prop.player} ${row.r.prop.defaultDir} ${row.br.line} ${row.r.prop.stat} (${row.br.code} ${fmtBookPrice(row.br.code, row.br.odds, row.br.imp)}) | $${fmtNum(row.stake,2)} → $${fmtNum(row.stake * row.br.dec,2)}`).join('\n');
-          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => toast('Copied slip')).catch(() => toast('Clipboard unavailable'));
-          else toast('Ready');
+          nativeShareOrCopy('EdgeOutlier Bet Slip', t, 'Copied slip');
         };
         $('clearSlipBtn').onclick = () => { state.slip = []; syncAfterSlipChange(); renderSlip(); };
       }
@@ -2847,6 +2959,113 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       }, { passive: true });
     }
 
+    // Settings, Backup Export/Import, Clear Data & Age Gate
+    let clearConfirmArmed = false, clearConfirmTimer = null;
+    function openSettingsModal() {
+      clearConfirmArmed = false;
+      $('clearAllDataBtn').textContent = 'Clear All Saved Data';
+      applyThemeMode();
+      $('settingsBackdrop').classList.remove('opacity-0', 'pointer-events-none');
+    }
+    function closeSettingsModal() {
+      clearConfirmArmed = false;
+      $('clearAllDataBtn').textContent = 'Clear All Saved Data';
+      $('settingsBackdrop').classList.add('opacity-0', 'pointer-events-none');
+    }
+    function triggerDownloadOrShare(filename, content, mimeType) {
+      if (window.EdgeNative && typeof window.EdgeNative.share === 'function') {
+        try { window.EdgeNative.share(filename, content); return; } catch (e) {}
+      }
+      try {
+        const blob = new Blob([content], { type: mimeType });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = filename;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 500);
+        toast(`Saved ${filename}`);
+      } catch (e) {
+        nativeShareOrCopy(filename, content, 'Copied export');
+      }
+    }
+    $('openSettingsBtn').onclick = openSettingsModal;
+    $('footerSettingsBtn').onclick = openSettingsModal;
+    $('closeSettingsModalBtn').onclick = closeSettingsModal;
+    $('doneSettingsModalBtn').onclick = closeSettingsModal;
+    $('settingsBackdrop').addEventListener('click', e => { if (e.target === $('settingsBackdrop')) closeSettingsModal(); });
+    document.querySelectorAll('.theme-opt-btn').forEach(b => b.onclick = () => {
+      state.themeMode = b.dataset.themeOpt;
+      persist();
+      applyThemeMode();
+      toast(`Theme: ${state.themeMode}`);
+    });
+    $('exportJsonBtn').onclick = () => {
+      const data = JSON.stringify({
+        app: 'EdgeOutlier', version: '1.1.0', exportedAt: new Date().toISOString(),
+        favTeams: state.favTeams, slip: state.slip, trackedBets: state.trackedBets,
+        bankroll: state.bankroll, kellyMult: state.kellyMult, maxCap: state.maxCap,
+        parlayStake: state.parlayStake, themeMode: state.themeMode
+      }, null, 2);
+      triggerDownloadOrShare('edgeoutlier-backup.json', data, 'application/json');
+    };
+    $('exportCsvBtn').onclick = () => {
+      if (!state.trackedBets.length) { toast('No tracked bets to export yet'); return; }
+      const q = v => `"${String(v == null ? '' : v).replace(/"/g, '""')}"`;
+      const header = ['Status','Date','League','Player','Direction','Line','Stat','Book','Odds','Stake','PotentialGain','Payout'].join(',');
+      const rows = state.trackedBets.map(b => [b.status, b.placedAt, b.sport, b.player, b.dir, b.line, b.stat, b.bookCode, b.odds, b.stake.toFixed(2), b.profit.toFixed(2), b.payout.toFixed(2)].map(q).join(','));
+      triggerDownloadOrShare('edgeoutlier-ledger.csv', [header, ...rows].join('\n'), 'text/csv');
+    };
+    $('importJsonBtn').onclick = () => $('importJsonInput').click();
+    $('importJsonInput').addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const d = JSON.parse(String(reader.result || '{}'));
+          if (Array.isArray(d.favTeams)) state.favTeams = [...new Set(d.favTeams.filter(c => !!TEAMS[c]))];
+          if (Array.isArray(d.slip)) state.slip = d.slip.filter(it => it && RAW_PROPS.some(p => p.id === it.id && !p.block));
+          if (Array.isArray(d.trackedBets)) state.trackedBets = d.trackedBets.filter(b => b && typeof b.uid === 'string' && Number.isFinite(b.stake) && b.stake > 0 && ['PENDING','WIN','LOSS','PUSH'].includes(b.status));
+          if (typeof d.bankroll === 'number' && Number.isFinite(d.bankroll) && d.bankroll >= 10) state.bankroll = d.bankroll;
+          if ([0.25, 0.5, 1].includes(d.kellyMult)) state.kellyMult = d.kellyMult;
+          if ([0.02, 0.03, 0.05, 0.1].includes(d.maxCap)) state.maxCap = d.maxCap;
+          if (['system', 'light', 'dark'].includes(d.themeMode)) state.themeMode = d.themeMode;
+          persist(); applyThemeMode(); updateTimestampUI(); updateSlipHeaderTabs();
+          $('slipBadge').textContent = state.slip.length;
+          switchView(state.view);
+          toast('Backup restored!');
+        } catch (err) {
+          toast('Invalid backup JSON file');
+        }
+        e.target.value = '';
+      };
+      reader.readAsText(file);
+    });
+    $('clearAllDataBtn').onclick = () => {
+      if (!clearConfirmArmed) {
+        clearConfirmArmed = true;
+        $('clearAllDataBtn').textContent = 'Tap again to confirm reset';
+        clearTimeout(clearConfirmTimer);
+        clearConfirmTimer = setTimeout(() => { clearConfirmArmed = false; $('clearAllDataBtn').textContent = 'Clear All Saved Data'; }, 3500);
+        return;
+      }
+      clearTimeout(clearConfirmTimer);
+      clearConfirmArmed = false;
+      state.favTeams = []; state.slip = []; state.trackedBets = [];
+      state.bankroll = 1000; state.kellyMult = 0.25; state.maxCap = 0.03; state.parlayStake = 25;
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      persist();
+      $('slipBadge').textContent = 0;
+      updateTimestampUI(); updateSlipHeaderTabs(); closeSettingsModal();
+      switchView('leagues');
+      toast('All saved data cleared');
+    };
+    $('ageGateAcceptBtn').onclick = () => {
+      state.ageVerified = true;
+      persist();
+      $('ageGateBackdrop').classList.add('opacity-0', 'pointer-events-none');
+    };
+
     // Global keyboard shortcuts: "/" or Cmd/Ctrl+K opens search; Escape closes overlays
     document.addEventListener('keydown', e => {
       const tag = document.activeElement ? document.activeElement.tagName : '';
@@ -2862,6 +3081,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         closeGlobalSearch();
         closeSlip();
         closeFavModal();
+        closeSettingsModal();
       }
     });
     window.addEventListener('resize', () => {
@@ -2873,11 +3093,15 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
 
     setInterval(() => { if (state.autoLive) tickLiveQuotes(); }, 15000);
 
+    applyThemeMode();
     $('slipBadge').textContent = state.slip.length;
     updateSlipHeaderTabs();
     updateTimestampUI();
     renderTicker();
     switchView('leagues');
+    if (!state.ageVerified) {
+      $('ageGateBackdrop').classList.remove('opacity-0', 'pointer-events-none');
+    }
     if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
   })();
   </script>
