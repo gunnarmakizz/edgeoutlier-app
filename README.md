@@ -1,25 +1,22 @@
 # EdgeOutlier
 
-Sports prop outlier analytics, 5-point pre-bet audits, live sportsbooks comparison, standout box scores, and bet payout tracker.
+Sports prop outlier analytics, live sportsbook line comparison, pre-bet matchup audits, and local bet tracking — packaged as a lightweight, offline-first Android app.
 
-## Direct Android APK Download (v1.0.0)
+## Direct APK Download (v1.1.0)
+- **Download:** [EdgeOutlier-release-v1.1.0.apk](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.1.0.apk) (`247 KB`, Android 7.0+ / API 24–35)
+- **SHA-256:** `add0a8d5a3a5609bbd4ac6034ba1d03f6ba8036411c34439ab7bdc459a2caf6b` ([checksum file](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.1.0.apk.sha256))
+- **Install Guide:** [INSTALL.md](./INSTALL.md)
+- **Release Notes:** [v1.1.0 Release](https://github.com/gunnarmakizz/edgeoutlier-app/releases/tag/v1.1.0)
 
-**[⬇ Download EdgeOutlier-release-v1.0.0.apk (193 KB)](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.0.0.apk)**
+## What's New in v1.1.0
+- First-launch **21+ Age Gate** & informational-use confirmation
+- **Settings modal**: `System` / `Light` / `Dark` theme override, **Export JSON Backup**, **Import JSON Backup**, **Export Ledger CSV**, two-tap **Clear All Saved Data**
+- **Native Android Share Sheet** integration for slips, ledgers, and backups
+- **Modern Android 15 APIs**: `WindowInsetsController`, predictive back (`OnBackInvokedCallback` on API 33+), clean WebView lifecycle teardown
+- **Full launcher icon densities** (`mdpi`–`xxxhdpi`), `512×512` Play Store icon, and `1024×500` feature graphic
+- Hosted [Privacy Policy](./PRIVACY_POLICY.md) & [Terms of Use](./TERMS.md)
 
-- **Package**: `com.edgeoutlier.app`
-- **Compatibility**: Android 7.0+ (`minSdk 24`) through Android 15 (`targetSdk 35`)
-- **Offline UI**: Bundles `tailwindcss.min.js` directly inside the APK
-- **SHA-256 Checksum**:
-  ```text
-  76f26e5ecda75f3e552a588a3842ff71748d8053b61edbba8461845902d82c72
-  ```
-
-## How to Install
-1. Tap the download link above on your Android phone.
-2. Open the downloaded `EdgeOutlier-release-v1.0.0.apk` file.
-3. If prompted, enable **Allow from this source** for your browser/Files app.
-4. If Google Play Protect shows an unrecognized app notice, tap **More details** → **Install anyway**.
-
-See [INSTALL.md](INSTALL.md) for upgrade notes and verification details.
-
-*Note: Real 2026 NFL game logs and cited matchup context are included; NBA/NHL logs, odds, and live clocks are sample values modeled in-browser. Do not bet real money off sample lines.*
+## Legal & Responsible Gaming
+- [Privacy Policy](./PRIVACY_POLICY.md) · [Terms of Use](./TERMS.md)
+- EdgeOutlier is an **informational analytics app** with local device storage only. No accounts, no real-money wagering, and no ads.
+- Help line: **1-800-GAMBLER** (NCPG — https://www.ncpgambling.org/).
