@@ -672,7 +672,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.2.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.3.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -687,17 +687,17 @@
           </div>
         </div>
 
-        <!-- Live Data Feed (Optional Proxy) -->
+        <!-- Live Data Feed (Auto Cloud + Optional Proxy) -->
         <div class="space-y-2 pt-3 border-t border-[var(--card-border)]">
-          <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Live Data Feed (Optional)</div>
-          <p class="text-[var(--muted-foreground)] leading-relaxed">Point EdgeOutlier to your deployed <code class="font-mono text-[var(--foreground)]">live-odds-proxy.mjs</code> HTTPS URL to sync live NFL, NBA &amp; NHL scores and odds. Blank uses offline/sample mode.</p>
-          <input id="liveFeedUrlInput" type="url" inputmode="url" placeholder="https://your-proxy.example.com" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs focus:outline-none focus:border-[var(--primary)]" />
+          <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Live Cloud Data Feed</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">EdgeOutlier automatically loads free cloud NFL, NBA &amp; NHL updates from GitHub (<code class="font-mono text-[var(--foreground)]">live-data.json</code>). Optional: paste your own proxy URL to override.</p>
+          <input id="liveFeedUrlInput" type="url" inputmode="url" placeholder="Default: Auto GitHub Cloud (free)" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs focus:outline-none focus:border-[var(--primary)]" />
           <div class="grid grid-cols-3 gap-2">
             <button id="testLiveFeedBtn" type="button" class="py-2 px-2 rounded-lg border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Save &amp; Test</button>
             <button id="syncLiveFeedBtn" type="button" class="py-2 px-2 rounded-lg font-semibold transition" style="background: var(--primary); color: var(--primary-foreground);">Sync Live</button>
-            <button id="clearLiveFeedBtn" type="button" class="py-2 px-2 rounded-lg border border-[var(--border)] font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Clear URL</button>
+            <button id="clearLiveFeedBtn" type="button" class="py-2 px-2 rounded-lg border border-[var(--border)] font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Use Default</button>
           </div>
-          <div id="liveFeedStatusText" class="text-[var(--muted-foreground)] leading-snug">Status: Offline / Sample Mode</div>
+          <div id="liveFeedStatusText" class="text-[var(--muted-foreground)] leading-snug">Status: Auto GitHub Cloud</div>
         </div>
 
         <!-- Local Data Backup -->
@@ -746,7 +746,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.2.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.3.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -2976,6 +2976,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
 
     // Settings, Backup Export/Import, Clear Data & Age Gate
     let clearConfirmArmed = false, clearConfirmTimer = null;
+    const DEFAULT_CLOUD_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/live-data.json';
     function normalizeFeedUrl(raw) {
       const s = String(raw || '').trim().replace(/\/+$/, '');
       if (!s) return '';
@@ -2988,14 +2989,61 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       el.textContent = msg;
       el.style.color = tone === 'ok' ? 'var(--success)' : tone === 'err' ? 'var(--error)' : 'var(--muted-foreground)';
     }
+    function applyLiveGameEvent(sp, awayTeamName, homeTeamName, scores, completed) {
+      const awayCode = matchTeamCodeByName(awayTeamName, sp);
+      const homeCode = matchTeamCodeByName(homeTeamName, sp);
+      if (!awayCode || !homeCode) return false;
+      const g = GAMES.find(x => x.sport === sp && ((x.away === awayCode && x.home === homeCode) || (x.away === homeCode && x.home === awayCode)));
+      if (!g) return false;
+      if (Array.isArray(scores) && scores.length >= 2) {
+        const aObj = scores.find(s => s.name === awayTeamName);
+        const hObj = scores.find(s => s.name === homeTeamName);
+        const aVal = aObj && Number(aObj.score);
+        const hVal = hObj && Number(hObj.score);
+        if (Number.isFinite(aVal) && Number.isFinite(hVal)) {
+          if (g.away === awayCode) { g.awayScore = aVal; g.homeScore = hVal; }
+          else { g.awayScore = hVal; g.homeScore = aVal; }
+          if (completed) { g.status = 'FINAL'; g.clock = 'FINAL'; }
+          else { g.status = 'LIVE'; }
+          return true;
+        }
+      }
+      return false;
+    }
+    async function syncCloudFeedSnapshot(silent) {
+      const cacheBust = Math.floor(Date.now() / 60000);
+      if (!silent) setLiveFeedStatus('Syncing from free GitHub Cloud…');
+      try {
+        const resp = await fetch(`${DEFAULT_CLOUD_FEED}?t=${cacheBust}`, { headers: { Accept: 'application/json' } });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const snap = await resp.json();
+        const games = Array.isArray(snap && snap.games) ? snap.games : [];
+        let updated = 0;
+        for (const ev of games) {
+          if (applyLiveGameEvent(ev.sport, ev.awayTeam, ev.homeTeam, ev.scores, ev.completed)) updated++;
+        }
+        state.lastLiveSyncAt = snap.updatedAt || new Date().toISOString();
+        persist();
+        const rem = snap && snap.quota && snap.quota.remaining != null ? ` · ${snap.quota.remaining} API credits left` : '';
+        const stamp = new Date(state.lastLiveSyncAt).toLocaleString();
+        setLiveFeedStatus(`Cloud feed ready · ${games.length} games${rem} (${stamp})`, 'ok');
+        if (updated > 0) switchView(state.view);
+        if (!silent) toast(`Cloud synced (${games.length} games loaded)`);
+        return true;
+      } catch (err) {
+        if (!silent) {
+          setLiveFeedStatus(`Offline fallback: ${err.message || err}`, 'err');
+          toast('Cloud unreachable — using local data');
+        }
+        return false;
+      }
+    }
     async function testLiveFeedConnection(showToast) {
       const base = normalizeFeedUrl($('liveFeedUrlInput').value);
       if (!base) {
         state.liveFeedUrl = '';
         persist();
-        setLiveFeedStatus('Status: Offline / Sample Mode (enter an https:// proxy URL to connect)');
-        if (showToast) toast('Cleared live feed URL');
-        return false;
+        return syncCloudFeedSnapshot(!showToast);
       }
       state.liveFeedUrl = base;
       persist();
@@ -3031,9 +3079,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     async function syncLiveFeedData() {
       const base = normalizeFeedUrl($('liveFeedUrlInput').value || state.liveFeedUrl);
       if (!base) {
-        setLiveFeedStatus('Status: Offline / Sample Mode (enter a proxy URL first)');
-        toast('Add a live proxy URL first');
-        return;
+        return syncCloudFeedSnapshot(false);
       }
       state.liveFeedUrl = base;
       persist();
@@ -3055,24 +3101,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         }
         const sp = r.value.sport;
         for (const ev of r.value.payload.data) {
-          const awayCode = matchTeamCodeByName(ev.away_team, sp);
-          const homeCode = matchTeamCodeByName(ev.home_team, sp);
-          if (!awayCode || !homeCode) continue;
-          const g = GAMES.find(x => x.sport === sp && ((x.away === awayCode && x.home === homeCode) || (x.away === homeCode && x.home === awayCode)));
-          if (!g) continue;
-          if (Array.isArray(ev.scores) && ev.scores.length >= 2) {
-            const aObj = ev.scores.find(s => s.name === ev.away_team);
-            const hObj = ev.scores.find(s => s.name === ev.home_team);
-            const aVal = aObj && Number(aObj.score);
-            const hVal = hObj && Number(hObj.score);
-            if (Number.isFinite(aVal) && Number.isFinite(hVal)) {
-              if (g.away === awayCode) { g.awayScore = aVal; g.homeScore = hVal; }
-              else { g.awayScore = hVal; g.homeScore = aVal; }
-              if (ev.completed) { g.status = 'FINAL'; g.clock = 'FINAL'; }
-              else { g.status = 'LIVE'; }
-              updatedGames++;
-            }
-          }
+          if (applyLiveGameEvent(sp, ev.away_team, ev.home_team, ev.scores, ev.completed)) updatedGames++;
         }
       }
       state.lastLiveSyncAt = new Date().toISOString();
@@ -3094,9 +3123,9 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       $('clearAllDataBtn').textContent = 'Clear All Saved Data';
       $('liveFeedUrlInput').value = state.liveFeedUrl || '';
       if (state.liveFeedUrl) {
-        setLiveFeedStatus(state.lastLiveSyncAt ? `Configured · Last sync ${new Date(state.lastLiveSyncAt).toLocaleString()}` : 'Configured · Tap Save & Test or Sync Live');
+        setLiveFeedStatus(state.lastLiveSyncAt ? `Custom proxy · Last sync ${new Date(state.lastLiveSyncAt).toLocaleString()}` : 'Custom proxy · Tap Save & Test or Sync Live');
       } else {
-        setLiveFeedStatus('Status: Offline / Sample Mode');
+        setLiveFeedStatus(state.lastLiveSyncAt ? `Auto GitHub Cloud · Last sync ${new Date(state.lastLiveSyncAt).toLocaleString()}` : 'Status: Auto GitHub Cloud');
       }
       applyThemeMode();
       $('settingsBackdrop').classList.remove('opacity-0', 'pointer-events-none');
@@ -3131,10 +3160,9 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     $('clearLiveFeedBtn').onclick = () => {
       $('liveFeedUrlInput').value = '';
       state.liveFeedUrl = '';
-      state.lastLiveSyncAt = '';
       persist();
-      setLiveFeedStatus('Status: Offline / Sample Mode');
-      toast('Switched to Offline / Sample Mode');
+      setLiveFeedStatus('Status: Auto GitHub Cloud');
+      syncCloudFeedSnapshot(false);
     };
     $('settingsBackdrop').addEventListener('click', e => { if (e.target === $('settingsBackdrop')) closeSettingsModal(); });
     document.querySelectorAll('.theme-opt-btn').forEach(b => b.onclick = () => {
@@ -3145,7 +3173,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     });
     $('exportJsonBtn').onclick = () => {
       const data = JSON.stringify({
-        app: 'EdgeOutlier', version: '1.2.0', exportedAt: new Date().toISOString(),
+        app: 'EdgeOutlier', version: '1.3.0', exportedAt: new Date().toISOString(),
         favTeams: state.favTeams, slip: state.slip, trackedBets: state.trackedBets,
         bankroll: state.bankroll, kellyMult: state.kellyMult, maxCap: state.maxCap,
         parlayStake: state.parlayStake, themeMode: state.themeMode, liveFeedUrl: state.liveFeedUrl
@@ -3248,6 +3276,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     if (!state.ageVerified) {
       $('ageGateBackdrop').classList.remove('opacity-0', 'pointer-events-none');
     }
+    if (!state.liveFeedUrl) syncCloudFeedSnapshot(true);
     if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
   })();
   </script>
