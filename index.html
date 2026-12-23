@@ -697,7 +697,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.4.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.4.1 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -771,7 +771,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.4.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.4.1</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -820,21 +820,21 @@
     // ------------------------------------------------------------------
     const SCOREBOARD_GAMES = [
       {
-        id:'g-ne-kc', lg:'NFL', status:'LIVE', tag:'LIVE · MNF', clock:'Q2 · 4:18', kind:'SCORE',
-        away:'NE Patriots', awayCode:'NE', awayVal:'10', home:'KC Chiefs', homeCode:'KC', homeVal:'14',
-        venue:'Arrowhead Stadium (Open air · Grass)', lineSummary:'KC -10.5 · Total 38.5 (live snapshot 36.5)',
-        foot:'Arrowhead · Total 36.5',
-        bestBet:'Under 38.5 Total',
-        alert:{ type:'WARNING', title:'QB Injury Impact', text:'Drake Maye (NE) is OUT; Tommy DeVito is active & starting despite a chest/rib issue in windy Arrowhead conditions.' },
+        id:'g-ne-kc', lg:'NFL', status:'FINAL', tag:'FINAL · MNF', clock:'4Q · 0:00', kind:'SCORE',
+        away:'NE Patriots', awayCode:'NE', awayVal:'23', home:'KC Chiefs', homeCode:'KC', homeVal:'20',
+        venue:'Arrowhead Stadium (Dec 21, 2026)', lineSummary:'Final · NE upset 23–20 (Total 43)',
+        foot:'Dec 21 · Arrowhead Stadium',
+        bestBet:'NE +10.5 (Cashed)',
+        alert:{ type:'INFO', title:'Final Result · Dec 21 MNF', text:'Tommy DeVito threw a 9-yd TD to Hunter Henry with 0:13 left to lift New England (8-6) past Kansas City (9-5), 23–20.' },
         bets:[
-          { label:'Under 38.5 Total', book:'DK', odds:'-108', tier:'BEST', note:'KC allows 16.6 PPG (#3 NFL) and NE starts backup QB DeVito (chest/rib) in windy Arrowhead conditions.' },
-          { label:'KC Chiefs -10.5', book:'FD', odds:'-110', tier:'GOOD', note:'Chiefs (9-4) own a major defensive and QB stability edge at home on Monday Night.' },
-          { label:'NE Team Total Under 14.5', book:'MGM', odds:'-112', tier:'LEAN', note:'Backup QB facing #3 scoring defense (16.6 PPG allowed) limits red-zone ceiling.' }
+          { label:'NE Patriots +10.5', book:'FD', odds:'-110', tier:'BEST', note:'Cashed outright! Patriots won 23–20 as the first team to win in Arrowhead in 2026.' },
+          { label:'Over 38.5 Total', book:'DK', odds:'-108', tier:'GOOD', note:'Cashed with 43 combined points after a late 4th-quarter TD drive.' },
+          { label:'KC Chiefs -10.5 (Lost)', book:'—', odds:'FINAL', tier:'LEAN', note:'KC fell to 9–5 despite Kenneth Walker III rushing for 113 yards and 2 TDs.' }
         ],
         angles:[
-          { tag:'Defense Rank', source:'Statz NFL', url:'https://statz.ai/nfl/games/1079/patriots-at-chiefs/team-stats', text:'Chiefs (9-4) rank #3 in NFL allowing just 16.6 PPG and #9 scoring 24.5 PPG; Patriots (7-6) score 22.4 PPG (#19).' },
-          { tag:'H2H History', source:'Statz NFL', url:'https://statz.ai/nfl/games/1079/patriots-at-chiefs/team-stats', text:'KC leads last 5 meetings 3-2 (avg total 54, OVER 3-2), with 3 of the 5 decided inside one score.' },
-          { tag:'Primetime Context', source:'NFL.com', url:'https://www.nfl.com/news/patriots-qb-tommy-devito-active-monday-night-chiefs', text:'DeVito appeared in 6 games in 2026 after 0 snaps in 2025; open-air wind lowered the market total to 38.5.' }
+          { tag:'Defense Rank', source:'Statz NFL', url:'https://statz.ai/nfl/games/1079/patriots-at-chiefs/team-stats', text:'Chiefs entered allowing just 16.6 PPG (#3 NFL) and Patriots averaged 22.4 PPG (#19).' },
+          { tag:'Final Recap', source:'CBS Sports', url:'https://www.cbssports.com/nfl/gametracker/recap/NFL_20261221_NE@KC/', text:'DeVito threw for 255 yds and connected with Hunter Henry for the game-winning TD with 13 seconds left.' },
+          { tag:'Primetime Context', source:'StatMuse', url:'https://www.statmuse.com/nfl/game/12-21-2026-ne-at-kc-19276', text:'New England became the first road team to win at Arrowhead Stadium in 2026.' }
         ]
       },
       {
@@ -856,21 +856,21 @@
         ]
       },
       {
-        id:'g-nyk-cle', lg:'NBA', status:'NEXT', tag:'7:00 PM ET', clock:'Pre · Q1', kind:'SPREAD',
-        away:'NY Knicks', awayCode:'NYK', awayVal:'—', home:'CLE Cavaliers', homeCode:'CLE', homeVal:'-2.5',
-        venue:'Rocket Arena · Cleveland, OH', lineSummary:'CLE -2.5 spread',
-        foot:'Rocket Arena · CLE Favored',
-        bestBet:'KAT Over 24.5 PTS',
-        alert:{ type:'WARNING', title:'Key Absence · Usage Spike', text:'Jalen Brunson (NYK) is OUT — Karl-Anthony Towns absorbs primary offense above his 25.4% base usage rate.' },
+        id:'g-nyk-cle', lg:'NBA', status:'FINAL', tag:'FINAL', clock:'4Q · 0:00', kind:'SCORE',
+        away:'NY Knicks', awayCode:'NYK', awayVal:'100', home:'CLE Cavaliers', homeCode:'CLE', homeVal:'107',
+        venue:'Rocket Arena · Dec 21, 2026', lineSummary:'Final · CLE won 107–100 (covered -2.5)',
+        foot:'Dec 21 · Rocket Arena',
+        bestBet:'CLE -2.5 (Cashed)',
+        alert:{ type:'INFO', title:'Final Result · Dec 21 NBA', text:'Cleveland led wire-to-wire as Sam Merrill hit eight 3-pointers (26 pts); Jalen Brunson was OUT for New York.' },
         bets:[
-          { label:'Karl-Anthony Towns O 24.5 PTS', book:'DK', odds:'-108', tier:'BEST', note:'With Brunson OUT, Towns absorbs top usage vs. a Cavs defense surrendering 117.6 PPG.' },
-          { label:'CLE Cavaliers -2.5', book:'FD', odds:'-110', tier:'GOOD', note:'Home spot at Rocket Arena against a banged-up Knicks backcourt; Mitchell enters at 30.0 PPG.' },
-          { label:'NYK Team Rebounds Over', book:'MGM', odds:'-112', tier:'LEAN', note:'NYK pulls 51.1% of available boards (14.8 second-chance PPG) vs. CLE 49.8%.' }
+          { label:'CLE Cavaliers -2.5', book:'FD', odds:'-110', tier:'BEST', note:'Cashed by 4.5 points as Cleveland defeated New York 107–100 at Rocket Arena.' },
+          { label:'Sam Merrill 3PT Made', book:'DK', odds:'+110', tier:'GOOD', note:'Merrill erupted for 26 points on eight made 3-pointers.' },
+          { label:'NYK (Shuffled Lineup)', book:'—', odds:'FINAL', tier:'LEAN', note:'Knicks played without Jalen Brunson (wrist soreness).' }
         ],
         angles:[
-          { tag:'Board Outlier', source:'Sports Betting Dime', url:'https://www.sportsbettingdime.com/news/nba/knicks-cavaliers-picks-predictions-injury-reports-dec-21/', text:'NYK captures 51.1% of rebounds (vs. CLE 49.8%) for 14.8 second-chance PPG against a Cavs D allowing 117.6 PPG.' },
-          { tag:'KAT Line Note', source:'Sports Betting Dime', url:'https://www.sportsbettingdime.com/news/nba/knicks-cavaliers-picks-predictions-injury-reports-dec-21/', text:'Towns enters averaging 21.3 PPG / 13.2 RPG on 55.0% FG & 38.8% 3PT (market prop around 24.5 PTS).' },
-          { tag:'Star Watch', source:'OG.com', url:'https://og.com/learn/knicks-at-cavaliers-prediction-dec-21-2026', text:'Donovan Mitchell leads Cleveland averaging 30.0 PPG entering Monday night.' }
+          { tag:'Final Recap', source:'Basketball-Reference', url:'https://www.basketball-reference.com/boxscores/202612210CLE.html', text:'Cleveland led wire-to-wire to beat New York 107–100 on Dec 21, 2026.' },
+          { tag:'Shooting Outlier', source:'10TV / AP', url:'https://www.10tv.com/article/sports/nba/cleveland-cavaliers-new-york-knicks-game-results-december-21-2026/530-790f0e24-7387-411f-bf51-f258c11c3216', text:'Sam Merrill knocked down eight 3-pointers for a season-high 26 points.' },
+          { tag:'Injury Note', source:'RealGM', url:'https://basketball.realgm.com/nba/boxscore/2026-12-21/New-York-at-Cleveland/530922', text:'NYK dropped to 15-14 playing without Jalen Brunson.' }
         ]
       },
       {
@@ -1565,6 +1565,50 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
     }
 
     function renderTicker() {
+      const cloudGames = (typeof cloudSnapshot !== 'undefined' && cloudSnapshot && Array.isArray(cloudSnapshot.games)) ? cloudSnapshot.games : [];
+      if (cloudGames.length > 0) {
+        const scoreOf = g => {
+          const has = Array.isArray(g.scores) && g.scores.length >= 2 && g.scores[0].score != null && g.scores[1].score != null;
+          if (!g.completed && has) return 0; // LIVE first
+          if (!g.completed) return 1;        // Upcoming next
+          return 2;                          // Finals last
+        };
+        const sorted = [...cloudGames].sort((a, b) => {
+          const d = scoreOf(a) - scoreOf(b);
+          if (d !== 0) return d;
+          return String(a.commenceTime || '').localeCompare(String(b.commenceTime || ''));
+        }).slice(0, 14);
+        $('liveTicker').innerHTML = sorted.map(g => {
+          const scores = Array.isArray(g.scores) ? g.scores : null;
+          const aObj = scores && scores.find(s => s.name === g.awayTeam);
+          const hObj = scores && scores.find(s => s.name === g.homeTeam);
+          const hasScores = aObj && hObj && aObj.score != null && hObj.score != null;
+          const isLive = hasScores && !g.completed;
+          const awayShort = String(g.awayTeam || '').split(' ').slice(-1)[0];
+          const homeShort = String(g.homeTeam || '').split(' ').slice(-1)[0];
+          const badge = g.completed ? `FINAL · ${g.sport}` : isLive ? `● LIVE · ${g.sport}` : `${g.sport} · ${new Date(g.commenceTime).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}`;
+          const col = isLive ? 'var(--error)' : g.completed ? 'var(--muted-foreground)' : 'var(--primary)';
+          const text = hasScores ? `${awayShort} ${aObj.score} – ${homeShort} ${hObj.score}` : `${awayShort} @ ${homeShort}`;
+          return `<button type="button" data-cloud-lg="${g.sport}" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border whitespace-nowrap shrink-0 transition cursor-pointer hover:border-[var(--primary)]" style="background:var(--card);border-color:var(--card-border);">
+            <span class="font-bold" style="color:${col};">${esc(badge)}</span>
+            <span class="font-semibold">${esc(text)}</span>
+          </button>`;
+        }).join('');
+        $('liveTicker').querySelectorAll('[data-cloud-lg]').forEach(b => b.onclick = () => {
+          if ($('liveTicker').dataset && $('liveTicker').dataset.dragMoved === '1') return;
+          if (typeof cloudLeagueFilter !== 'undefined') {
+            cloudLeagueFilter = b.dataset.cloudLg || 'ALL';
+            if (typeof renderLiveCloudSlate === 'function') renderLiveCloudSlate();
+          }
+          if (state.view !== 'leagues') switchView('leagues');
+          const el = $('liveCloudSlateCard');
+          if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
+        else updateTickerNavState();
+        return;
+      }
+
       $('liveTicker').innerHTML = SCOREBOARD_GAMES.map(g => {
         const badge = g.status === 'LIVE' ? `● ${g.clock || 'LIVE'}` : g.status === 'FINAL' ? `FINAL · ${g.clock || '0:00'}` : g.tag;
         const col = g.status === 'LIVE' ? 'var(--error)' : g.status === 'FINAL' ? 'var(--muted-foreground)' : 'var(--primary)';
@@ -3129,7 +3173,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       const awayCode = matchTeamCodeByName(awayTeamName, sp);
       const homeCode = matchTeamCodeByName(homeTeamName, sp);
       if (!awayCode || !homeCode) return false;
-      const g = GAMES.find(x => x.sport === sp && ((x.away === awayCode && x.home === homeCode) || (x.away === homeCode && x.home === awayCode)));
+      const g = SCOREBOARD_GAMES.find(x => x.lg === sp && ((x.awayCode === awayCode && x.homeCode === homeCode) || (x.awayCode === homeCode && x.homeCode === awayCode)));
       if (!g) return false;
       if (Array.isArray(scores) && scores.length >= 2) {
         const aObj = scores.find(s => s.name === awayTeamName);
@@ -3137,10 +3181,11 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         const aVal = aObj && Number(aObj.score);
         const hVal = hObj && Number(hObj.score);
         if (Number.isFinite(aVal) && Number.isFinite(hVal)) {
-          if (g.away === awayCode) { g.awayScore = aVal; g.homeScore = hVal; }
-          else { g.awayScore = hVal; g.homeScore = aVal; }
-          if (completed) { g.status = 'FINAL'; g.clock = 'FINAL'; }
-          else { g.status = 'LIVE'; }
+          g.kind = 'SCORE';
+          if (g.awayCode === awayCode) { g.awayVal = String(aVal); g.homeVal = String(hVal); }
+          else { g.awayVal = String(hVal); g.homeVal = String(aVal); }
+          if (completed) { g.status = 'FINAL'; g.tag = 'FINAL'; g.clock = '0:00'; }
+          else { g.status = 'LIVE'; g.tag = 'LIVE'; }
           return true;
         }
       }
@@ -3165,11 +3210,13 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
         const rem = snap && snap.quota && snap.quota.remaining != null ? ` · ${snap.quota.remaining} API credits left` : '';
         const stamp = new Date(state.lastLiveSyncAt).toLocaleString();
         setLiveFeedStatus(`Cloud feed ready · ${games.length} games${rem} (${stamp})`, 'ok');
+        renderTicker();
         renderLiveCloudSlate();
         if (updated > 0) switchView(state.view);
         if (!silent) toast(`Cloud synced (${games.length} games loaded)`);
         return true;
       } catch (err) {
+        renderTicker();
         renderLiveCloudSlate();
         if (!silent) {
           setLiveFeedStatus(`Offline fallback: ${err.message || err}`, 'err');
