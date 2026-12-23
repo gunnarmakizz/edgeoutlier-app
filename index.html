@@ -319,7 +319,18 @@
             <h2 class="font-semibold text-sm sm:text-base">Top Audited Outliers by League</h2>
             <p class="text-xs text-[var(--muted-foreground)]">Grouped by league · ranked by Defender-Adjusted Edge × Audit Score</p>
           </div>
-          <button id="goAllPlayersBtn" type="button" class="text-xs font-semibold text-[var(--link)] hover:underline">View all 18 players →</button>
+          <div class="flex items-center gap-3 flex-wrap">
+            <label class="inline-flex items-center gap-1.5 text-xs text-[var(--muted-foreground)]">
+              <span>League:</span>
+              <select id="outlierLeagueFilter" aria-label="Filter top audited outliers by league" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-semibold text-[var(--foreground)]">
+                <option value="ALL">All Leagues</option>
+                <option value="NFL">NFL</option>
+                <option value="NBA">NBA</option>
+                <option value="NHL">NHL</option>
+              </select>
+            </label>
+            <button id="goAllPlayersBtn" type="button" class="text-xs font-semibold text-[var(--link)] hover:underline">View all 18 players →</button>
+          </div>
         </div>
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse text-xs sm:text-sm">
@@ -1438,7 +1449,23 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
     const STORAGE_KEY = 'edge_outlier_v6';
     const rawSaved = (() => { try { const v = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); return (v && typeof v === 'object') ? v : {}; } catch (e) { return {}; } })();
     const validTeamIds = Array.isArray(rawSaved.favTeams) ? [...new Set(rawSaved.favTeams.filter(c => !!TEAMS[c]))] : [];
-    const validSlipIds = Array.isArray(rawSaved.slip) ? rawSaved.slip.filter(it => it && RAW_PROPS.some(p => p.id === it.id && !p.block)).map(it => ({
+    const validSlipIds = Array.isArray(rawSaved.slip) ? rawSaved.slip.filter(it => {
+      if (!it || typeof it.id !== 'string') return false;
+      if (it.isGameBet) return typeof it.label === 'string' && Number.isFinite(it.odds);
+      return RAW_PROPS.some(p => p.id === it.id && !p.block);
+    }).map(it => it.isGameBet ? ({
+      id: it.id,
+      isGameBet: true,
+      gameId: String(it.gameId || ''),
+      sport: String(it.sport || 'NFL'),
+      team: String(it.team || ''),
+      opp: String(it.opp || ''),
+      label: String(it.label),
+      bookCode: String(it.bookCode || 'DK'),
+      odds: Number(it.odds),
+      tier: String(it.tier || 'GOOD'),
+      customStake: (typeof it.customStake === 'number' && Number.isFinite(it.customStake) && it.customStake > 0) ? it.customStake : null
+    }) : ({
       id: it.id,
       bookCode: BOOK_ORDER.includes(it.bookCode) ? it.bookCode : null,
       line: Number.isFinite(it.line) ? it.line : null,
@@ -1454,7 +1481,7 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
     // Favorite teams start EMPTY by default (User request!)
     const state = {
       view:'leagues', prevView:'leagues', prevGameView:'leagues', league:'ALL', team:'ALL', teamSearch:'', teamsFavOnly:false,
-      boxTab:'ALL', boxLeague:'ALL', defVerdict:'ALL', sort:'adjEdge', search:'', playersFavOnly:false, feedMode:'cards',
+      boxTab:'ALL', boxLeague:'ALL', outlierLeague:'ALL', defVerdict:'ALL', sort:'adjEdge', search:'', playersFavOnly:false, feedMode:'cards',
       selectedGameId:'g-ne-kc', selectedId:'shedeur-sanders-cle', windowFilter:'L20', splitFilter:'ALL',
       timeframe:'24H', booksLeague:'ALL', autoLive:true, lastUpdated:new Date(),
       favTeams: validTeamIds,
@@ -2288,7 +2315,7 @@ const open = slate.filter(r => !r.prop.block);
 
       const gameBets = g.bets || [];
       $('gameBetsWrap').classList.toggle('hidden', !gameBets.length);
-      $('gameBetsGrid').innerHTML = gameBets.map(b => {
+      $('gameBetsGrid').innerHTML = gameBets.map((b, idx) => {
         const isGood = b.tier === 'BEST' || b.tier === 'GOOD';
         const isAvoid = b.tier === 'AVOID';
         const borderCol = isGood ? 'var(--success)' : isAvoid ? 'var(--error)' : 'var(--border)';
@@ -2303,15 +2330,51 @@ const open = slate.filter(r => !r.prop.block);
           : isAvoid
             ? 'background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);'
             : 'background:color-mix(in srgb,var(--muted-foreground) 14%,transparent);color:var(--muted-foreground);';
+        const parsedOdds = Number(String(b.odds || '').replace(/[^\d+-]/g, ''));
+        const canAdd = !isAvoid && /^[+-]?\d{2,}$/.test(String(b.odds || '').trim()) && Number.isFinite(parsedOdds) && Math.abs(parsedOdds) >= 100 && g.status !== 'FINAL';
+        const gbId = `gb_${g.id}_${idx}`;
+        const inSlip = state.slip.some(s => s.id === gbId);
         return `<div class="rounded-xl border p-3.5 space-y-2 flex flex-col" style="${bgStyle || 'background:var(--card);border-color:' + borderCol + ';'}">
           <div class="flex items-center justify-between gap-2 text-xs">
             <span class="font-bold px-2 py-0.5 rounded" style="${badgeStyle}">${badgeLbl}</span>
             <span class="font-bold tabular-nums" style="color:${isGood ? 'var(--success)' : 'var(--muted-foreground)'};">${esc(b.book)} · ${esc(b.odds)}</span>
           </div>
           <div class="font-bold text-sm" style="color:${isGood ? 'var(--foreground)' : 'var(--foreground)'};">${esc(b.label)}</div>
-          <p class="text-xs leading-relaxed text-[var(--muted-foreground)]">${esc(b.note)}</p>
+          <p class="text-xs leading-relaxed text-[var(--muted-foreground)] flex-1">${esc(b.note)}</p>
+          ${canAdd ? `<div class="pt-1 flex justify-end"><button type="button" data-add-game-bet="${idx}" class="px-2.5 py-1 rounded-md border text-xs font-semibold transition" style="${inSlip ? 'background:color-mix(in srgb,var(--success) 16%,transparent);border-color:var(--success);color:var(--success);' : 'border-color:var(--primary);color:var(--primary);background:color-mix(in srgb,var(--primary) 10%,transparent);'}">${inSlip ? '✓ In Slip' : '+ Slip'}</button></div>` : ''}
         </div>`;
       }).join('');
+      $('gameBetsGrid').querySelectorAll('[data-add-game-bet]').forEach(btn => {
+        btn.onclick = () => {
+          const idx = Number(btn.dataset.addGameBet);
+          const b = gameBets[idx];
+          if (!b) return;
+          const gbId = `gb_${g.id}_${idx}`;
+          if (state.slip.some(s => s.id === gbId)) {
+            state.slip = state.slip.filter(s => s.id !== gbId);
+            syncAfterSlipChange(); renderSlip(); renderGame();
+            toast(`Removed ${b.label}`);
+            return;
+          }
+          const parsedOdds = Number(String(b.odds || '').trim());
+          state.slip.push({
+            id: gbId,
+            isGameBet: true,
+            gameId: g.id,
+            sport: g.lg,
+            team: g.awayCode,
+            opp: g.homeCode,
+            label: b.label,
+            bookCode: b.book || 'DK',
+            odds: parsedOdds,
+            tier: b.tier || 'GOOD',
+            customStake: null
+          });
+          state.slipTab = 'slip';
+          syncAfterSlipChange(); renderSlip(); renderGame();
+          toast(`Added ${b.label} (${b.book} ${b.odds})`);
+        };
+      });
 
       const direct = getGameDirectProps(g, slate).sort((a, b) => b.best.evPct - a.best.evPct);
       const others = slate.filter(r => r.prop.sport === g.lg && !direct.some(d => d.prop.id === r.prop.id)).sort((a, b) => (b.best.edgePct * b.audit.score) - (a.best.edgePct * a.audit.score));
@@ -2810,6 +2873,24 @@ return true;
       box.style.borderColor = g.color;
     }
 
+    function evaluateSlipItem(it) {
+      if (it && it.isGameBet) {
+        const odds = Number(it.odds) || -110;
+        const dec = odds > 0 ? 1 + odds / 100 : 1 + 100 / Math.abs(odds);
+        const imp = odds > 0 ? 100 / (odds + 100) : Math.abs(odds) / (Math.abs(odds) + 100);
+        const tierScore = it.tier === 'BEST' ? 86 : it.tier === 'GOOD' ? 75 : 62;
+        const tierGrade = it.tier === 'BEST' ? 'A' : it.tier === 'GOOD' ? 'B' : 'C';
+        const br = { code: it.bookCode || 'DK', line: '', odds, dec, imp, evPct: 0 };
+        return {
+          prop: { id: it.id, player: it.label, sport: it.sport || 'NFL', team: it.team || '', opp: it.opp || '', stat: '', defaultDir: it.tier || 'GAME', block: null },
+          best: br,
+          bookResults: [br],
+          audit: { grade: tierGrade, score: tierScore }
+        };
+      }
+      return evaluateLiveProp(getPropById(it.id));
+    }
+
     function renderSlip(syncBankrollInput) {
       updateSlipHeaderTabs();
       if (state.slipTab === 'tracker') { renderTrackerTab(); return; }
@@ -2817,7 +2898,7 @@ return true;
       if (!state.slip.length) {
         updateOverallSlipGrade([]);
         $('slipItems').innerHTML = `<div class="py-12 text-center text-xs text-[var(--muted-foreground)] space-y-2">
-          <div>Slip is empty. Tap <strong>+ Slip</strong> on any prop to grade it, see what happens if it hits, and log it to your Tracker.</div>
+          <div>Slip is empty. Tap <strong>+ Slip</strong> on any prop or game bet to grade it, see what happens if it hits, and move it to Tracked.</div>
           ${state.trackedBets.length ? `<button id="jumpTrackerEmptyBtn" type="button" class="text-[var(--link)] font-semibold hover:underline">View ${state.trackedBets.length} tracked bet${state.trackedBets.length === 1 ? '' : 's'} →</button>` : ''}
         </div>`;
         const jb = $('jumpTrackerEmptyBtn'); if (jb) jb.onclick = () => { state.slipTab = 'tracker'; renderSlip(); };
@@ -2825,13 +2906,13 @@ return true;
         return;
       }
 
-      const gc = {}; state.slip.forEach(it => { const p = getPropById(it.id), k = [p.team, p.opp].sort().join('-'); gc[k] = (gc[k] || 0) + 1; });
+      const gc = {}; state.slip.forEach(it => { const p = evaluateSlipItem(it).prop, k = [p.team, p.opp].sort().join('-'); gc[k] = (gc[k] || 0) + 1; });
       const corr = Object.values(gc).some(c => c > 1);
       const computedRows = [];
       const slipScores = [];
 
       const html = state.slip.map(it => {
-        const r = evaluateLiveProp(getPropById(it.id));
+        const r = evaluateSlipItem(it);
         const br = (it.bookCode && r.bookResults.find(x => x.code === it.bookCode)) || r.best;
         const hasCustom = typeof it.customStake === 'number' && Number.isFinite(it.customStake) && it.customStake > 0;
         const defaultQuote = 25;
@@ -2916,7 +2997,7 @@ return true;
       function updateSlipFooterOnly() {
         let fRisk = 0, fProfit = 0, fPayout = 0, fPDec = 1;
         state.slip.forEach(it => {
-          const r = evaluateLiveProp(getPropById(it.id));
+          const r = evaluateSlipItem(it);
           const br = (it.bookCode && r.bookResults.find(x => x.code === it.bookCode)) || r.best;
           const stake = computedRows.find(x => x.it === it).stake;
           fRisk += stake; fProfit += stake * (br.dec - 1); fPayout += stake * br.dec;
@@ -3124,6 +3205,7 @@ return true;
 
     document.querySelectorAll('.btab-pill').forEach(b => b.onclick = () => { state.boxTab = b.dataset.btab; renderLeagues(); });
     $('boxLeagueFilter').addEventListener('change', e => { state.boxLeague = e.target.value; renderLeagues(); });
+    if ($('outlierLeagueFilter')) $('outlierLeagueFilter').addEventListener('change', e => { state.outlierLeague = e.target.value; renderLeagues(); });
     if ($('manualRefreshBtn')) $('manualRefreshBtn').onclick = () => { tickLiveQuotes(); toast('Live quotes refreshed'); };
     $('booksRefreshBtn').onclick = () => { tickLiveQuotes(); toast('Live quotes refreshed'); };
     $('toggleAutoLiveBtn').onclick = () => {
