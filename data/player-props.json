@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-23T05:41:45.580Z",
+  "updatedAt": "2026-12-23T17:51:11.026Z",
   "eventsFetched": 2,
   "propsUpdated": 3,
   "totalProps": 3,
   "quota": {
-    "remaining": 477,
-    "used": 23,
+    "remaining": 468,
+    "used": 32,
     "buffer": 80
   },
   "errors": [],
@@ -21,28 +21,35 @@
       "awayTeam": "Denver Nuggets",
       "homeTeam": "Los Angeles Lakers",
       "commenceTime": "2026-12-24T03:10:00Z",
-      "fetchedAt": "2026-12-23T05:41:45.580Z",
+      "fetchedAt": "2026-12-23T17:51:11.026Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
           "line": 34.5,
-          "over": -125,
-          "under": -106,
-          "lastUpdate": "2026-12-23T05:40:40Z"
+          "over": -104,
+          "under": -128,
+          "lastUpdate": "2026-12-23T17:48:45Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 34.5,
-          "over": -120,
-          "under": -113,
-          "lastUpdate": "2026-12-23T05:41:25Z"
+          "over": -113,
+          "under": -120,
+          "lastUpdate": "2026-12-23T17:51:10Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
           "line": 34.5,
-          "over": -106,
-          "under": -120,
-          "lastUpdate": "2026-12-23T05:41:17Z"
+          "over": -105,
+          "under": -121,
+          "lastUpdate": "2026-12-23T17:50:55Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 34.5,
+          "over": -105,
+          "under": -125,
+          "lastUpdate": "2026-12-23T17:48:31Z"
         }
       }
     },
@@ -56,28 +63,35 @@
       "awayTeam": "Denver Nuggets",
       "homeTeam": "Los Angeles Lakers",
       "commenceTime": "2026-12-24T03:10:00Z",
-      "fetchedAt": "2026-12-23T05:41:45.580Z",
+      "fetchedAt": "2026-12-23T17:51:11.026Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
           "line": 43.5,
-          "over": -106,
-          "under": -125,
-          "lastUpdate": "2026-12-23T05:40:40Z"
+          "over": -110,
+          "under": -122,
+          "lastUpdate": "2026-12-23T17:48:45Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 43.5,
-          "over": -120,
-          "under": -113,
-          "lastUpdate": "2026-12-23T05:41:25Z"
+          "over": -121,
+          "under": -112,
+          "lastUpdate": "2026-12-23T17:51:10Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
           "line": 43.5,
-          "over": -110,
-          "under": -120,
-          "lastUpdate": "2026-12-23T05:41:17Z"
+          "over": -111,
+          "under": -119,
+          "lastUpdate": "2026-12-23T17:50:55Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 42.5,
+          "over": -120,
+          "under": -110,
+          "lastUpdate": "2026-12-23T17:48:31Z"
         }
       }
     },
@@ -91,28 +105,35 @@
       "awayTeam": "Portland Trail Blazers",
       "homeTeam": "Boston Celtics",
       "commenceTime": "2026-12-24T00:40:00Z",
-      "fetchedAt": "2026-12-23T05:41:45.580Z",
+      "fetchedAt": "2026-12-23T17:51:11.026Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
-          "line": 42.5,
-          "over": -112,
-          "under": -118,
-          "lastUpdate": "2026-12-23T05:41:45Z"
+          "line": 41.5,
+          "over": -114,
+          "under": -114,
+          "lastUpdate": "2026-12-23T17:51:07Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
-          "line": 41.5,
-          "over": -117,
-          "under": -113,
-          "lastUpdate": "2026-12-23T05:41:39Z"
+          "line": 42.5,
+          "over": -110,
+          "under": -119,
+          "lastUpdate": "2026-12-23T17:51:06Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
+          "line": 42.5,
+          "over": -114,
+          "under": -118,
+          "lastUpdate": "2026-12-23T17:50:00Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
           "line": 41.5,
-          "over": -127,
-          "under": -108,
-          "lastUpdate": "2026-12-23T05:41:26Z"
+          "over": -115,
+          "under": -115,
+          "lastUpdate": "2026-12-23T17:51:05Z"
         }
       }
     }
