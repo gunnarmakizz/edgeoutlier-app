@@ -144,6 +144,8 @@
     @media (prefers-reduced-motion: reduce) {
       .nav-slider, .fade-in, .slide-from-right, .slide-from-left, .back-btn-clean { transition: none !important; animation: none !important; }
     }
+    html[data-view-mode="simple"] .pro-only { display: none !important; }
+    html[data-view-mode="pro"] .simple-only { display: none !important; }
   </style>
 </head>
 <body class="min-h-screen text-sm">
@@ -267,7 +269,7 @@
           </div>
 
           <!-- Clean Player Box Score Table (Separated by League + Dropdown) -->
-          <div class="space-y-2.5 pt-2 border-t border-[var(--card-border)]">
+          <div class="pro-only space-y-2.5 pt-2 border-t border-[var(--card-border)]">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Standout Player Box Scores</div>
               <label class="inline-flex items-center gap-1.5 text-xs text-[var(--muted-foreground)]">
@@ -300,7 +302,7 @@
       </div>
 
       <!-- Live Cloud Slate (Auto-Updated from GitHub Cloud) -->
-      <div id="liveCloudSlateCard" class="surface-card overflow-hidden">
+      <div id="liveCloudSlateCard" class="pro-only surface-card overflow-hidden">
         <div class="px-4 py-3 border-b border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 class="font-bold text-sm sm:text-base flex items-center gap-2">
@@ -603,11 +605,15 @@
       </div>
 
       <div id="detailHeader" class="surface-card p-4 sm:p-5 space-y-3.5"></div>
-      <div id="teammateStrip" class="hidden"></div>
-      <div id="preBetAuditCard" class="surface-card p-4 sm:p-5 space-y-3.5"></div>
+      <div class="simple-only surface-card px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+        <span>Showing <strong class="text-[var(--foreground)]">Simple View</strong> (pick, best book &amp; recent hit rate).</span>
+        <button type="button" onclick="document.getElementById('viewModeToggleBtn').click()" class="font-semibold text-[var(--link)] hover:underline">Show full math &amp; charts (Pro) →</button>
+      </div>
+      <div id="teammateStrip" class="hidden pro-only"></div>
+      <div id="preBetAuditCard" class="pro-only surface-card p-4 sm:p-5 space-y-3.5"></div>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
-        <div class="lg:col-span-2 surface-card p-4 space-y-3">
+        <div class="pro-only lg:col-span-2 surface-card p-4 space-y-3">
           <div class="flex flex-wrap items-start justify-between gap-2">
             <div>
               <h2 class="font-bold text-sm sm:text-base">Live Sportsbook Timeframe</h2>
@@ -636,7 +642,7 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <div class="surface-card p-4 sm:p-5 space-y-3.5">
+        <div class="pro-only surface-card p-4 sm:p-5 space-y-3.5">
           <div class="flex items-start justify-between gap-2">
             <div>
               <h2 class="font-bold text-sm sm:text-base">Real Trend vs. Bad Defenders</h2>
@@ -724,7 +730,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.15.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.15.1 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -735,7 +741,7 @@
             <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">App Updates</span>
             <button id="checkUpdateBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Check for Updates</button>
           </div>
-          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.15.0 (build 21)</div>
+          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.15.1 (build 22)</div>
           <div class="flex flex-wrap gap-3 pt-0.5">
             <a href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Permanent APK Link ↗</a>
             <a href="https://gunnarmakizz.github.io/edgeoutlier-app/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Live Web App (PWA) ↗</a>
@@ -811,7 +817,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.15.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.15.1</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -1541,6 +1547,10 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
       return 'Skip';
     }
     function applyViewModeUI() {
+      const root = document.documentElement;
+      if (root && root.setAttribute) {
+        root.setAttribute('data-view-mode', state.simpleMode ? 'simple' : 'pro');
+      }
       const btn = $('viewModeToggleBtn');
       const lbl = $('viewModeLabel');
       if (lbl) lbl.textContent = state.simpleMode ? 'Simple' : 'Pro';
@@ -4119,8 +4129,8 @@ return true;
     }
 
     // In-App Update Check (Option 1: permanent EdgeOutlier-latest.apk + data/version.json)
-    const APP_VERSION_CODE = 21;
-    const APP_VERSION_NAME = '1.15.0';
+    const APP_VERSION_CODE = 22;
+    const APP_VERSION_NAME = '1.15.1';
     const VERSION_FEED_URL = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/version.json';
     const PERMANENT_APK_URL = 'https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk';
     async function checkForAppUpdate(manual) {
