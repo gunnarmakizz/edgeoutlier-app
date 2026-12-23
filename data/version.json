@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.13.0",
+  "versionCode": 19,
+  "versionName": "1.14.0",
   "releasedAt": "2026-12-23",
   "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
-  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.13.0.apk",
+  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.14.0.apk",
   "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
-  "sha256": "53e5e090f648efe856d00c367865ccac311b9066e477e50750db9dc8cd16d61d",
-  "notes": "Pinned permanent global search bar across all screens, upgraded for player props (multi-word matching, grade pill, best line/odds, one-tap + Slip button), live cloud games search, clean team short codes, and StatMuse fallback."
+  "sha256": "cc9aad42510f29b263e416769634e5cb061de3536287ce9a85bcb46f0fa01554",
+  "notes": "Disabled simulated odds drift completely, added LIVE/STALE/BASELINE proof-of-real-data badges on every prop card, and launched free-tier-safe daily real player props pipeline (scripts/fetch-player-props.mjs -> data/player-props.json)."
 }
