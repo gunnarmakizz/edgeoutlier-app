@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "1.14.0",
+  "versionCode": 20,
+  "versionName": "1.14.1",
   "releasedAt": "2026-12-23",
   "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
-  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.14.0.apk",
+  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.14.1.apk",
   "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
-  "sha256": "cc9aad42510f29b263e416769634e5cb061de3536287ce9a85bcb46f0fa01554",
-  "notes": "Disabled simulated odds drift completely, added LIVE/STALE/BASELINE proof-of-real-data badges on every prop card, and launched free-tier-safe daily real player props pipeline (scripts/fetch-player-props.mjs -> data/player-props.json)."
+  "sha256": "a15e865c36dc0b4f0dffed2cbc08b71217380fd6198ced7da0ad2778e339e182",
+  "notes": "Bug-fix audit: prevent stale baseline books from beating real sportsbooks, use real two-sided book devigging for EV math, preserve BetRivers in Player Detail summary, add LIVE/STALE/BASELINE badges in Detail & Search, and pick balanced main line in fetch-player-props.mjs."
 }
