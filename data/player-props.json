@@ -1,14 +1,120 @@
 {
   "source": "the-odds-api",
-  "updatedAt": null,
-  "eventsFetched": 0,
-  "propsUpdated": 0,
-  "totalProps": 0,
+  "updatedAt": "2026-12-23T05:41:45.580Z",
+  "eventsFetched": 2,
+  "propsUpdated": 3,
+  "totalProps": 3,
   "quota": {
-    "remaining": null,
-    "used": null,
+    "remaining": 477,
+    "used": 23,
     "buffer": 80
   },
   "errors": [],
-  "props": {}
+  "props": {
+    "luka-doncic-lal": {
+      "id": "luka-doncic-lal",
+      "player": "Luka Doncic",
+      "sport": "NBA",
+      "market": "player_points",
+      "stat": "PTS",
+      "eventId": "1331ce0cfba4f97459eee111124cdf66",
+      "awayTeam": "Denver Nuggets",
+      "homeTeam": "Los Angeles Lakers",
+      "commenceTime": "2026-12-24T03:10:00Z",
+      "fetchedAt": "2026-12-23T05:41:45.580Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 34.5,
+          "over": -125,
+          "under": -106,
+          "lastUpdate": "2026-12-23T05:40:40Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 34.5,
+          "over": -120,
+          "under": -113,
+          "lastUpdate": "2026-12-23T05:41:25Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 34.5,
+          "over": -106,
+          "under": -120,
+          "lastUpdate": "2026-12-23T05:41:17Z"
+        }
+      }
+    },
+    "nikola-jokic-den": {
+      "id": "nikola-jokic-den",
+      "player": "Nikola Jokic",
+      "sport": "NBA",
+      "market": "player_points_rebounds_assists",
+      "stat": "PRA",
+      "eventId": "1331ce0cfba4f97459eee111124cdf66",
+      "awayTeam": "Denver Nuggets",
+      "homeTeam": "Los Angeles Lakers",
+      "commenceTime": "2026-12-24T03:10:00Z",
+      "fetchedAt": "2026-12-23T05:41:45.580Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 43.5,
+          "over": -106,
+          "under": -125,
+          "lastUpdate": "2026-12-23T05:40:40Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 43.5,
+          "over": -120,
+          "under": -113,
+          "lastUpdate": "2026-12-23T05:41:25Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 43.5,
+          "over": -110,
+          "under": -120,
+          "lastUpdate": "2026-12-23T05:41:17Z"
+        }
+      }
+    },
+    "jayson-tatum-bos": {
+      "id": "jayson-tatum-bos",
+      "player": "Jayson Tatum",
+      "sport": "NBA",
+      "market": "player_points_rebounds_assists",
+      "stat": "PRA",
+      "eventId": "69f628aec5d6e8c8d01f3ed078188c6e",
+      "awayTeam": "Portland Trail Blazers",
+      "homeTeam": "Boston Celtics",
+      "commenceTime": "2026-12-24T00:40:00Z",
+      "fetchedAt": "2026-12-23T05:41:45.580Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 42.5,
+          "over": -112,
+          "under": -118,
+          "lastUpdate": "2026-12-23T05:41:45Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 41.5,
+          "over": -117,
+          "under": -113,
+          "lastUpdate": "2026-12-23T05:41:39Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 41.5,
+          "over": -127,
+          "under": -108,
+          "lastUpdate": "2026-12-23T05:41:26Z"
+        }
+      }
+    }
+  }
 }
