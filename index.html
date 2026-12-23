@@ -681,7 +681,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.4.2 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.5.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -755,7 +755,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.4.2</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.5.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -991,6 +991,79 @@
       EDM: { code:'EDM', league:'NHL', name:'Oilers',      fullName:'Edmonton Oilers',        opp:'SJS', oppName:'San Jose Sharks',       isHome:true,  gameTime:'Next · 9:00 PM',   lineNote:'EDM -1.5 · O/U 6.5',         oppDefRank:30 },
       MIN: { code:'MIN', league:'NHL', name:'Wild',        fullName:'Minnesota Wild',         opp:'STL', oppName:'St. Louis Blues',       isHome:true,  gameTime:'Next · 8:00 PM',   lineNote:'MIN -155 · O/U 5.5',         oppDefRank:22 }
     };
+
+    // Populate all 32 NFL, 30 NBA, and 32 NHL teams (94 total) without overwriting existing keys.
+    (function registerAllMajorLeagueTeams() {
+      const ALL = [
+        // NFL (32)
+        ['NFL','ARI','Cardinals','Arizona Cardinals'],['NFL','ATL','Falcons','Atlanta Falcons'],
+        ['NFL','BAL','Ravens','Baltimore Ravens'],['NFL','BUF','Bills','Buffalo Bills'],
+        ['NFL','CAR','Panthers','Carolina Panthers'],['NFL','CHI','Bears','Chicago Bears'],
+        ['NFL','CIN','Bengals','Cincinnati Bengals'],['NFL','CLE','Browns','Cleveland Browns'],
+        ['NFL','DAL_NFL','Cowboys','Dallas Cowboys'],['NFL','DEN_NFL','Broncos','Denver Broncos'],
+        ['NFL','DET','Lions','Detroit Lions'],['NFL','GB','Packers','Green Bay Packers'],
+        ['NFL','HOU','Texans','Houston Texans'],['NFL','IND','Colts','Indianapolis Colts'],
+        ['NFL','JAX','Jaguars','Jacksonville Jaguars'],['NFL','KC','Chiefs','Kansas City Chiefs'],
+        ['NFL','LV','Raiders','Las Vegas Raiders'],['NFL','LAC','Chargers','Los Angeles Chargers'],
+        ['NFL','LAR','Rams','Los Angeles Rams'],['NFL','MIA_NFL','Dolphins','Miami Dolphins'],
+        ['NFL','MIN_NFL','Vikings','Minnesota Vikings'],['NFL','NE','Patriots','New England Patriots'],
+        ['NFL','NO','Saints','New Orleans Saints'],['NFL','NYG','Giants','New York Giants'],
+        ['NFL','NYJ','Jets','New York Jets'],['NFL','PHI','Eagles','Philadelphia Eagles'],
+        ['NFL','PIT','Steelers','Pittsburgh Steelers'],['NFL','SF','49ers','San Francisco 49ers'],
+        ['NFL','SEA','Seahawks','Seattle Seahawks'],['NFL','TB','Buccaneers','Tampa Bay Buccaneers'],
+        ['NFL','TEN','Titans','Tennessee Titans'],['NFL','WAS','Commanders','Washington Commanders'],
+        // NBA (30)
+        ['NBA','ATL_NBA','Hawks','Atlanta Hawks'],['NBA','BOS','Celtics','Boston Celtics'],
+        ['NBA','BKN','Nets','Brooklyn Nets'],['NBA','CHA','Hornets','Charlotte Hornets'],
+        ['NBA','CHI_NBA','Bulls','Chicago Bulls'],['NBA','CLE_NBA','Cavaliers','Cleveland Cavaliers'],
+        ['NBA','DAL','Mavericks','Dallas Mavericks'],['NBA','DEN','Nuggets','Denver Nuggets'],
+        ['NBA','DET_NBA','Pistons','Detroit Pistons'],['NBA','GSW','Warriors','Golden State Warriors'],
+        ['NBA','HOU_NBA','Rockets','Houston Rockets'],['NBA','IND_NBA','Pacers','Indiana Pacers'],
+        ['NBA','LAC_NBA','Clippers','Los Angeles Clippers'],['NBA','LAL','Lakers','Los Angeles Lakers'],
+        ['NBA','MEM','Grizzlies','Memphis Grizzlies'],['NBA','MIA','Heat','Miami Heat'],
+        ['NBA','MIL','Bucks','Milwaukee Bucks'],['NBA','MIN_NBA','Timberwolves','Minnesota Timberwolves'],
+        ['NBA','NOP','Pelicans','New Orleans Pelicans'],['NBA','NYK','Knicks','New York Knicks'],
+        ['NBA','OKC','Thunder','Oklahoma City Thunder'],['NBA','ORL','Magic','Orlando Magic'],
+        ['NBA','PHI_NBA','76ers','Philadelphia 76ers'],['NBA','PHX','Suns','Phoenix Suns'],
+        ['NBA','POR','Trail Blazers','Portland Trail Blazers'],['NBA','SAC','Kings','Sacramento Kings'],
+        ['NBA','SAS','Spurs','San Antonio Spurs'],['NBA','TOR','Raptors','Toronto Raptors'],
+        ['NBA','UTA','Jazz','Utah Jazz'],['NBA','WAS_NBA','Wizards','Washington Wizards'],
+        // NHL (32)
+        ['NHL','ANA','Ducks','Anaheim Ducks'],['NHL','BOS_NHL','Bruins','Boston Bruins'],
+        ['NHL','BUF_NHL','Sabres','Buffalo Sabres'],['NHL','CGY','Flames','Calgary Flames'],
+        ['NHL','CAR_NHL','Hurricanes','Carolina Hurricanes'],['NHL','CHI_NHL','Blackhawks','Chicago Blackhawks'],
+        ['NHL','COL','Avalanche','Colorado Avalanche'],['NHL','CBJ','Blue Jackets','Columbus Blue Jackets'],
+        ['NHL','DAL_NHL','Stars','Dallas Stars'],['NHL','DET_NHL','Red Wings','Detroit Red Wings'],
+        ['NHL','EDM','Oilers','Edmonton Oilers'],['NHL','FLA','Panthers','Florida Panthers'],
+        ['NHL','LAK','Kings','Los Angeles Kings'],['NHL','MIN','Wild','Minnesota Wild'],
+        ['NHL','MTL','Canadiens','Montreal Canadiens'],['NHL','NSH','Predators','Nashville Predators'],
+        ['NHL','NJD','Devils','New Jersey Devils'],['NHL','NYI','Islanders','New York Islanders'],
+        ['NHL','NYR','Rangers','New York Rangers'],['NHL','OTT','Senators','Ottawa Senators'],
+        ['NHL','PHI_NHL','Flyers','Philadelphia Flyers'],['NHL','PIT_NHL','Penguins','Pittsburgh Penguins'],
+        ['NHL','SJS','Sharks','San Jose Sharks'],['NHL','SEA_NHL','Kraken','Seattle Kraken'],
+        ['NHL','STL','Blues','St. Louis Blues'],['NHL','TBL','Lightning','Tampa Bay Lightning'],
+        ['NHL','TOR_NHL','Maple Leafs','Toronto Maple Leafs'],['NHL','UTA_NHL','Mammoth','Utah Mammoth'],
+        ['NHL','VAN','Canucks','Vancouver Canucks'],['NHL','VGK','Golden Knights','Vegas Golden Knights'],
+        ['NHL','WSH','Capitals','Washington Capitals'],['NHL','WPG','Jets','Winnipeg Jets']
+      ];
+      for (const [league, key, name, fullName] of ALL) {
+        if (!TEAMS[key]) {
+          TEAMS[key] = {
+            code: key,
+            shortCode: key.split('_')[0],
+            league,
+            name,
+            fullName,
+            opp: '',
+            oppName: 'See Live Slate',
+            isHome: true,
+            gameTime: 'Check Live Slate',
+            lineNote: 'Searchable · Live Cloud Odds',
+            oppDefRank: null
+          };
+        }
+      }
+    })();
 
     function genLog(seed, avg, sd, opp, oppRanks, opts) {
       let s = seed >>> 0;
@@ -2970,31 +3043,56 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       });
     }
 
-    // Hardened, smoother touch swipe between top-level categories (Home ↔ Teams ↔ Players ↔ Live Books)
-    const mainEl = $('appMain');
-    if (mainEl) {
+    // Smooth touch swipe navigation:
+    // - Left/Right on top-level tabs: Home ↔ Teams ↔ Players ↔ Live Books
+    // - Right swipe on Detail / Game pages: go back cleanly
+    const swipeRoot = $('appMain') || document.body;
+    if (swipeRoot) {
       let sx = 0, sy = 0, st = 0, ignoreSwipe = false;
-      mainEl.addEventListener('touchstart', e => {
-        if (!e.touches || e.touches.length !== 1) { ignoreSwipe = true; return; }
+      const isModalOpen = () => {
+        if (state.slipOpen) return true;
+        for (const id of ['ageGateBackdrop', 'settingsBackdrop', 'favBackdrop']) {
+          const el = $(id);
+          if (el && !el.classList.contains('pointer-events-none')) return true;
+        }
+        return false;
+      };
+      swipeRoot.addEventListener('touchstart', e => {
+        if (!e.touches || e.touches.length !== 1 || isModalOpen()) { ignoreSwipe = true; return; }
         const t = e.touches[0];
         const target = e.target;
-        ignoreSwipe = !!(target && target.closest && target.closest('table, .overflow-x-auto, .ticker-scroll, .nav-shell, input, select, textarea, svg, [data-no-swipe]'));
+        ignoreSwipe = !!(target && target.closest && target.closest('table, .overflow-x-auto, .nav-shell, input, select, textarea, svg, [data-no-swipe]'));
         sx = t.clientX; sy = t.clientY; st = Date.now();
       }, { passive: true });
-      mainEl.addEventListener('touchcancel', () => { ignoreSwipe = true; }, { passive: true });
-      mainEl.addEventListener('touchend', e => {
-        if (ignoreSwipe || state.slipOpen) return;
-        const idx = NAV_ORDER.indexOf(state.view);
-        if (idx === -1) return;
+      swipeRoot.addEventListener('touchcancel', () => { ignoreSwipe = true; }, { passive: true });
+      swipeRoot.addEventListener('touchend', e => {
+        if (ignoreSwipe || isModalOpen()) return;
         const t = e.changedTouches && e.changedTouches[0];
         if (!t) return;
         const dx = t.clientX - sx, dy = t.clientY - sy, dt = Date.now() - st;
-        if (dt < 600 && Math.abs(dx) > 68 && Math.abs(dx) > Math.abs(dy) * 1.8) {
-          const nextIdx = dx < 0 ? Math.min(NAV_ORDER.length - 1, idx + 1) : Math.max(0, idx - 1);
-          if (nextIdx !== idx) {
-            if (NAV_ORDER[nextIdx] === 'leagues') { state.league = 'ALL'; state.team = 'ALL'; }
-            switchView(NAV_ORDER[nextIdx]);
-          }
+        if (dt >= 700 || Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.35) return;
+
+        // Swipe right to go back on sub-pages
+        if (dx > 0 && state.view === 'detail') {
+          const bb = $('backBtn');
+          if (bb) bb.click();
+          else switchView('players');
+          return;
+        }
+        if (dx > 0 && state.view === 'game') {
+          const gb = $('gameBackBtn');
+          if (gb) gb.click();
+          else switchView('leagues');
+          return;
+        }
+
+        // Left/Right between top-level tabs
+        const idx = NAV_ORDER.indexOf(state.view);
+        if (idx === -1) return;
+        const nextIdx = dx < 0 ? Math.min(NAV_ORDER.length - 1, idx + 1) : Math.max(0, idx - 1);
+        if (nextIdx !== idx) {
+          if (NAV_ORDER[nextIdx] === 'leagues') { state.league = 'ALL'; state.team = 'ALL'; }
+          switchView(NAV_ORDER[nextIdx]);
         }
       }, { passive: true });
     }
