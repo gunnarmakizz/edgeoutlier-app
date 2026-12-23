@@ -213,7 +213,7 @@
         <button id="dismissUpdateBannerBtn" type="button" class="px-1.5 py-1 text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Dismiss update banner">✕</button>
       </div>
     </div>
-<p role="note" style="border:1px solid var(--primary);color:var(--foreground);background:color-mix(in srgb,var(--primary) 8%,var(--card));border-radius:8px;padding:8px 12px;font-size:12px;"><strong>Data Note:</strong> Player game logs (NFL, NBA &amp; NHL) auto-sync nightly from real public box scores via GitHub Cloud. Player prop lines &amp; simulated movement are illustrative — verify final lines with a licensed sportsbook before wagering.</p>
+<p role="note" style="border:1px solid var(--primary);color:var(--foreground);background:color-mix(in srgb,var(--primary) 8%,var(--card));border-radius:8px;padding:8px 12px;font-size:12px;"><strong>Data Note:</strong> Simulated odds movement is <strong>OFF</strong>. Player game logs &amp; team facts sync nightly via free GitHub Cloud, and games/moneylines sync 2×/day from The Odds API. Prop cards labeled <strong>LIVE</strong> show real fetched sportsbook odds; <strong>BASELINE</strong> cards show reference lines until a real quote is posted — always verify final lines at your sportsbook.</p>
 
     <!-- Breadcrumb Bar -->
     <div id="breadcrumbBar" class="flex flex-wrap items-center justify-between gap-2 text-xs"></div>
@@ -721,7 +721,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.13.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.14.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -732,7 +732,7 @@
             <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">App Updates</span>
             <button id="checkUpdateBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Check for Updates</button>
           </div>
-          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.13.0 (build 18)</div>
+          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.14.0 (build 19)</div>
           <div class="flex flex-wrap gap-3 pt-0.5">
             <a href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Permanent APK Link ↗</a>
             <a href="https://gunnarmakizz.github.io/edgeoutlier-app/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Live Web App (PWA) ↗</a>
@@ -808,7 +808,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.13.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.14.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -1573,32 +1573,35 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
       if (fb) fb.textContent = state.favTeams.length;
     }
 
+    function fmtAgeShort(isoStr) {
+      const ts = Date.parse(isoStr || '');
+      if (!Number.isFinite(ts)) return '';
+      const mins = Math.max(0, Math.round((Date.now() - ts) / 60000));
+      if (mins < 60) return `${mins}m ago`;
+      const hrs = Math.round(mins / 60);
+      if (hrs < 48) return `${hrs}h ago`;
+      return `${Math.round(hrs / 24)}d ago`;
+    }
+    function realPropBadgeHtml(propId) {
+      const meta = (window.__realPropMeta && window.__realPropMeta[propId]) || null;
+      if (!meta || !meta.book) {
+        return `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide border" style="border-color:var(--card-border);color:var(--muted-foreground);" title="Reference baseline — no live sportsbook prop quote fetched for this game yet">BASELINE</span>`;
+      }
+      const ts = Date.parse(meta.fetchedAt || '');
+      const ageHrs = Number.isFinite(ts) ? (Date.now() - ts) / 3600000 : 999;
+      const stale = ageHrs > 24;
+      const col = stale ? 'var(--warning)' : 'var(--success)';
+      const label = stale ? `STALE · ${meta.book}` : `LIVE · ${meta.book}`;
+      const age = fmtAgeShort(meta.fetchedAt);
+      return `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide tabular-nums" style="background:color-mix(in srgb,${col} 14%,transparent);color:${col};" title="Real quote from The Odds API (${esc(meta.fetchedAt || '')})">${stale ? '' : '● '}${esc(label)}${age ? ` · ${esc(age)}` : ''}</span>`;
+    }
     function tickLiveQuotes() {
-      RAW_PROPS.forEach(p => {
-        BOOK_ORDER.forEach(code => {
-          const q = liveQuotes[p.id][code];
-          const nextP = Math.max(0.30, Math.min(0.72, americanToImplied(q.odds) + (Math.random() - 0.5) * (code === 'KAL' ? 0.012 : code === 'PIN' ? 0.004 : 0.007)));
-          q.odds = probToAmerican(nextP);
-          q.history.LIVE.shift(); q.history.LIVE.push(nextP);
-          q.history['1H'][6] = nextP; q.history['6H'][6] = nextP; q.history['24H'][6] = nextP; q.history['7D'][6] = nextP;
-        });
-      });
+      // Simulated random odds drift is permanently disabled.
+      // Quotes only change when real data is fetched from GitHub Cloud.
+      if (typeof syncPlayerPropsSnapshot === 'function') syncPlayerPropsSnapshot(true);
+      if (typeof syncCloudFeedSnapshot === 'function') syncCloudFeedSnapshot(true);
       state.lastUpdated = new Date();
       updateTimestampUI();
-      // Bug #4 fix: keep slip synced when open, avoid clobbering active search/stake input focus
-      const ae = document.activeElement;
-      const activeId = ae ? (ae.id || '') : '';
-      const inSlipField = !!(ae && ae.dataset && (ae.dataset.stakeId || ae.dataset.parlayStake));
-      const typing = activeId === 'searchInput' || activeId === 'teamSearchInput' || activeId === 'bankrollInput' || activeId === 'globalSearchInput' || inSlipField || !!(ae && ae.tagName === 'SELECT');
-      if (!typing) {
-        if (state.view === 'leagues') renderLeagues();
-        else if (state.view === 'teams' && state.team !== 'ALL') renderTeams();
-        else if (state.view === 'players') renderPlayers();
-        else if (state.view === 'books') renderBooks();
-        else if (state.view === 'game') renderGame();
-        else if (state.view === 'detail') renderDetail();
-      }
-      if (state.slipOpen && activeId !== 'bankrollInput' && !inSlipField && !(ae && ae.tagName === 'SELECT') && state.slipTab === 'slip') renderSlip();
     }
 
     function filterSplit(games, key, prop) {
@@ -2204,9 +2207,10 @@ const open = slate.filter(r => !r.prop.block);
           <div class="rounded py-1" style="background:color-mix(in srgb,var(--content) 50%,transparent);"><div class="font-bold">${r.sL10.hits}/${r.sL10.decis}</div><div class="text-[var(--muted-foreground)]">L10 Hit</div></div>
         </div>
         <p class="text-xs text-[var(--muted-foreground)] line-clamp-2">${esc(p.recentLive)}</p>
-        <div class="flex items-center justify-between pt-2 mt-auto border-t border-[var(--card-border)]">
+        <div class="flex items-center justify-between gap-2 pt-2 mt-auto border-t border-[var(--card-border)]">
           ${p.block ? `<button type="button" disabled title="${esc(p.block)}" class="px-2.5 py-1 rounded text-xs font-semibold border opacity-60 cursor-not-allowed" style="border-color:var(--error);color:var(--error);">Blocked</button>` : `<button type="button" data-addslip="${p.id}" class="px-2.5 py-1 rounded text-xs font-semibold border" style="${inSlip ? 'background:color-mix(in srgb,var(--success) 15%,transparent);border-color:var(--success);color:var(--success);' : 'border-color:var(--border);'}">${inSlip ? 'In Slip ✓' : '+ Slip'}</button>`}
-          <span class="text-xs font-semibold text-[var(--link)]">Audit &amp; Books →</span>
+          ${realPropBadgeHtml(p.id)}
+          <span class="text-xs font-semibold text-[var(--link)] shrink-0">Audit →</span>
         </div>
       </article>`;
     }
@@ -3462,12 +3466,15 @@ return true;
     const DEFAULT_CLOUD_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/live-data.json';
     const DEFAULT_GAME_LOGS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/game-logs.json';
     const DEFAULT_TEAM_FACTS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/team-facts.json';
+    const DEFAULT_PLAYER_PROPS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/player-props.json';
     const CLOUD_CACHE_KEY = 'edgeoutlier_cloud_cache_v1';
     const LOGS_CACHE_KEY = 'edgeoutlier_gamelogs_cache_v1';
     const TEAM_FACTS_CACHE_KEY = 'edgeoutlier_teamfacts_cache_v1';
+    const PROPS_CACHE_KEY = 'edgeoutlier_playerprops_cache_v1';
     let cloudLeagueFilter = 'ALL';
     let cloudSnapshot = null;
     let teamFactsSnapshot = null;
+    window.__realPropMeta = window.__realPropMeta || {};
     try {
       const cached = localStorage.getItem(CLOUD_CACHE_KEY);
       if (cached) cloudSnapshot = JSON.parse(cached);
@@ -3476,6 +3483,73 @@ return true;
       const cachedFacts = localStorage.getItem(TEAM_FACTS_CACHE_KEY);
       if (cachedFacts) teamFactsSnapshot = JSON.parse(cachedFacts);
     } catch (e) {}
+    function applyRealPlayerPropsSnapshot(snap) {
+      if (!snap || !snap.props || typeof snap.props !== 'object') return 0;
+      let applied = 0;
+      for (const [propId, entry] of Object.entries(snap.props)) {
+        const p = RAW_PROPS.find(x => x.id === propId);
+        if (!p || !entry || !entry.books || typeof entry.books !== 'object') continue;
+        if (!liveQuotes[propId]) continue;
+        const wantUnder = p.defaultDir === 'UNDER';
+        let bestBook = null;
+        let bestOdds = -Infinity;
+        let count = 0;
+        for (const [code, b] of Object.entries(entry.books)) {
+          if (!liveQuotes[propId][code] || !b) continue;
+          const price = wantUnder ? (b.under ?? b.over) : (b.over ?? b.under);
+          if (typeof price !== 'number' || !Number.isFinite(price)) continue;
+          liveQuotes[propId][code].odds = price;
+          if (typeof b.line === 'number' && Number.isFinite(b.line)) {
+            liveQuotes[propId][code].line = b.line;
+          }
+          const imp = americanToImplied(price);
+          if (imp > 0 && imp < 1 && liveQuotes[propId][code].history && Array.isArray(liveQuotes[propId][code].history.LIVE)) {
+            liveQuotes[propId][code].history.LIVE[liveQuotes[propId][code].history.LIVE.length - 1] = imp;
+          }
+          count += 1;
+          if (price > bestOdds) {
+            bestOdds = price;
+            bestBook = code;
+          }
+        }
+        if (count > 0 && bestBook) {
+          window.__realPropMeta[propId] = {
+            book: bestBook,
+            fetchedAt: entry.fetchedAt || snap.updatedAt || null,
+            booksCount: count,
+          };
+          applied += 1;
+        }
+      }
+      return applied;
+    }
+    try {
+      const cachedProps = localStorage.getItem(PROPS_CACHE_KEY);
+      if (cachedProps) applyRealPlayerPropsSnapshot(JSON.parse(cachedProps));
+    } catch (e) {}
+    async function syncPlayerPropsSnapshot(silent) {
+      const cacheBust = Math.floor(Date.now() / 60000);
+      try {
+        const resp = await fetch(`${DEFAULT_PLAYER_PROPS_FEED}?t=${cacheBust}`, { headers: { Accept: 'application/json' } });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const snap = await resp.json();
+        try { localStorage.setItem(PROPS_CACHE_KEY, JSON.stringify(snap)); } catch (e) {}
+        const n = applyRealPlayerPropsSnapshot(snap);
+        if (n > 0) {
+          if (state.view === 'leagues') renderLeagues();
+          else if (state.view === 'players') renderPlayers();
+          else if (state.view === 'books') renderBooks();
+          else if (state.view === 'detail') renderDetail();
+          if (!silent) toast(`Loaded ${n} real live player prop${n === 1 ? '' : 's'}`);
+        } else if (!silent) {
+          toast('No live player prop quotes posted yet (baseline shown)');
+        }
+        return n;
+      } catch (err) {
+        if (!silent) toast('Real props feed unreachable — keeping cached/baseline');
+        return 0;
+      }
+    }
     async function syncTeamFactsSnapshot(silent) {
       const cacheBust = Math.floor(Date.now() / 60000);
       try {
@@ -3935,14 +4009,14 @@ return true;
     });
     window.addEventListener('themechange', () => switchView(state.view));
 
-    setInterval(() => { if (state.autoLive) tickLiveQuotes(); }, 15000);
+    setInterval(() => { if (state.autoLive) tickLiveQuotes(); }, 300000);
 
     document.querySelectorAll('.clg-pill').forEach(btn => btn.onclick = () => {
       cloudLeagueFilter = btn.dataset.clg || 'ALL';
       renderLiveCloudSlate();
     });
     if ($('cloudSlateRefreshBtn')) {
-      $('cloudSlateRefreshBtn').onclick = () => { syncCloudFeedSnapshot(false); syncGameLogsSnapshot(true); syncTeamFactsSnapshot(true); };
+      $('cloudSlateRefreshBtn').onclick = () => { syncCloudFeedSnapshot(false); syncPlayerPropsSnapshot(false); syncGameLogsSnapshot(true); syncTeamFactsSnapshot(true); };
     }
     if ($('statMuseQuickBar')) {
       $('statMuseQuickBar').addEventListener('submit', e => {
@@ -3956,8 +4030,8 @@ return true;
     }
 
     // In-App Update Check (Option 1: permanent EdgeOutlier-latest.apk + data/version.json)
-    const APP_VERSION_CODE = 18;
-    const APP_VERSION_NAME = '1.13.0';
+    const APP_VERSION_CODE = 19;
+    const APP_VERSION_NAME = '1.14.0';
     const VERSION_FEED_URL = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/version.json';
     const PERMANENT_APK_URL = 'https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk';
     async function checkForAppUpdate(manual) {
@@ -4003,6 +4077,7 @@ return true;
       $('ageGateBackdrop').classList.remove('opacity-0', 'pointer-events-none');
     }
     syncCloudFeedSnapshot(true);
+    syncPlayerPropsSnapshot(true);
     syncGameLogsSnapshot(true);
     syncTeamFactsSnapshot(true);
     checkForAppUpdate(false);
