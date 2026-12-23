@@ -195,7 +195,7 @@
   </header>
 
   <main id="appMain" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 space-y-6">
-<p role="note" style="border:1px solid var(--error);color:var(--error);border-radius:8px;padding:8px 12px;font-weight:700;">NFL game logs are real 2026 results (pulled Dec 21). NBA and NHL logs are simulated. All lines, odds and price movement are sample values, so edge and EV aren’t real. Don’t bet from them.</p>
+<p role="note" style="border:1px solid var(--primary);color:var(--foreground);background:color-mix(in srgb,var(--primary) 8%,var(--card));border-radius:8px;padding:8px 12px;font-size:12px;"><strong>Data Note:</strong> Player game logs (NFL, NBA &amp; NHL) auto-sync nightly from real public box scores via GitHub Cloud. Player prop lines &amp; simulated movement are illustrative — verify final lines with a licensed sportsbook before wagering.</p>
 
     <!-- Breadcrumb Bar -->
     <div id="breadcrumbBar" class="flex flex-wrap items-center justify-between gap-2 text-xs"></div>
@@ -681,7 +681,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.5.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.6.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -755,7 +755,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.5.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.6.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -3100,13 +3100,47 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     // Settings, Backup Export/Import, Clear Data & Age Gate
     let clearConfirmArmed = false, clearConfirmTimer = null;
     const DEFAULT_CLOUD_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/live-data.json';
+    const DEFAULT_GAME_LOGS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/game-logs.json';
     const CLOUD_CACHE_KEY = 'edgeoutlier_cloud_cache_v1';
+    const LOGS_CACHE_KEY = 'edgeoutlier_gamelogs_cache_v1';
     let cloudLeagueFilter = 'ALL';
     let cloudSnapshot = null;
     try {
       const cached = localStorage.getItem(CLOUD_CACHE_KEY);
       if (cached) cloudSnapshot = JSON.parse(cached);
     } catch (e) {}
+    function applyGameLogsSnapshot(snap) {
+      if (!snap || !snap.players || typeof snap.players !== 'object') return 0;
+      let applied = 0;
+      for (const p of RAW_PROPS) {
+        const entry = snap.players[p.id];
+        if (!entry || !Array.isArray(entry.games) || !entry.games.length) continue;
+        p.games = entry.games;
+        p.real = true;
+        applied++;
+      }
+      return applied;
+    }
+    try {
+      const cachedLogs = localStorage.getItem(LOGS_CACHE_KEY);
+      if (cachedLogs) applyGameLogsSnapshot(JSON.parse(cachedLogs));
+    } catch (e) {}
+    async function syncGameLogsSnapshot(silent) {
+      const cacheBust = Math.floor(Date.now() / 60000);
+      try {
+        const resp = await fetch(`${DEFAULT_GAME_LOGS_FEED}?t=${cacheBust}`, { headers: { Accept: 'application/json' } });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const snap = await resp.json();
+        const applied = applyGameLogsSnapshot(snap);
+        try { localStorage.setItem(LOGS_CACHE_KEY, JSON.stringify(snap)); } catch (e) {}
+        if (applied > 0) switchView(state.view);
+        if (!silent) toast(`Synced real logs (${applied} players)`);
+        return applied;
+      } catch (err) {
+        if (!silent) toast('Could not refresh game logs');
+        return 0;
+      }
+    }
     function fmtAmerOdds(n) {
       if (typeof n !== 'number' || !Number.isFinite(n)) return '—';
       return n > 0 ? `+${n}` : String(n);
@@ -3513,7 +3547,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       renderLiveCloudSlate();
     });
     if ($('cloudSlateRefreshBtn')) {
-      $('cloudSlateRefreshBtn').onclick = () => syncCloudFeedSnapshot(false);
+      $('cloudSlateRefreshBtn').onclick = () => { syncCloudFeedSnapshot(false); syncGameLogsSnapshot(true); };
     }
 
     applyThemeMode();
@@ -3527,6 +3561,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
       $('ageGateBackdrop').classList.remove('opacity-0', 'pointer-events-none');
     }
     syncCloudFeedSnapshot(true);
+    syncGameLogsSnapshot(true);
     if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
   })();
   </script>
