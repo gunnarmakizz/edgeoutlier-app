@@ -1,0 +1,42 @@
+name: Update Real Player Props
+
+on:
+  schedule:
+    # Once daily at 9:15 AM PT (right after live-data.json updates at 8:00 AM PT)
+    # Fetches up to 2 featured games using remaining free-tier credits with safety buffer.
+    - cron: '15 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-props:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch real player props (free-tier safe)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          MAX_EVENTS: '2'
+          MIN_CREDITS_BUFFER: '80'
+        run: node scripts/fetch-player-props.mjs
+
+      - name: Commit updated player-props.json
+        run: |
+          if git diff --quiet data/player-props.json; then
+            echo "No changes to player-props.json"
+            exit 0
+          fi
+          git config user.name "EdgeOutlier Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/player-props.json
+          git commit -m "chore: auto-update real player props"
+          git push
