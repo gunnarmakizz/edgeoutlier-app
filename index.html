@@ -170,16 +170,7 @@
           <button data-nav="books" type="button" class="nav-tab flex-1 sm:flex-initial px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold whitespace-nowrap">Live Books</button>
         </nav>
 
-        <!-- Global Search Bar -->
-        <div id="globalSearchWrap" class="relative order-3 lg:order-3 w-full lg:w-auto lg:flex-1 lg:max-w-[290px]">
-          <svg class="w-3.5 h-3.5 absolute left-2.5 top-1/2 -translate-y-1/2 text-[var(--muted-foreground)] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="globalSearchInput" type="search" autocomplete="off" placeholder="Search players, teams, games..." aria-label="Global search" class="w-full pl-8 pr-8 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] transition focus:border-[var(--primary)]" />
-          <kbd id="searchKeyHint" class="hidden sm:inline-flex items-center justify-center px-1.5 py-0.5 rounded border border-[var(--border)] text-xs leading-none text-[var(--muted-foreground)] absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none" style="background: var(--card);">/</kbd>
-          <button id="globalSearchClear" type="button" aria-label="Clear search" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] px-1">✕</button>
-          <div id="globalSearchResults" class="hidden absolute left-0 right-0 top-[calc(100%+6px)] z-50 rounded-xl border border-[var(--border)] bg-[var(--card)] shadow-2xl max-h-[65vh] overflow-y-auto"></div>
-        </div>
-
-        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0 order-2 lg:order-4">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0 order-2 lg:order-3">
           <button id="toggleAutoLiveBtn" type="button" title="Toggle live 15s quote updates" class="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-[var(--border)] text-xs font-semibold transition">
             <span id="liveDotEl" class="w-2 h-2 rounded-full live-dot" style="background: var(--success);"></span>
             <span id="liveBtnLabel">Live</span>
@@ -194,6 +185,17 @@
             <span>Slip</span>
             <span id="slipBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full text-xs font-bold tabular-nums" style="background: color-mix(in srgb, var(--primary-foreground) 22%, transparent);">0</span>
           </button>
+        </div>
+      </div>
+
+      <!-- Pinned Permanent Global Search Bar (always visible on every screen) -->
+      <div class="pb-2.5 pt-0.5 border-t border-[var(--card-border)]/70">
+        <div id="globalSearchWrap" class="relative w-full">
+          <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted-foreground)] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="globalSearchInput" type="search" autocomplete="off" placeholder="Search player props (Josh Allen, PTS, Rush Yds), teams, games..." aria-label="Pinned global search" class="w-full pl-9 pr-10 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm text-[var(--foreground)] placeholder:text-[var(--placeholder)] transition focus:outline-none focus:border-[var(--primary)]" />
+          <kbd id="searchKeyHint" class="hidden sm:inline-flex items-center justify-center px-1.5 py-0.5 rounded border border-[var(--border)] text-xs leading-none text-[var(--muted-foreground)] absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" style="background: var(--card);">/</kbd>
+          <button id="globalSearchClear" type="button" aria-label="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs font-bold text-[var(--muted-foreground)] hover:text-[var(--foreground)] px-1.5 py-0.5">✕</button>
+          <div id="globalSearchResults" class="hidden absolute left-0 right-0 top-[calc(100%+6px)] z-50 rounded-xl border border-[var(--border)] bg-[var(--card)] shadow-2xl max-h-[68vh] overflow-y-auto"></div>
         </div>
       </div>
     </div>
@@ -719,7 +721,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.12.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.13.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -730,7 +732,7 @@
             <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">App Updates</span>
             <button id="checkUpdateBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Check for Updates</button>
           </div>
-          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.12.0 (build 17)</div>
+          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.13.0 (build 18)</div>
           <div class="flex flex-wrap gap-3 pt-0.5">
             <a href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Permanent APK Link ↗</a>
             <a href="https://gunnarmakizz.github.io/edgeoutlier-app/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Live Web App (PWA) ↗</a>
@@ -806,7 +808,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.12.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.13.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -3114,63 +3116,112 @@ return true;
     function buildGlobalSearchMatches(rawQ) {
       const q = rawQ.trim().toLowerCase();
       const slate = getAllEval();
+      const cloudGamesList = (cloudSnapshot && Array.isArray(cloudSnapshot.games)) ? cloudSnapshot.games : [];
       if (!q) {
-        // Helpful quick jumps when focused with empty query
-        const topPlayers = slate.slice().sort((a, b) => (b.best.edgePct * b.audit.score) - (a.best.edgePct * a.audit.score)).slice(0, 4);
+        // Quick jumps when focused with empty query — Player Props first
+        const topPlayers = slate.slice().sort((a, b) => (b.best.edgePct * b.audit.score) - (a.best.edgePct * a.audit.score)).slice(0, 5);
         const liveGames = SCOREBOARD_GAMES.slice(0, 3);
-        return { empty: true, players: topPlayers, games: liveGames, teams: [] };
+        return { empty: true, players: topPlayers, games: liveGames, cloudGames: [], teams: [] };
       }
+      const tokens = q.split(/\s+/).filter(Boolean);
+      const matchAll = (hay) => tokens.every(tok => hay.includes(tok));
       const players = slate.filter(r => {
         const p = r.prop;
         const trendsText = (p.verifiedTrends || []).map(t => `${t.tag} ${t.text}`).join(' ');
-        return `${p.player} ${p.team} ${p.sport} ${p.stat} ${p.opp} ${p.headline} ${p.recentLive} ${trendsText}`.toLowerCase().includes(q);
-      }).sort((a, b) => b.best.evPct - a.best.evPct).slice(0, 6);
+        const hay = `${p.player} ${p.team} ${p.sport} ${p.stat} ${p.defaultDir} ${p.opp} ${p.headline} ${p.recentLive} ${trendsText}`.toLowerCase();
+        return matchAll(hay);
+      }).sort((a, b) => (b.best.edgePct * b.audit.score) - (a.best.edgePct * a.audit.score)).slice(0, 8);
       const games = SCOREBOARD_GAMES.filter(g => {
         const angText = (g.angles || []).map(a => `${a.tag} ${a.text}`).join(' ');
         const alertText = g.alert ? `${g.alert.title} ${g.alert.text}` : '';
-        return `${g.lg} ${g.away} ${g.home} ${g.awayCode} ${g.homeCode} ${g.tag} ${g.venue} ${g.lineSummary} ${angText} ${alertText}`.toLowerCase().includes(q);
+        const hay = `${g.lg} ${g.away} ${g.home} ${g.awayCode} ${g.homeCode} ${g.tag} ${g.venue} ${g.lineSummary} ${angText} ${alertText}`.toLowerCase();
+        return matchAll(hay);
+      }).slice(0, 4);
+      const cloudGames = cloudGamesList.filter(g => {
+        const hay = `${g.sport || ''} ${g.awayTeam || ''} ${g.homeTeam || ''}`.toLowerCase();
+        return matchAll(hay);
       }).slice(0, 5);
-      const teams = Object.values(TEAMS).filter(t => `${t.code} ${t.league} ${t.name} ${t.fullName} ${t.opp} ${t.oppName} ${t.lineNote}`.toLowerCase().includes(q)).slice(0, 5);
-      return { empty: false, players, games, teams };
+      const teams = Object.values(TEAMS).filter(t => {
+        const shortC = t.shortCode || t.code.split('_')[0];
+        const hay = `${shortC} ${t.code} ${t.league} ${t.name} ${t.fullName} ${t.opp} ${t.oppName} ${t.lineNote}`.toLowerCase();
+        return matchAll(hay);
+      }).slice(0, 5);
+      return { empty: false, players, games, cloudGames, teams };
     }
     function renderGlobalSearch() {
       const rawQ = $('globalSearchInput').value;
-      const hasVal = rawQ.trim().length > 0;
+      const trimmedQ = rawQ.trim();
+      const hasVal = trimmedQ.length > 0;
       $('globalSearchClear').classList.toggle('hidden', !hasVal);
       $('searchKeyHint').classList.toggle('hidden', hasVal || document.activeElement === $('globalSearchInput'));
 
-      const { empty, players, games, teams } = buildGlobalSearchMatches(rawQ);
+      const { empty, players, games, cloudGames, teams } = buildGlobalSearchMatches(rawQ);
       gsItems = [];
       let html = '';
 
       if (empty) {
-        html += `<div class="px-3 py-2 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] border-b border-[var(--card-border)]" style="background:color-mix(in srgb,var(--content) 55%,transparent);">Quick Jumps — Top Outliers &amp; Live Games</div>`;
+        html += `<div class="px-3 py-2 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] border-b border-[var(--card-border)]" style="background:color-mix(in srgb,var(--content) 55%,transparent);">Quick Jumps — Top Player Props &amp; Games</div>`;
       }
       if (players.length) {
-        html += `<div class="px-3 pt-2.5 pb-1 text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Players (${players.length})</div>`;
+        html += `<div class="px-3 pt-2.5 pb-1 text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Player Props (${players.length})</div>`;
         players.forEach(r => {
           const idx = gsItems.length;
           gsItems.push({ kind: 'player', id: r.prop.id });
-          html += `<button type="button" data-gs-idx="${idx}" class="gs-item w-full text-left px-3 py-2 flex items-center justify-between gap-2 text-xs hover:bg-[var(--content)] transition" style="${idx === gsActiveIdx ? 'background:color-mix(in srgb,var(--primary) 14%,transparent);' : ''}">
-            <div class="min-w-0">
-              <div class="font-bold truncate">${esc(r.prop.player)} <span class="font-normal text-[var(--muted-foreground)]">· ${r.prop.sport} ${r.prop.team}</span></div>
-              <div class="text-[var(--muted-foreground)] truncate">${r.prop.defaultDir} ${r.best.line} ${r.prop.stat} · Audit ${r.audit.grade} (${r.audit.score})</div>
-            </div>
-            <span class="font-bold tabular-nums shrink-0" style="color:${r.best.evPct >= 0 ? 'var(--success)' : 'var(--error)'};">${r.best.code} ${fmtBookPrice(r.best.code, r.best.odds, r.best.imp)}</span>
-          </button>`;
+          const inSlip = state.slip.some(s => s.id === r.prop.id);
+          const gc = gradeColor(r.audit.grade);
+          const priceStr = `${r.best.code} ${fmtBookPrice(r.best.code, r.best.odds, r.best.imp)}`;
+          const slipBtn = r.prop.block
+            ? `<button type="button" disabled title="${esc(r.prop.block)}" class="px-2 py-1 rounded border text-[11px] font-semibold opacity-60 cursor-not-allowed shrink-0" style="border-color:var(--error);color:var(--error);">Blocked</button>`
+            : `<button type="button" data-gs-slip="${r.prop.id}" class="px-2 py-1 rounded border text-[11px] font-semibold shrink-0 transition" style="${inSlip ? 'background:color-mix(in srgb,var(--success) 15%,transparent);border-color:var(--success);color:var(--success);' : 'border-color:var(--border);color:var(--foreground);'}">${inSlip ? '✓ In Slip' : '+ Slip'}</button>`;
+          html += `<div class="flex items-center gap-2 px-3 py-2 hover:bg-[var(--content)] transition" style="${idx === gsActiveIdx ? 'background:color-mix(in srgb,var(--primary) 14%,transparent);' : ''}">
+            <button type="button" data-gs-idx="${idx}" class="gs-item flex-1 min-w-0 text-left flex items-center justify-between gap-2 text-xs">
+              <div class="min-w-0">
+                <div class="font-bold truncate flex items-center gap-1.5">
+                  <span class="truncate">${esc(r.prop.player)}</span>
+                  <span class="font-normal text-[var(--muted-foreground)] shrink-0">${esc(r.prop.sport)} ${esc(r.prop.team)}</span>
+                </div>
+                <div class="text-[var(--muted-foreground)] truncate mt-0.5 flex items-center gap-1.5">
+                  <span class="px-1.5 py-0.5 rounded font-bold tabular-nums shrink-0" style="background:color-mix(in srgb,${gc} 16%,transparent);color:${gc};">${esc(r.audit.grade)} · ${r.audit.score}</span>
+                  <span class="truncate">${esc(r.prop.defaultDir)} ${r.best.line} ${esc(r.prop.stat)}</span>
+                </div>
+              </div>
+              <span class="font-bold tabular-nums shrink-0" style="color:${r.best.evPct >= 0 ? 'var(--success)' : 'var(--error)'};">${esc(priceStr)}</span>
+            </button>
+            ${slipBtn}
+          </div>`;
         });
       }
       if (games.length) {
-        html += `<div class="px-3 pt-2.5 pb-1 text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)] border-t border-[var(--card-border)]">Live Games &amp; Slate (${games.length})</div>`;
+        html += `<div class="px-3 pt-2.5 pb-1 text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)] border-t border-[var(--card-border)]">Featured Slate (${games.length})</div>`;
         games.forEach(g => {
           const idx = gsItems.length;
           gsItems.push({ kind: 'game', id: g.id });
           html += `<button type="button" data-gs-idx="${idx}" class="gs-item w-full text-left px-3 py-2 flex items-center justify-between gap-2 text-xs hover:bg-[var(--content)] transition" style="${idx === gsActiveIdx ? 'background:color-mix(in srgb,var(--primary) 14%,transparent);' : ''}">
             <div class="min-w-0">
               <div class="font-bold truncate">${esc(g.away)} @ ${esc(g.home)}</div>
-              <div class="text-[var(--muted-foreground)] truncate">${g.lg} · ${esc(g.venue)}</div>
+              <div class="text-[var(--muted-foreground)] truncate">${esc(g.lg)} · ${esc(g.venue)}</div>
             </div>
             <span class="font-semibold shrink-0" style="color:${g.status === 'LIVE' ? 'var(--error)' : 'var(--primary)'};">${g.status === 'LIVE' ? '● ' : ''}${esc(g.tag)}</span>
+          </button>`;
+        });
+      }
+      if (cloudGames.length) {
+        html += `<div class="px-3 pt-2.5 pb-1 text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)] border-t border-[var(--card-border)]">Live Cloud Games (${cloudGames.length})</div>`;
+        cloudGames.forEach(g => {
+          const idx = gsItems.length;
+          gsItems.push({ kind: 'cloudGame', league: g.sport || 'NFL' });
+          const scores = Array.isArray(g.scores) ? g.scores : null;
+          const aS = scores && scores.find(s => s.name === g.awayTeam);
+          const hS = scores && scores.find(s => s.name === g.homeTeam);
+          const hasScores = aS && hS && aS.score != null && hS.score != null;
+          const statusLabel = g.completed ? 'FINAL' : (hasScores ? 'LIVE' : (typeof fmtCloudTime === 'function' ? fmtCloudTime(g.commenceTime) : 'Scheduled'));
+          const statusColor = g.completed ? 'var(--muted-foreground)' : (hasScores ? 'var(--success)' : 'var(--primary)');
+          html += `<button type="button" data-gs-idx="${idx}" class="gs-item w-full text-left px-3 py-2 flex items-center justify-between gap-2 text-xs hover:bg-[var(--content)] transition" style="${idx === gsActiveIdx ? 'background:color-mix(in srgb,var(--primary) 14%,transparent);' : ''}">
+            <div class="min-w-0">
+              <div class="font-bold truncate">${esc(g.awayTeam)} @ ${esc(g.homeTeam)}</div>
+              <div class="text-[var(--muted-foreground)] truncate">${esc(g.sport || '')}${hasScores ? ` · ${esc(String(aS.score))} – ${esc(String(hS.score))}` : ' · Live Cloud Slate'}</div>
+            </div>
+            <span class="font-semibold shrink-0 tabular-nums" style="color:${statusColor};">${hasScores && !g.completed ? '● ' : ''}${esc(statusLabel)}</span>
           </button>`;
         });
       }
@@ -3179,25 +3230,48 @@ return true;
         teams.forEach(t => {
           const idx = gsItems.length;
           gsItems.push({ kind: 'team', id: t.code });
+          const shortC = t.shortCode || t.code.split('_')[0];
           html += `<button type="button" data-gs-idx="${idx}" class="gs-item w-full text-left px-3 py-2 flex items-center justify-between gap-2 text-xs hover:bg-[var(--content)] transition" style="${idx === gsActiveIdx ? 'background:color-mix(in srgb,var(--primary) 14%,transparent);' : ''}">
             <div class="min-w-0">
-              <div class="font-bold truncate">${t.code} · ${esc(t.fullName)}</div>
-              <div class="text-[var(--muted-foreground)] truncate">${t.league} · ${esc(t.gameTime)}</div>
+              <div class="font-bold truncate">${esc(shortC)} · ${esc(t.fullName)}</div>
+              <div class="text-[var(--muted-foreground)] truncate">${esc(t.league)} · ${esc(t.gameTime)}</div>
             </div>
             <span class="text-[var(--link)] font-semibold shrink-0">Team →</span>
           </button>`;
         });
       }
       if (!gsItems.length) {
-        html = `<div class="p-4 text-center text-xs text-[var(--muted-foreground)]">No players, teams, or games match <strong>“${esc(rawQ.trim())}”</strong>.</div>`;
+        const smUrl = statMuseUrl('nfl', trimmedQ);
+        html = `<div class="p-4 text-center space-y-2.5">
+          <div class="text-xs text-[var(--muted-foreground)]">No local player props, teams, or games match <strong>“${esc(trimmedQ)}”</strong>.</div>
+          <a href="${smUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-semibold hover:opacity-90 transition" style="border-color:var(--primary);color:var(--primary);background:color-mix(in srgb,var(--primary) 10%,transparent);">Search StatMuse for “${esc(trimmedQ)}” ↗</a>
+        </div>`;
       } else {
-        html += `<div class="px-3 py-1.5 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)] flex justify-between" style="background:color-mix(in srgb,var(--content) 40%,transparent);"><span>↑↓ navigate · Enter open</span><span>Esc close</span></div>`;
+        const smFooter = hasVal
+          ? `<a href="${statMuseUrl('nfl', trimmedQ)}" target="_blank" rel="noopener noreferrer" class="font-semibold hover:underline" style="color:var(--link);">StatMuse ↗</a>`
+          : `<span>Esc close</span>`;
+        html += `<div class="px-3 py-1.5 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)] flex items-center justify-between gap-2" style="background:color-mix(in srgb,var(--content) 40%,transparent);"><span>↑↓ navigate · Enter open</span>${smFooter}</div>`;
       }
 
       $('globalSearchResults').innerHTML = html;
       $('globalSearchResults').classList.remove('hidden');
       $('globalSearchResults').querySelectorAll('[data-gs-idx]').forEach(btn => {
         btn.onclick = () => selectGlobalSearchItem(Number(btn.dataset.gsIdx));
+      });
+      $('globalSearchResults').querySelectorAll('[data-gs-slip]').forEach(btn => {
+        btn.onclick = (e) => {
+          e.stopPropagation();
+          const pid = btn.dataset.gsSlip;
+          const r = getAllEval().find(x => x.prop.id === pid);
+          if (!r) return;
+          if (state.slip.some(s => s.id === pid)) {
+            closeGlobalSearch();
+            openSlip();
+            return;
+          }
+          addToSlip(r.prop, r.best);
+          renderGlobalSearch();
+        };
       });
     }
     function selectGlobalSearchItem(idx) {
@@ -3207,6 +3281,16 @@ return true;
       $('globalSearchInput').blur();
       if (it.kind === 'player') openDetail(it.id);
       else if (it.kind === 'game') openGame(it.id);
+      else if (it.kind === 'cloudGame') {
+        if (typeof window.__openCloudLeagues === 'undefined') window.__openCloudLeagues = new Set();
+        if (it.league) window.__openCloudLeagues.add(it.league);
+        switchView('leagues');
+        if (typeof renderCloudSlate === 'function') renderCloudSlate();
+        setTimeout(() => {
+          const el = $('liveCloudSlateCard');
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 120);
+      }
       else if (it.kind === 'team' && TEAMS[it.id]) {
         state.league = TEAMS[it.id].league;
         state.team = it.id;
@@ -3872,8 +3956,8 @@ return true;
     }
 
     // In-App Update Check (Option 1: permanent EdgeOutlier-latest.apk + data/version.json)
-    const APP_VERSION_CODE = 17;
-    const APP_VERSION_NAME = '1.12.0';
+    const APP_VERSION_CODE = 18;
+    const APP_VERSION_NAME = '1.13.0';
     const VERSION_FEED_URL = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/version.json';
     const PERMANENT_APK_URL = 'https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk';
     async function checkForAppUpdate(manual) {
