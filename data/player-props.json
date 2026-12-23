@@ -1,0 +1,14 @@
+{
+  "source": "the-odds-api",
+  "updatedAt": null,
+  "eventsFetched": 0,
+  "propsUpdated": 0,
+  "totalProps": 0,
+  "quota": {
+    "remaining": null,
+    "used": null,
+    "buffer": 80
+  },
+  "errors": [],
+  "props": {}
+}
