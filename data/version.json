@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "1.14.1",
+  "versionCode": 21,
+  "versionName": "1.15.0",
   "releasedAt": "2026-12-23",
   "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
-  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.14.1.apk",
+  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.15.0.apk",
   "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
-  "sha256": "a15e865c36dc0b4f0dffed2cbc08b71217380fd6198ced7da0ad2778e339e182",
-  "notes": "Bug-fix audit: prevent stale baseline books from beating real sportsbooks, use real two-sided book devigging for EV math, preserve BetRivers in Player Detail summary, add LIVE/STALE/BASELINE badges in Detail & Search, and pick balanced main line in fetch-player-props.mjs."
+  "sha256": "9363cebe7a56a61aa487e79ef26369ff3c85c4482699baab48ddd8da676e125b",
+  "notes": "Simple / Pro toggle in the top header (Simple Mode ON by default), plain-English labels (Strong/Decent/Skip, Sample, Hit X of 10), and clean 3-line player cards."
 }
