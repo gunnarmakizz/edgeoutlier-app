@@ -1,0 +1,37 @@
+name: Update Real Player Game Logs
+
+on:
+  schedule:
+    # Once nightly at 3:00 AM PT (11:00 UTC) after all games finish — zero Odds API credits used.
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-logs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch real NFL, NBA, and NHL player game logs
+        run: node scripts/fetch-game-logs.mjs
+
+      - name: Commit updated game-logs.json
+        run: |
+          if git diff --quiet data/game-logs.json; then
+            echo "No changes to game-logs.json"
+            exit 0
+          fi
+          git config user.name "EdgeOutlier Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/game-logs.json
+          git commit -m "chore: auto-update real player game logs"
+          git push
