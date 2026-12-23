@@ -198,16 +198,34 @@ for (const item of selected) {
         const matchingOutcomes = mkt.outcomes.filter(o => normName(o.description) === targetNorm);
         if (!matchingOutcomes.length) continue;
 
-        const over = matchingOutcomes.find(o => String(o.name).toLowerCase() === 'over');
-        const under = matchingOutcomes.find(o => String(o.name).toLowerCase() === 'under');
-        const primary = over || under;
-        if (!primary || typeof primary.point !== 'number' || typeof primary.price !== 'number') continue;
+        // Group by line point so we always pick the main line (most balanced Over/Under juice)
+        // instead of blindly taking the first alternate line returned by a bookmaker.
+        const byPoint = new Map();
+        for (const o of matchingOutcomes) {
+          if (!o || typeof o.point !== 'number' || typeof o.price !== 'number') continue;
+          const k = String(o.point);
+          if (!byPoint.has(k)) byPoint.set(k, { line: o.point, over: null, under: null });
+          const slot = byPoint.get(k);
+          const side = String(o.name || '').toLowerCase();
+          if (side === 'over') slot.over = o.price;
+          else if (side === 'under') slot.under = o.price;
+        }
+        const candidates = [...byPoint.values()];
+        if (!candidates.length) continue;
+        const twoSided = candidates.filter(c => typeof c.over === 'number' && typeof c.under === 'number');
+        const pool = twoSided.length ? twoSided : candidates;
+        pool.sort((a, b) => {
+          const dA = (typeof a.over === 'number' && typeof a.under === 'number') ? Math.abs(a.over - a.under) : 9999;
+          const dB = (typeof b.over === 'number' && typeof b.under === 'number') ? Math.abs(b.over - b.under) : 9999;
+          return dA - dB;
+        });
+        const bestLine = pool[0];
 
         booksOut[code] = {
           bookTitle: bm.title || bm.key,
-          line: primary.point,
-          over: over && typeof over.price === 'number' ? over.price : null,
-          under: under && typeof under.price === 'number' ? under.price : null,
+          line: bestLine.line,
+          over: bestLine.over,
+          under: bestLine.under,
           lastUpdate: bm.last_update || mkt.last_update || fetchedAt,
         };
       }
