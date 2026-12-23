@@ -2711,7 +2711,7 @@ return true;
       if (!bets.length) {
         $('slipItems').innerHTML = `<div class="py-10 text-center space-y-2 text-xs text-[var(--muted-foreground)]">
           <div class="font-bold text-sm text-[var(--foreground)]">No logged bets yet</div>
-          <p>Add props to your <strong>Active Slip</strong>, adjust your exact stake &amp; sportsbook, then click <strong>Log Bet</strong> to track payouts and W–L–P results locally.</p>
+          <p>Add props to your <strong>Active Slip</strong>, pick your bet amount &amp; sportsbook, then tap <strong>Move to Tracked</strong> to track payouts and W–L–P results locally.</p>
         </div>`;
         $('slipFooter').innerHTML = `<button id="goToActiveSlipBtn" type="button" class="w-full py-2 rounded-md text-xs font-semibold" style="background:var(--primary);color:var(--primary-foreground);">Go to Active Slip</button>`;
         $('goToActiveSlipBtn').onclick = () => { state.slipTab = 'slip'; renderSlip(true); };
@@ -2873,7 +2873,7 @@ return true;
           </div>
           <div class="flex items-center justify-between text-xs tabular-nums pt-0.5">
             <span class="br-out text-[var(--muted-foreground)]">Bankroll if hit: <strong style="color:var(--success);">$${fmtNum(projBankroll, 2)}</strong></span>
-            <button type="button" data-log-id="${r.prop.id}" class="px-2.5 py-1 rounded border border-[var(--primary)] font-semibold text-xs transition hover:opacity-90" style="background:color-mix(in srgb,var(--primary) 12%,transparent);color:var(--primary);">Log Bet</button>
+            <button type="button" data-log-id="${r.prop.id}" class="px-2.5 py-1 rounded border border-[var(--primary)] font-semibold text-xs transition hover:opacity-90" style="background:color-mix(in srgb,var(--primary) 12%,transparent);color:var(--primary);">Move to Tracked →</button>
           </div>
         </div>`;
       }).join('');
@@ -2906,7 +2906,10 @@ return true;
         const row = computedRows.find(x => x.r.prop.id === btn.dataset.logId);
         if (row) {
           if (!logBetEntry(row.r, row.br, row.stake)) { toast('Enter a bet of at least $1'); return; }
-          toast(`Logged ${row.r.prop.player} ($${fmtNum(row.stake, 2)} → $${fmtNum(row.stake * row.br.dec, 2)})`);
+          state.slip = state.slip.filter(s => s.id !== row.r.prop.id);
+          syncAfterSlipChange();
+          renderSlip();
+          toast(`Moved ${row.r.prop.player} to Tracked`);
         }
       });
 
@@ -2944,7 +2947,7 @@ return true;
             </div>
           </div>` : ''}
           <div class="flex gap-2">
-            <button id="logAllSlipBtn" type="button" class="flex-1 py-2 rounded-md text-xs font-semibold" style="background:var(--primary);color:var(--primary-foreground);">Log All (${state.slip.length})</button>
+            <button id="logAllSlipBtn" type="button" class="flex-1 py-2 rounded-md text-xs font-semibold" style="background:var(--primary);color:var(--primary-foreground);">Move All to Tracked (${state.slip.length})</button>
             <button id="copySlipBtn" type="button" class="px-3 py-2 rounded-md border border-[var(--border)] text-xs font-semibold">Copy</button>
             <button id="clearSlipBtn" type="button" class="px-3 py-2 rounded-md border border-[var(--border)] text-xs text-[var(--muted-foreground)]">Clear</button>
           </div>`;
@@ -2960,11 +2963,16 @@ return true;
           }
         };
         $('logAllSlipBtn').onclick = () => {
-          const logged = computedRows.filter(row => logBetEntry(row.r, row.br, row.stake)).length;
-          if (!logged) { toast('No bets of $1 or more to log'); return; }
+          const movedIds = [];
+          computedRows.forEach(row => {
+            if (logBetEntry(row.r, row.br, row.stake)) movedIds.push(row.r.prop.id);
+          });
+          if (!movedIds.length) { toast('No bets of $1 or more to move'); return; }
+          state.slip = state.slip.filter(s => !movedIds.includes(s.id));
+          syncAfterSlipChange();
           state.slipTab = 'tracker';
           renderSlip();
-          toast(`Logged ${logged} bet${logged === 1 ? '' : 's'} to Tracker`);
+          toast(`Moved ${movedIds.length} bet${movedIds.length === 1 ? '' : 's'} to Tracked`);
         };
         $('copySlipBtn').onclick = () => {
           const t = computedRows.map(row => `${row.r.prop.sport} | Grade ${row.r.audit.grade} (${row.r.audit.score}) | ${row.r.prop.player} ${row.r.prop.defaultDir} ${row.br.line} ${row.r.prop.stat} (${row.br.code} ${fmtBookPrice(row.br.code, row.br.odds, row.br.imp)}) | $${fmtNum(row.stake,2)} → $${fmtNum(row.stake * row.br.dec,2)}`).join('\n');
