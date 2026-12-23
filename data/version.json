@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "1.15.0",
+  "versionCode": 22,
+  "versionName": "1.15.1",
   "releasedAt": "2026-12-23",
   "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
-  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.15.0.apk",
+  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.15.1.apk",
   "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
-  "sha256": "9363cebe7a56a61aa487e79ef26369ff3c85c4482699baab48ddd8da676e125b",
-  "notes": "Simple / Pro toggle in the top header (Simple Mode ON by default), plain-English labels (Strong/Decent/Skip, Sample, Hit X of 10), and clean 3-line player cards."
+  "sha256": "6fecbe625dd0ca763694a39428d2ce667a42ac9545e0028736687a0ce55b7835",
+  "notes": "Simple / Pro mode now transforms every screen immediately: hides Box Scores & Live Cloud Slate on Home, and hides 5-Point Audit, teammate strip, odds movement chart & defense splits on Player Detail when in Simple Mode."
 }
