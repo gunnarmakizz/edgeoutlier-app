@@ -1861,18 +1861,12 @@ const open = slate.filter(r => !r.prop.block);
       const filtGames = SCOREBOARD_GAMES.filter(g => state.boxTab === 'ALL' ? true : state.boxTab === 'LIVE' ? (g.status === 'LIVE' || g.status === 'NEXT') : g.status === 'FINAL');
       const kindLbl = k => k === 'SCORE' ? 'SCORE' : k === 'SPREAD' ? 'SPREAD' : k === 'RECORD' ? 'RECORD' : 'LINE TBD';
       const lgOrder = ['NBA', 'NFL', 'NHL'];
+      if (typeof window.__openScoreLeagues === 'undefined') window.__openScoreLeagues = new Set();
       const scoreboardHtml = lgOrder.map(lg => {
         const gamesInLg = filtGames.filter(g => g.lg === lg);
         if (!gamesInLg.length) return '';
-        return `<div class="space-y-2.5">
-          <div class="flex items-center justify-between border-b border-[var(--card-border)] pb-1">
-            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
-              <span class="w-2.5 h-2.5 rounded-full" style="background:${LEAGUES[lg].color};"></span>
-              <span>${lg} · ${LEAGUES[lg].name}</span>
-              <span class="text-[var(--muted-foreground)] font-normal">(${gamesInLg.length})</span>
-            </div>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        const isOpen = window.__openScoreLeagues.has(lg);
+        const cardsGrid = isOpen ? `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 p-3 border-t border-[var(--card-border)]">
             ${gamesInLg.map(g => {
               const stCol = g.status === 'LIVE' ? 'var(--error)' : g.status === 'FINAL' ? 'var(--muted-foreground)' : 'var(--primary)';
               const statusBadge = g.status === 'LIVE'
@@ -1907,10 +1901,26 @@ const open = slate.filter(r => !r.prop.block);
                 </div>
               </button>`;
             }).join('')}
-          </div>
+          </div>` : '';
+        return `<div class="rounded-lg border border-[var(--card-border)] overflow-hidden" style="background:color-mix(in srgb,var(--content) 25%,transparent);">
+          <button type="button" data-toggle-score-lg="${lg}" aria-expanded="${isOpen}" class="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left hover:opacity-90 transition">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
+              <span class="w-2.5 h-2.5 rounded-full" style="background:${LEAGUES[lg].color};"></span>
+              <span>${lg} · ${LEAGUES[lg].name}</span>
+              <span class="text-[var(--muted-foreground)] font-normal">(${gamesInLg.length})</span>
+            </div>
+            <span class="text-xs font-semibold text-[var(--muted-foreground)]">${isOpen ? 'Hide ▴' : 'Show ▾'}</span>
+          </button>
+          ${cardsGrid}
         </div>`;
       }).join('');
       $('scoreboardGrid').innerHTML = scoreboardHtml || `<div class="py-6 text-center text-xs text-[var(--muted-foreground)]">No games in this tab.</div>`;
+      $('scoreboardGrid').querySelectorAll('[data-toggle-score-lg]').forEach(btn => btn.onclick = () => {
+        const lg = btn.dataset.toggleScoreLg;
+        if (window.__openScoreLeagues.has(lg)) window.__openScoreLeagues.delete(lg);
+        else window.__openScoreLeagues.add(lg);
+        renderLeagues();
+      });
 
       // Standout Player Box Scores separated by league + dropdown switcher
       if ($('boxLeagueFilter')) $('boxLeagueFilter').value = state.boxLeague;
@@ -3449,12 +3459,15 @@ return true;
         meta.textContent = `Updated ${updated}${rem} · Best available US moneyline shown in green`;
       }
 
+      if (typeof window.__openCloudLeagues === 'undefined') window.__openCloudLeagues = new Set();
       const leagues = cloudLeagueFilter === 'ALL' ? ['NFL', 'NBA', 'NHL'] : [cloudLeagueFilter];
+      const forceCloudOpen = cloudLeagueFilter !== 'ALL';
       const sections = leagues.map(lg => {
         const lgGames = games.filter(g => g.sport === lg);
         if (!lgGames.length) return '';
         const lgColor = (LEAGUES[lg] && LEAGUES[lg].color) || 'var(--primary)';
-        const cards = lgGames.slice(0, 12).map(g => {
+        const isOpen = forceCloudOpen || window.__openCloudLeagues.has(lg);
+        const inner = isOpen ? `<div class="p-3 border-t border-[var(--card-border)] space-y-2.5"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">${lgGames.slice(0, 12).map(g => {
           const awayBest = bestMoneylineFor(g.books, g.awayTeam);
           const homeBest = bestMoneylineFor(g.books, g.homeTeam);
           const scores = Array.isArray(g.scores) ? g.scores : null;
@@ -3492,21 +3505,27 @@ return true;
               <a href="${statMuseUrl(lg, `${g.awayTeam} vs ${g.homeTeam} last 5 games`)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold hover:underline" style="color:var(--link);">H2H on StatMuse ↗</a>
             </div>
           </div>`;
-        }).join('');
-        const extra = lgGames.length > 12 ? `<div class="text-xs text-[var(--muted-foreground)]">Showing next 12 of ${lgGames.length} ${lg} games.</div>` : '';
-        return `<div class="space-y-2.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="flex items-center gap-2">
+        }).join('')}</div>${lgGames.length > 12 ? `<div class="text-xs text-[var(--muted-foreground)]">Showing next 12 of ${lgGames.length} ${lg} games.</div>` : ''}</div>` : '';
+        return `<div class="rounded-lg border border-[var(--card-border)] overflow-hidden" style="background:color-mix(in srgb,var(--content) 25%,transparent);">
+          <button type="button" data-toggle-cloud-lg="${lg}" aria-expanded="${isOpen}" class="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left hover:opacity-90 transition">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
               <span class="w-2.5 h-2.5 rounded-full" style="background:${lgColor};"></span>
-              <h3 class="font-bold text-xs uppercase tracking-wider">${lg} (${lgGames.length})</h3>
+              <span>${lg}</span>
+              <span class="text-[var(--muted-foreground)] font-normal">(${lgGames.length} games)</span>
             </div>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">${cards}</div>
-          ${extra}
+            <span class="text-xs font-semibold text-[var(--muted-foreground)]">${isOpen ? 'Hide ▴' : 'Show ▾'}</span>
+          </button>
+          ${inner}
         </div>`;
       }).filter(Boolean).join('');
 
       body.innerHTML = sections || `<div class="text-xs text-[var(--muted-foreground)]">No games in this league filter.</div>`;
+      body.querySelectorAll('[data-toggle-cloud-lg]').forEach(btn => btn.onclick = () => {
+        const lg = btn.dataset.toggleCloudLg;
+        if (window.__openCloudLeagues.has(lg)) window.__openCloudLeagues.delete(lg);
+        else window.__openCloudLeagues.add(lg);
+        renderLiveCloudSlate();
+      });
     }
     function normalizeFeedUrl(raw) {
       const s = String(raw || '').trim().replace(/\/+$/, '');
