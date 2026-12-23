@@ -194,22 +194,6 @@
     </div>
   </header>
 
-  <!-- Clean Live Ticker Strip -->
-  <div class="border-b border-[var(--border)] bg-[var(--content)]/65">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2 flex items-center gap-2">
-      <div class="flex items-center gap-1.5 text-xs font-bold shrink-0">
-        <span class="w-2 h-2 rounded-full live-dot" style="background: var(--error);"></span>
-        <span>DEC 21</span>
-      </div>
-      <button id="tickerPrevBtn" type="button" aria-label="Scroll live scores left" class="ticker-nav-btn">‹</button>
-      <div id="liveTicker" class="ticker-scroll flex items-center gap-2 overflow-x-auto no-scrollbar flex-1 text-xs tabular-nums px-1"></div>
-      <button id="tickerNextBtn" type="button" aria-label="Scroll live scores right" class="ticker-nav-btn">›</button>
-      <button id="manualRefreshBtn" type="button" title="Refresh live quotes now" class="hidden md:inline-flex items-center gap-1 text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] shrink-0 ml-1">
-        <span id="lastUpdatedLabel">--:--</span> ↻
-      </button>
-    </div>
-  </div>
-
   <main id="appMain" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 space-y-6">
 <p role="note" style="border:1px solid var(--error);color:var(--error);border-radius:8px;padding:8px 12px;font-weight:700;">NFL game logs are real 2026 results (pulled Dec 21). NBA and NHL logs are simulated. All lines, odds and price movement are sample values, so edge and EV aren’t real. Don’t bet from them.</p>
 
@@ -697,7 +681,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.4.1 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.4.2 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -771,7 +755,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.4.1</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.4.2</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -1435,7 +1419,12 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
     function toast(msg) { const el = $('toast'); el.textContent = msg; el.style.opacity = '1'; clearTimeout(toast._t); toast._t = setTimeout(() => { el.style.opacity = '0'; }, 2000); }
     function showTooltip(e, html) { const tt = $('floatingTooltip'); tt.innerHTML = html; tt.classList.remove('hidden'); let x = Math.max(140, Math.min(window.innerWidth - 140, e.clientX)), y = e.clientY - 12; if (y < 110) { y = e.clientY + 22; tt.style.transform = 'translate(-50%, 0)'; } else tt.style.transform = 'translate(-50%, -110%)'; tt.style.left = x + 'px'; tt.style.top = y + 'px'; }
     const hideTooltip = () => $('floatingTooltip').classList.add('hidden');
-    function updateTimestampUI() { $('lastUpdatedLabel').textContent = state.lastUpdated.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit', second:'2-digit' }); $('favCountBadge').textContent = state.favTeams.length; }
+    function updateTimestampUI() {
+      const lu = $('lastUpdatedLabel');
+      if (lu) lu.textContent = state.lastUpdated.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit', second:'2-digit' });
+      const fb = $('favCountBadge');
+      if (fb) fb.textContent = state.favTeams.length;
+    }
 
     function tickLiveQuotes() {
       RAW_PROPS.forEach(p => {
@@ -1556,80 +1545,9 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
     // ------------------------------------------------------------------
     // 3. TICKER, BREADCRUMB & VIEW SWITCHER
     // ------------------------------------------------------------------
-    function updateTickerNavState() {
-      const el = $('liveTicker'), prev = $('tickerPrevBtn'), next = $('tickerNextBtn');
-      if (!el || !prev || !next) return;
-      const maxScroll = Math.max(0, (el.scrollWidth || 0) - (el.clientWidth || 0));
-      prev.disabled = (el.scrollLeft || 0) <= 2;
-      next.disabled = maxScroll <= 2 || (el.scrollLeft || 0) >= maxScroll - 2;
-    }
-
+    function updateTickerNavState() {}
     function renderTicker() {
-      const cloudGames = (typeof cloudSnapshot !== 'undefined' && cloudSnapshot && Array.isArray(cloudSnapshot.games)) ? cloudSnapshot.games : [];
-      if (cloudGames.length > 0) {
-        const scoreOf = g => {
-          const has = Array.isArray(g.scores) && g.scores.length >= 2 && g.scores[0].score != null && g.scores[1].score != null;
-          if (!g.completed && has) return 0; // LIVE first
-          if (!g.completed) return 1;        // Upcoming next
-          return 2;                          // Finals last
-        };
-        const sorted = [...cloudGames].sort((a, b) => {
-          const d = scoreOf(a) - scoreOf(b);
-          if (d !== 0) return d;
-          return String(a.commenceTime || '').localeCompare(String(b.commenceTime || ''));
-        }).slice(0, 14);
-        $('liveTicker').innerHTML = sorted.map(g => {
-          const scores = Array.isArray(g.scores) ? g.scores : null;
-          const aObj = scores && scores.find(s => s.name === g.awayTeam);
-          const hObj = scores && scores.find(s => s.name === g.homeTeam);
-          const hasScores = aObj && hObj && aObj.score != null && hObj.score != null;
-          const isLive = hasScores && !g.completed;
-          const awayShort = String(g.awayTeam || '').split(' ').slice(-1)[0];
-          const homeShort = String(g.homeTeam || '').split(' ').slice(-1)[0];
-          const badge = g.completed ? `FINAL · ${g.sport}` : isLive ? `● LIVE · ${g.sport}` : `${g.sport} · ${new Date(g.commenceTime).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}`;
-          const col = isLive ? 'var(--error)' : g.completed ? 'var(--muted-foreground)' : 'var(--primary)';
-          const text = hasScores ? `${awayShort} ${aObj.score} – ${homeShort} ${hObj.score}` : `${awayShort} @ ${homeShort}`;
-          return `<button type="button" data-cloud-lg="${g.sport}" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border whitespace-nowrap shrink-0 transition cursor-pointer hover:border-[var(--primary)]" style="background:var(--card);border-color:var(--card-border);">
-            <span class="font-bold" style="color:${col};">${esc(badge)}</span>
-            <span class="font-semibold">${esc(text)}</span>
-          </button>`;
-        }).join('');
-        $('liveTicker').querySelectorAll('[data-cloud-lg]').forEach(b => b.onclick = () => {
-          if ($('liveTicker').dataset && $('liveTicker').dataset.dragMoved === '1') return;
-          if (typeof cloudLeagueFilter !== 'undefined') {
-            cloudLeagueFilter = b.dataset.cloudLg || 'ALL';
-            if (typeof renderLiveCloudSlate === 'function') renderLiveCloudSlate();
-          }
-          if (state.view !== 'leagues') switchView('leagues');
-          const el = $('liveCloudSlateCard');
-          if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
-        if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
-        else updateTickerNavState();
-        return;
-      }
-
-      $('liveTicker').innerHTML = SCOREBOARD_GAMES.map(g => {
-        const badge = g.status === 'LIVE' ? `● ${g.clock || 'LIVE'}` : g.status === 'FINAL' ? `FINAL · ${g.clock || '0:00'}` : g.tag;
-        const col = g.status === 'LIVE' ? 'var(--error)' : g.status === 'FINAL' ? 'var(--muted-foreground)' : 'var(--primary)';
-        const awayShort = g.away.split(' ').slice(-1)[0], homeShort = g.home.split(' ').slice(-1)[0];
-        let score;
-        if (g.kind === 'SCORE') score = `${g.away.split(' ')[0]} ${g.awayVal} – ${g.home.split(' ')[0]} ${g.homeVal}`;
-        else if (g.kind === 'RECORD') score = `${awayShort} (${g.awayVal}) @ ${homeShort} (${g.homeVal})`;
-        else if (g.kind === 'SPREAD') score = `${awayShort} @ ${homeShort} (${g.homeVal})`;
-        else score = `${awayShort} @ ${homeShort}`;
-        const active = state.view === 'game' && state.selectedGameId === g.id;
-        return `<button type="button" data-open-game="${g.id}" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border whitespace-nowrap shrink-0 transition cursor-pointer hover:border-[var(--primary)]" style="background:${active ? 'color-mix(in srgb,var(--primary) 14%,var(--card))' : 'var(--card)'};border-color:${active ? 'var(--primary)' : 'var(--card-border)'};">
-          <span class="font-bold" style="color:${col};">${esc(badge)}</span>
-          <span class="font-semibold">${esc(score)}</span>
-        </button>`;
-      }).join('');
-      $('liveTicker').querySelectorAll('[data-open-game]').forEach(b => b.onclick = () => {
-        if ($('liveTicker').dataset && $('liveTicker').dataset.dragMoved === '1') return;
-        openGame(b.dataset.openGame);
-      });
-      if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
-      else updateTickerNavState();
+      // Top ticker swiper removed per user request; safe no-op kept for future update.
     }
 
     function renderBreadcrumb() {
@@ -1733,26 +1651,22 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
 const slate = getAllEval();
 const open = slate.filter(r => !r.prop.block);
 
-      // Favorite Teams Section (starts EMPTY!)
+      // Favorite Teams Section (clean search bar to star/unstar teams — never cluttered!)
       $('clearFavsBtn').classList.toggle('hidden', state.favTeams.length === 0);
-      if (state.favTeams.length === 0) {
-        $('favSectionSubtitle').textContent = 'Nothing is pre-selected. Tap teams below to pin their live outliers, best sportsbook price, and homer-bias checks.';
-        $('favTeamsPulse').innerHTML = `<div class="surface-card p-4 sm:p-5 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Quick-Pick Your Favorite Teams</span>
-            <button id="emptyOpenModalBtn" type="button" class="text-xs font-semibold text-[var(--link)] hover:underline">Open full picker</button>
-          </div>
-          <div class="space-y-3">
-            ${['NBA','NFL','NHL'].map(lg => `<div class="flex flex-wrap items-center gap-1.5">
-              <span class="w-10 text-xs font-bold shrink-0" style="color:${LEAGUES[lg].color};">${lg}</span>
-              ${Object.values(TEAMS).filter(t => t.league === lg).map(t => `<button type="button" data-quick-fav="${t.code}" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-xs font-medium transition">☆ ${t.code} ${esc(t.name)}</button>`).join('')}
-            </div>`).join('')}
-          </div>
-        </div>`;
-        $('emptyOpenModalBtn').onclick = openFavModal;
-        $('favTeamsPulse').querySelectorAll('[data-quick-fav]').forEach(b => b.onclick = () => { toggleFavTeam(b.dataset.quickFav); renderLeagues(); });
-      } else {
-        $('favSectionSubtitle').textContent = `Tracking ${state.favTeams.length} favorite team${state.favTeams.length === 1 ? '' : 's'} with live best book prices & homer-bias checks.`;
+      $('favSectionSubtitle').textContent = state.favTeams.length === 0
+        ? 'Search for a team below and tap ☆ to star it to your Favorites.'
+        : `Tracking ${state.favTeams.length} favorite team${state.favTeams.length === 1 ? '' : 's'} with best book prices & homer-bias checks.`;
+
+      const favSearchBarHtml = `<div class="surface-card p-3 space-y-2.5">
+        <div class="relative flex items-center gap-2">
+          <input id="favQuickSearchInput" type="search" autocomplete="off" placeholder="Search teams to star (e.g. Browns, Chiefs, Lakers, Oilers, NFL…)" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs sm:text-sm focus:outline-none focus:border-[var(--primary)]" />
+          <button id="favQuickSearchClearBtn" type="button" class="hidden px-2 py-1 text-xs font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)]">Clear</button>
+        </div>
+        <div id="favQuickSearchResults" class="hidden space-y-1 max-h-60 overflow-y-auto"></div>
+      </div>`;
+
+      let cardsHtml = '';
+      if (state.favTeams.length > 0) {
         const cards = state.favTeams.map(tc => {
           const t = TEAMS[tc]; if (!t) return '';
           const props = slate.filter(r => r.prop.team === tc).sort((a, b) => b.best.evPct - a.best.evPct);
@@ -1776,9 +1690,51 @@ const open = slate.filter(r => !r.prop.block);
             </div>
           </article>`;
         }).join('');
-        $('favTeamsPulse').innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${cards}</div>`;
-        $('favTeamsPulse').querySelectorAll('[data-unfav]').forEach(b => b.onclick = () => { toggleFavTeam(b.dataset.unfav); renderLeagues(); });
+        cardsHtml = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${cards}</div>`;
       }
+
+      $('favTeamsPulse').innerHTML = `<div class="space-y-3">${favSearchBarHtml}${cardsHtml}</div>`;
+      $('favTeamsPulse').querySelectorAll('[data-unfav]').forEach(b => b.onclick = () => { toggleFavTeam(b.dataset.unfav); renderLeagues(); });
+
+      const fInput = $('favQuickSearchInput');
+      const fClear = $('favQuickSearchClearBtn');
+      const fRes = $('favQuickSearchResults');
+      const renderFavSearchResults = () => {
+        const q = (fInput.value || '').trim().toLowerCase();
+        fClear.classList.toggle('hidden', !q);
+        if (!q) { fRes.classList.add('hidden'); fRes.innerHTML = ''; return; }
+        const matches = Object.values(TEAMS).filter(t =>
+          `${t.code} ${t.name} ${t.fullName} ${t.league}`.toLowerCase().includes(q)
+        );
+        fRes.classList.remove('hidden');
+        if (!matches.length) {
+          fRes.innerHTML = `<div class="px-3 py-2 text-xs text-[var(--muted-foreground)]">No matching teams found for "${esc(fInput.value.trim())}".</div>`;
+          return;
+        }
+        fRes.innerHTML = matches.map(t => {
+          const isFav = state.favTeams.includes(t.code);
+          return `<div class="flex items-center justify-between gap-2 px-3 py-2 rounded-lg border border-[var(--card-border)]" style="background:var(--background);">
+            <div class="min-w-0">
+              <span class="text-xs font-bold mr-1.5" style="color:${LEAGUES[t.league].color};">${t.league}</span>
+              <span class="text-xs sm:text-sm font-semibold">${esc(t.fullName)}</span>
+              <span class="text-xs text-[var(--muted-foreground)] ml-1">(${t.code})</span>
+            </div>
+            <button type="button" data-search-fav="${t.code}" class="px-2.5 py-1 rounded-md border text-xs font-semibold transition shrink-0" style="border-color:${isFav ? 'var(--warning)' : 'var(--border)'};color:${isFav ? 'var(--warning)' : 'var(--foreground)'};">
+              ${isFav ? '★ Starred' : '☆ Star'}
+            </button>
+          </div>`;
+        }).join('');
+        fRes.querySelectorAll('[data-search-fav]').forEach(btn => btn.onclick = () => {
+          const code = btn.dataset.searchFav;
+          const prevQ = fInput.value;
+          toggleFavTeam(code);
+          renderLeagues();
+          const ni = $('favQuickSearchInput');
+          if (ni && prevQ) { ni.value = prevQ; ni.dispatchEvent(new Event('input')); ni.focus(); }
+        });
+      };
+      fInput.addEventListener('input', renderFavSearchResults);
+      fClear.onclick = () => { fInput.value = ''; renderFavSearchResults(); fInput.focus(); };
 
       // CLEAN BOX SCORES & SCOREBOARD
       document.querySelectorAll('.btab-pill').forEach(b => {
@@ -2940,7 +2896,7 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
 
     document.querySelectorAll('.btab-pill').forEach(b => b.onclick = () => { state.boxTab = b.dataset.btab; renderLeagues(); });
     $('boxLeagueFilter').addEventListener('change', e => { state.boxLeague = e.target.value; renderLeagues(); });
-    $('manualRefreshBtn').onclick = () => { tickLiveQuotes(); toast('Live quotes refreshed'); };
+    if ($('manualRefreshBtn')) $('manualRefreshBtn').onclick = () => { tickLiveQuotes(); toast('Live quotes refreshed'); };
     $('booksRefreshBtn').onclick = () => { tickLiveQuotes(); toast('Live quotes refreshed'); };
     $('toggleAutoLiveBtn').onclick = () => {
       state.autoLive = !state.autoLive;
