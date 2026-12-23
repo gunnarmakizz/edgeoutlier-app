@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="play-store/icon-512.png" />
   <title>EdgeOutlier — Clean Box Scores, My Teams &amp; Live Sportsbooks</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
@@ -195,6 +200,17 @@
   </header>
 
   <main id="appMain" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 space-y-6">
+    <!-- In-App Update Banner (auto-shown when data/version.json has a newer versionCode) -->
+    <div id="updateBanner" class="hidden rounded-xl border px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs" style="background:color-mix(in srgb,var(--success) 12%,var(--card));border-color:color-mix(in srgb,var(--success) 45%,var(--border));">
+      <div class="min-w-0">
+        <strong id="updateBannerTitle" style="color:var(--success);">Update available</strong>
+        <span id="updateBannerNote" class="text-[var(--foreground)] ml-1.5"></span>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <a id="updateBannerLink" href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-md font-bold" style="background:var(--success);color:#fff;">Download ↗</a>
+        <button id="dismissUpdateBannerBtn" type="button" class="px-1.5 py-1 text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Dismiss update banner">✕</button>
+      </div>
+    </div>
 <p role="note" style="border:1px solid var(--primary);color:var(--foreground);background:color-mix(in srgb,var(--primary) 8%,var(--card));border-radius:8px;padding:8px 12px;font-size:12px;"><strong>Data Note:</strong> Player game logs (NFL, NBA &amp; NHL) auto-sync nightly from real public box scores via GitHub Cloud. Player prop lines &amp; simulated movement are illustrative — verify final lines with a licensed sportsbook before wagering.</p>
 
     <!-- Breadcrumb Bar -->
@@ -703,11 +719,24 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.8.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.12.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
       <div class="p-4 overflow-y-auto space-y-4 text-xs">
+        <!-- App Updates & Permanent Links -->
+        <div class="space-y-2 pb-3 border-b border-[var(--card-border)]">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">App Updates</span>
+            <button id="checkUpdateBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Check for Updates</button>
+          </div>
+          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.12.0 (build 17)</div>
+          <div class="flex flex-wrap gap-3 pt-0.5">
+            <a href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Permanent APK Link ↗</a>
+            <a href="https://gunnarmakizz.github.io/edgeoutlier-app/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Live Web App (PWA) ↗</a>
+          </div>
+        </div>
+
         <!-- Appearance -->
         <div class="space-y-2">
           <div class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Appearance</div>
@@ -777,7 +806,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.8.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.12.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -3842,6 +3871,43 @@ return true;
       });
     }
 
+    // In-App Update Check (Option 1: permanent EdgeOutlier-latest.apk + data/version.json)
+    const APP_VERSION_CODE = 17;
+    const APP_VERSION_NAME = '1.12.0';
+    const VERSION_FEED_URL = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/version.json';
+    const PERMANENT_APK_URL = 'https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk';
+    async function checkForAppUpdate(manual) {
+      const statusEl = $('updateStatusText');
+      if (manual && statusEl) statusEl.textContent = 'Checking for updates…';
+      try {
+        const resp = await fetch(`${VERSION_FEED_URL}?t=${Math.floor(Date.now() / 60000)}`, { headers: { Accept: 'application/json' } });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const info = await resp.json();
+        const remoteCode = Number(info && info.versionCode);
+        const remoteName = String((info && info.versionName) || '');
+        const dlUrl = (info && info.downloadUrl) || PERMANENT_APK_URL;
+        if (Number.isFinite(remoteCode) && remoteCode > APP_VERSION_CODE) {
+          const banner = $('updateBanner');
+          if (banner) {
+            $('updateBannerTitle').textContent = `Update v${remoteName} available`;
+            $('updateBannerNote').textContent = info.notes ? String(info.notes) : 'Tap to install the latest version.';
+            $('updateBannerLink').href = dlUrl;
+            banner.classList.remove('hidden');
+          }
+          if (statusEl) statusEl.textContent = `New version available: v${remoteName} (you have v${APP_VERSION_NAME})`;
+          if (manual) toast(`Update v${remoteName} available!`);
+        } else {
+          if (statusEl) statusEl.textContent = `Up to date: v${APP_VERSION_NAME} (build ${APP_VERSION_CODE})`;
+          if (manual) toast(`You're on the latest version (v${APP_VERSION_NAME})`);
+        }
+      } catch (err) {
+        if (statusEl) statusEl.textContent = `Installed: v${APP_VERSION_NAME} (build ${APP_VERSION_CODE}) · offline`;
+        if (manual) toast('Could not check updates right now');
+      }
+    }
+    if ($('checkUpdateBtn')) $('checkUpdateBtn').onclick = () => checkForAppUpdate(true);
+    if ($('dismissUpdateBannerBtn')) $('dismissUpdateBannerBtn').onclick = () => $('updateBanner').classList.add('hidden');
+
     applyThemeMode();
     $('slipBadge').textContent = state.slip.length;
     updateSlipHeaderTabs();
@@ -3855,6 +3921,7 @@ return true;
     syncCloudFeedSnapshot(true);
     syncGameLogsSnapshot(true);
     syncTeamFactsSnapshot(true);
+    checkForAppUpdate(false);
     if (typeof requestAnimationFrame === 'function') requestAnimationFrame(updateTickerNavState);
   })();
   </script>
