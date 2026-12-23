@@ -1,16 +1,18 @@
 # EdgeOutlier
 
-Sports prop outlier analytics, live sportsbook line comparison, pre-bet matchup audits, and local bet tracking — with **3 free automatic GitHub Cloud pipelines** powering live schedules, real player game logs, and real Edge Facts for all **94 major league teams**.
+Sports prop outlier analytics, live sportsbook line comparison, pre-bet matchup audits, and local bet tracking — with **3 free automatic GitHub Cloud pipelines** and **one-tap StatMuse research links**.
 
-## Direct APK Download (v1.7.0)
-- **Download:** [EdgeOutlier-release-v1.7.0.apk](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.7.0.apk) (`255 KB`, Android 7.0+ / API 24–35)
-- **SHA-256:** `695f6b8d0d28164131dc4d0638ad0d4dd90cecef6859ef5e4d2ef157a3ca6281` ([checksum file](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.7.0.apk.sha256))
-- **Release Notes:** [v1.7.0 Release](https://github.com/gunnarmakizz/edgeoutlier-app/releases/tag/v1.7.0)
+## Direct APK Download (v1.8.0)
+- **Download:** [EdgeOutlier-release-v1.8.0.apk](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.8.0.apk) (`255 KB`, Android 7.0+ / API 24–35)
+- **SHA-256:** `97178a26ef48526b6e5390d7460c7644ab4fdb2a6d759f88952f37fe18205d34` ([checksum file](https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.8.0.apk.sha256))
+- **Release Notes:** [v1.8.0 Release](https://github.com/gunnarmakizz/edgeoutlier-app/releases/tag/v1.8.0)
 
-## What's New in v1.7.0
-- **Collapsible League Dropdowns on Teams Page** (`NFL 32`, `NBA 30`, `NHL 32`): collapsed by default so the page stays crisp; tap any league header to expand/collapse (auto-opens when searching or filtering).
-- **Real Next Game & Best Moneyline** on every team card pulled from `data/live-data.json`.
-- **Real Auto-Updating Edge Facts for All 94 Teams** (`data/team-facts.json`): overall W–L record, home/road splits, current streak, and a highlighted **Edge Fact** (hot streaks, skids, top/soft defenses, home/road outliers) synced nightly via official NHL API & ESPN standings API (**zero API keys & zero Odds credits used**).
+## What's New in v1.8.0
+- **One-Tap StatMuse Integration** (opens cleanly in your browser — Play-Store-safe, zero scraping):
+  - **Custom "StatMuse ↗" query bar** on the Teams page (pick NFL/NBA/NHL, ask any trend question).
+  - **Ask StatMuse ↗** link on all **94 team cards & detail sheets**.
+  - **Ask StatMuse ↗** link on every **Player Detail / Pre-Bet Audit** page (last 10 games).
+  - **H2H on StatMuse ↗** link on every **Live Cloud Slate** game card (last 5 meetings).
 
 ## Automatic Free Cloud Pipelines
 1. **Schedules, Scores & Moneylines** → [`data/live-data.json`](./data/live-data.json) (2×/day, 8 AM & 4 PM PT)
