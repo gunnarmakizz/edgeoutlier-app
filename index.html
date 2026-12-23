@@ -785,7 +785,7 @@
     <div class="flex items-center justify-between px-4 py-3 border-b border-[var(--border)]">
       <div>
         <h2 class="font-bold text-base">Bet Slip &amp; Tracker</h2>
-        <p class="text-xs text-[var(--muted-foreground)]">Expected payouts, Kelly guardrails &amp; local bet log</p>
+        <p class="text-xs text-[var(--muted-foreground)]">Grades, hit quotes, bankroll impact &amp; local bet log</p>
       </div>
       <button id="closeSlipBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close slip">✕</button>
     </div>
@@ -793,10 +793,15 @@
       <button id="slipTabSlip" type="button" class="flex-1 py-1.5 px-2.5 rounded-md text-xs font-semibold transition">Active Slip (0)</button>
       <button id="slipTabTracker" type="button" class="flex-1 py-1.5 px-2.5 rounded-md text-xs font-semibold transition">Tracked Bets (0)</button>
     </div>
-    <div id="slipGuardrailsBar" class="px-4 py-3 border-b border-[var(--card-border)] grid grid-cols-3 gap-2.5" style="background: color-mix(in srgb, var(--content) 55%, transparent);">
-      <label class="space-y-1"><span class="text-xs text-[var(--muted-foreground)] block">Bankroll ($)</span><input id="bankrollInput" type="number" min="10" step="50" value="1000" class="w-full px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-semibold tabular-nums text-[var(--foreground)]" /></label>
-      <label class="space-y-1"><span class="text-xs text-[var(--muted-foreground)] block">Kelly</span><select id="kellySelect" class="w-full px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-semibold text-[var(--foreground)]"><option value="0.25" selected>0.25× Qtr</option><option value="0.5">0.50× Half</option><option value="1">1.0× Full</option></select></label>
-      <label class="space-y-1"><span class="text-xs text-[var(--muted-foreground)] block">Max Cap</span><select id="maxCapSelect" class="w-full px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-semibold text-[var(--foreground)]"><option value="0.02">2.0%</option><option value="0.03" selected>3.0%</option><option value="0.05">5.0%</option><option value="0.10">10.0%</option></select></label>
+    <div id="slipGuardrailsBar" class="px-4 py-3 border-b border-[var(--card-border)] grid grid-cols-2 gap-3 items-center" style="background: color-mix(in srgb, var(--content) 55%, transparent);">
+      <label class="space-y-1"><span class="text-xs text-[var(--muted-foreground)] block">Bankroll ($)</span><input id="bankrollInput" type="number" min="10" step="50" value="1000" class="w-full px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-semibold tabular-nums text-[var(--foreground)]" /></label>
+      <div id="slipOverallGradeBox" class="rounded-lg border border-[var(--border)] px-3 py-1.5 flex items-center justify-between gap-2" style="background:var(--background);">
+        <div>
+          <span class="text-xs text-[var(--muted-foreground)] block leading-tight">Overall Grade</span>
+          <span id="slipOverallGradeNote" class="text-xs font-semibold leading-tight text-[var(--muted-foreground)]">Add picks</span>
+        </div>
+        <span id="slipOverallGradeBadge" class="text-base font-extrabold tabular-nums">—</span>
+      </div>
     </div>
     <div id="trackerSummaryBar" class="hidden px-4 py-3 border-b border-[var(--card-border)] grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs tabular-nums" style="background: color-mix(in srgb, var(--content) 55%, transparent);"></div>
     <div id="slipItems" class="flex-1 overflow-y-auto px-4 py-3 space-y-2.5"></div>
@@ -2699,8 +2704,8 @@ return true;
       const netTxt = netRounded === 0 ? '$0.00' : `${netRounded > 0 ? '+' : '-'}$${fmtNum(Math.abs(netRounded), 2)}`;
       $('trackerSummaryBar').innerHTML = `
         <div><span class="text-[var(--muted-foreground)] block">Record</span><strong class="text-sm">${wins}-${losses}-${pushes}</strong></div>
-        <div><span class="text-[var(--muted-foreground)] block">Total Staked</span><strong class="text-sm">$${fmtNum(totalStaked, 2)}</strong></div>
-        <div><span class="text-[var(--muted-foreground)] block">Realized P/L</span><strong class="text-sm" style="color:${netRounded > 0 ? 'var(--success)' : netRounded < 0 ? 'var(--error)' : 'var(--foreground)'};">${netTxt}</strong></div>
+        <div><span class="text-[var(--muted-foreground)] block">Total Bet</span><strong class="text-sm">$${fmtNum(totalStaked, 2)}</strong></div>
+        <div><span class="text-[var(--muted-foreground)] block">Winnings</span><strong class="text-sm" style="color:${netRounded > 0 ? 'var(--success)' : netRounded < 0 ? 'var(--error)' : 'var(--foreground)'};">${netTxt}</strong></div>
         <div><span class="text-[var(--muted-foreground)] block">Open Payout</span><strong class="text-sm" style="color:var(--primary);">$${fmtNum(openPayout, 2)}</strong></div>`;
 
       if (!bets.length) {
@@ -2777,15 +2782,42 @@ return true;
       $('clearTrackerBtn').onclick = () => { state.trackedBets = []; persist(); updateSlipHeaderTabs(); renderTrackerTab(); toast('Cleared tracker'); };
     }
 
+    function slipGradeFromScore(score) {
+      if (score >= 82) return { grade: 'A', note: 'Strong Slip', color: 'var(--success)' };
+      if (score >= 70) return { grade: 'B', note: 'Solid Value', color: 'var(--primary)' };
+      if (score >= 58) return { grade: 'C', note: 'Mixed Angles', color: 'var(--warning)' };
+      return { grade: 'D', note: 'Review Picks', color: 'var(--error)' };
+    }
+    function updateOverallSlipGrade(scores) {
+      const badge = $('slipOverallGradeBadge');
+      const note = $('slipOverallGradeNote');
+      const box = $('slipOverallGradeBox');
+      if (!badge || !note || !box) return;
+      if (!scores.length) {
+        badge.textContent = '—';
+        badge.style.color = 'var(--muted-foreground)';
+        note.textContent = 'Add picks';
+        note.style.color = 'var(--muted-foreground)';
+        box.style.borderColor = 'var(--border)';
+        return;
+      }
+      const avg = Math.round(scores.reduce((a, b) => a + b, 0) / scores.length);
+      const g = slipGradeFromScore(avg);
+      badge.textContent = `${g.grade} · ${avg}`;
+      badge.style.color = g.color;
+      note.textContent = g.note;
+      note.style.color = g.color;
+      box.style.borderColor = g.color;
+    }
+
     function renderSlip(syncBankrollInput) {
       updateSlipHeaderTabs();
       if (state.slipTab === 'tracker') { renderTrackerTab(); return; }
-      // Bug #6 fix: don't overwrite bankroll input while user is typing in it
       if (syncBankrollInput || document.activeElement !== $('bankrollInput')) $('bankrollInput').value = state.bankroll;
-      $('kellySelect').value = String(state.kellyMult); $('maxCapSelect').value = String(state.maxCap);
       if (!state.slip.length) {
+        updateOverallSlipGrade([]);
         $('slipItems').innerHTML = `<div class="py-12 text-center text-xs text-[var(--muted-foreground)] space-y-2">
-          <div>Slip is empty. Click <strong>+ Slip</strong> on any prop to compare payouts, size with Kelly guardrails, and log bets to your Tracker.</div>
+          <div>Slip is empty. Tap <strong>+ Slip</strong> on any prop to grade it, see what happens if it hits, and log it to your Tracker.</div>
           ${state.trackedBets.length ? `<button id="jumpTrackerEmptyBtn" type="button" class="text-[var(--link)] font-semibold hover:underline">View ${state.trackedBets.length} tracked bet${state.trackedBets.length === 1 ? '' : 's'} →</button>` : ''}
         </div>`;
         const jb = $('jumpTrackerEmptyBtn'); if (jb) jb.onclick = () => { state.slipTab = 'tracker'; renderSlip(); };
@@ -2795,29 +2827,30 @@ return true;
 
       const gc = {}; state.slip.forEach(it => { const p = getPropById(it.id), k = [p.team, p.opp].sort().join('-'); gc[k] = (gc[k] || 0) + 1; });
       const corr = Object.values(gc).some(c => c > 1);
-      let totRisk = 0, totProfit = 0, totPayout = 0, totEv = 0, pDec = 1, pProb = 1;
       const computedRows = [];
+      const slipScores = [];
 
       const html = state.slip.map(it => {
         const r = evaluateLiveProp(getPropById(it.id));
         const br = (it.bookCode && r.bookResults.find(x => x.code === it.bookCode)) || r.best;
-        const safe = Math.min(state.maxCap, r.safeKellyFull * state.kellyMult);
-        const kelly$ = Number((state.bankroll * safe).toFixed(2));
-const recStake = kelly$ >= 1 ? kelly$ : 0;
         const hasCustom = typeof it.customStake === 'number' && Number.isFinite(it.customStake) && it.customStake > 0;
-        const stake = hasCustom ? it.customStake : recStake;
+        const defaultQuote = 25;
+        const stake = hasCustom ? it.customStake : defaultQuote;
         const profit = stake * (br.dec - 1);
         const payout = stake + profit;
-        const ev$ = stake * (br.evPct / 100);
-        totRisk += stake; totProfit += profit; totPayout += payout; totEv += ev$;
-        pDec *= br.dec; pProb *= br.adjProb;
+        const projBankroll = state.bankroll + profit;
+        const gCol = gradeColor(r.audit.grade);
+        slipScores.push(r.audit.score);
         computedRows.push({ it, r, br, stake });
 
         return `<div class="rounded-lg border border-[var(--border)] p-3 space-y-2" style="background:color-mix(in srgb,var(--content) 45%,transparent);">
           <div class="flex items-start justify-between gap-2">
             <div class="min-w-0">
-              <div class="font-bold text-xs">${esc(r.prop.player)} <span style="color:${gradeColor(r.audit.grade)};">(${r.audit.grade})</span></div>
-              <div class="text-xs font-semibold">${r.prop.defaultDir} ${br.line} ${r.prop.stat} · <span style="color:${br.code === r.best.code ? 'var(--success)' : 'var(--foreground)'};">${fmtBookPrice(br.code, br.odds, br.imp)}</span></div>
+              <div class="font-bold text-xs flex items-center gap-1.5 flex-wrap">
+                <span>${esc(r.prop.player)}</span>
+                <span class="px-1.5 py-0.5 rounded font-bold tabular-nums" style="background:color-mix(in srgb,${gCol} 16%,transparent);color:${gCol};">Grade ${r.audit.grade} · ${r.audit.score}</span>
+              </div>
+              <div class="text-xs font-semibold mt-0.5">${r.prop.defaultDir} ${br.line} ${r.prop.stat} · <span style="color:${br.code === r.best.code ? 'var(--success)' : 'var(--foreground)'};">${fmtBookPrice(br.code, br.odds, br.imp)}</span></div>
             </div>
             <button type="button" data-rm="${r.prop.id}" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--error)]" aria-label="Remove">✕</button>
           </div>
@@ -2829,24 +2862,24 @@ const recStake = kelly$ >= 1 ? kelly$ : 0;
               </select>
             </label>
             <label class="flex items-center gap-1 flex-1 min-w-0">
-              <span class="text-[var(--muted-foreground)]">$</span>
-              <input data-stake-id="${r.prop.id}" type="number" min="1" step="1" value="${fmtNum(stake, 2)}" aria-label="Stake for ${esc(r.prop.player)}" class="w-full px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-xs font-semibold tabular-nums text-[var(--foreground)]" />
+              <span class="text-[var(--muted-foreground)]">Bet $</span>
+              <input data-stake-id="${r.prop.id}" type="number" min="1" step="5" value="${fmtNum(stake, 2)}" aria-label="Bet amount for ${esc(r.prop.player)}" class="w-full px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-xs font-semibold tabular-nums text-[var(--foreground)]" />
             </label>
-            ${hasCustom ? `<button type="button" data-reset-stake="${r.prop.id}" title="Reset to Kelly stake ($${fmtNum(recStake, 2)})" class="text-xs text-[var(--link)] hover:underline shrink-0">Kelly</button>` : `<span class="text-xs text-[var(--muted-foreground)] shrink-0 tabular-nums">${fmtNum(safe * 100, 1)}%</span>`}
           </div>
           <div class="grid grid-cols-3 gap-1.5 text-center text-xs tabular-nums rounded-md p-1.5" style="background:color-mix(in srgb,var(--background) 70%,transparent);">
-            <div><span class="text-[var(--muted-foreground)] block">Stake</span><strong>$${fmtNum(stake, 2)}</strong></div>
-            <div><span class="text-[var(--muted-foreground)] block">Pot. Gain</span><strong style="color:var(--success);">+$${fmtNum(profit, 2)}</strong></div>
+            <div><span class="text-[var(--muted-foreground)] block">Bet</span><strong>$${fmtNum(stake, 2)}</strong></div>
+            <div><span class="text-[var(--muted-foreground)] block">If Hit</span><strong style="color:var(--success);">+$${fmtNum(profit, 2)}</strong></div>
             <div><span class="text-[var(--muted-foreground)] block">Payout</span><strong>$${fmtNum(payout, 2)}</strong></div>
           </div>
           <div class="flex items-center justify-between text-xs tabular-nums pt-0.5">
-            <span class="ev-out" style="color:${br.evPct >= 0 ? 'var(--success)' : 'var(--error)'};font-weight:700;">EV ${fmtSigned(br.evPct, 1)}% (${ev$ >= 0 ? '+' : '-'}$${fmtNum(Math.abs(ev$), 2)})</span>
+            <span class="br-out text-[var(--muted-foreground)]">Bankroll if hit: <strong style="color:var(--success);">$${fmtNum(projBankroll, 2)}</strong></span>
             <button type="button" data-log-id="${r.prop.id}" class="px-2.5 py-1 rounded border border-[var(--primary)] font-semibold text-xs transition hover:opacity-90" style="background:color-mix(in srgb,var(--primary) 12%,transparent);color:var(--primary);">Log Bet</button>
           </div>
         </div>`;
       }).join('');
 
-      $('slipItems').innerHTML = (corr ? `<div class="rounded-lg px-3 py-2 text-xs border" style="background:color-mix(in srgb,var(--warning) 14%,transparent);border-color:color-mix(in srgb,var(--warning) 35%,transparent);"><strong>Correlation Warning:</strong> Same-game stack detected. Books restrict/re-price correlated parlays.</div>` : '') + html;
+      updateOverallSlipGrade(slipScores);
+      $('slipItems').innerHTML = (corr ? `<div class="rounded-lg px-3 py-2 text-xs border" style="background:color-mix(in srgb,var(--warning) 14%,transparent);border-color:color-mix(in srgb,var(--warning) 35%,transparent);"><strong>Correlation Note:</strong> Same-game picks detected. Books re-price correlated parlays.</div>` : '') + html;
 
       // Wire slip item actions
       $('slipItems').querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { state.slip = state.slip.filter(s => s.id !== b.dataset.rm); syncAfterSlipChange(); renderSlip(); });
@@ -2855,62 +2888,59 @@ const recStake = kelly$ >= 1 ? kelly$ : 0;
         if (it) { it.bookCode = sel.value; persist(); renderSlip(); }
       });
       $('slipItems').querySelectorAll('[data-stake-id]').forEach(inp => inp.oninput = () => {
-const it = state.slip.find(s => s.id === inp.dataset.stakeId);
-const row = computedRows.find(x => x.it === it);
-if (!row) return;
-const v = Number(inp.value), ok = Number.isFinite(v) && v >= 1;
-it.customStake = ok ? v : null; row.stake = ok ? v : 0; persist();
-const card = inp.closest('.rounded-lg'), strongs = card.querySelectorAll('.grid strong');
-const gain = row.stake * (row.br.dec - 1), ev = row.stake * row.br.evPct / 100;
-strongs[0].textContent = '$' + fmtNum(row.stake, 2);
-strongs[1].textContent = '+$' + fmtNum(gain, 2);
-strongs[2].textContent = '$' + fmtNum(row.stake + gain, 2);
-card.querySelector('.ev-out').textContent = `EV ${fmtSigned(row.br.evPct, 1)}% (${ev >= 0 ? '+' : '-'}$${fmtNum(Math.abs(ev), 2)})`;
-updateSlipFooterOnly();
-});
-$('slipItems').querySelectorAll('[data-reset-stake]').forEach(btn => btn.onclick = () => {
-        const it = state.slip.find(s => s.id === btn.dataset.resetStake);
-        if (it) { it.customStake = null; persist(); renderSlip(); }
+        const it = state.slip.find(s => s.id === inp.dataset.stakeId);
+        const row = computedRows.find(x => x.it === it);
+        if (!row) return;
+        const v = Number(inp.value), ok = Number.isFinite(v) && v >= 1;
+        it.customStake = ok ? v : null; row.stake = ok ? v : 0; persist();
+        const card = inp.closest('.rounded-lg'), strongs = card.querySelectorAll('.grid strong');
+        const gain = row.stake * (row.br.dec - 1);
+        strongs[0].textContent = '$' + fmtNum(row.stake, 2);
+        strongs[1].textContent = '+$' + fmtNum(gain, 2);
+        strongs[2].textContent = '$' + fmtNum(row.stake + gain, 2);
+        const brOut = card.querySelector('.br-out');
+        if (brOut) brOut.innerHTML = `Bankroll if hit: <strong style="color:var(--success);">$${fmtNum(state.bankroll + gain, 2)}</strong>`;
+        updateSlipFooterOnly();
       });
       $('slipItems').querySelectorAll('[data-log-id]').forEach(btn => btn.onclick = () => {
         const row = computedRows.find(x => x.r.prop.id === btn.dataset.logId);
         if (row) {
-          if (!logBetEntry(row.r, row.br, row.stake)) { toast('Enter a stake of at least $1'); return; }
-toast(`Logged ${row.r.prop.player} ($${fmtNum(row.stake, 2)} → $${fmtNum(row.stake * row.br.dec, 2)})`);
+          if (!logBetEntry(row.r, row.br, row.stake)) { toast('Enter a bet of at least $1'); return; }
+          toast(`Logged ${row.r.prop.player} ($${fmtNum(row.stake, 2)} → $${fmtNum(row.stake * row.br.dec, 2)})`);
         }
       });
 
       function updateSlipFooterOnly() {
-        let fRisk = 0, fProfit = 0, fPayout = 0, fEv = 0, fPDec = 1, fPProb = 1;
+        let fRisk = 0, fProfit = 0, fPayout = 0, fPDec = 1;
         state.slip.forEach(it => {
           const r = evaluateLiveProp(getPropById(it.id));
           const br = (it.bookCode && r.bookResults.find(x => x.code === it.bookCode)) || r.best;
           const stake = computedRows.find(x => x.it === it).stake;
-fRisk += stake; fProfit += stake * (br.dec - 1); fPayout += stake * br.dec; fEv += stake * (br.evPct / 100);
-          fPDec *= br.dec; fPProb *= br.adjProb;
+          fRisk += stake; fProfit += stake * (br.dec - 1); fPayout += stake * br.dec;
+          fPDec *= br.dec;
         });
-        const fEvR = Math.abs(fEv) < 0.005 ? 0 : fEv;
-        const fEvTxt = fEvR === 0 ? '$0.00' : `${fEvR > 0 ? '+' : '-'}$${fmtNum(Math.abs(fEvR), 2)}`;
-        const pEv = (fPProb * (fPDec - 1) - (1 - fPProb)) * 100;
+        const newBankrollAllHit = state.bankroll + fProfit;
+        const avgScore = slipScores.length ? Math.round(slipScores.reduce((a, b) => a + b, 0) / slipScores.length) : 0;
+        const overall = slipGradeFromScore(avgScore);
         const pStake = state.parlayStake;
         const pGain = pStake * (fPDec - 1);
         const pPayout = pStake + pGain;
 
         $('slipFooter').innerHTML = `
           <div class="grid grid-cols-2 gap-x-3 gap-y-2 text-xs tabular-nums">
-            <div><span class="text-[var(--muted-foreground)] block">Total Risk (Singles)</span><strong class="text-sm">$${fmtNum(fRisk, 2)}</strong></div>
-            <div class="text-right"><span class="text-[var(--muted-foreground)] block">Max Potential Gain</span><strong class="text-sm" style="color:var(--success);">+$${fmtNum(fProfit, 2)}</strong></div>
-            <div><span class="text-[var(--muted-foreground)] block">Total Return (Payout)</span><strong class="text-sm">$${fmtNum(fPayout, 2)}</strong></div>
-            <div class="text-right"><span class="text-[var(--muted-foreground)] block">Expected Value (EV)</span><strong class="text-sm" style="color:${fEvR >= 0 ? 'var(--success)' : 'var(--error)'};">${fEvTxt}</strong></div>
+            <div><span class="text-[var(--muted-foreground)] block">Total Bet</span><strong class="text-sm">$${fmtNum(fRisk, 2)}</strong></div>
+            <div class="text-right"><span class="text-[var(--muted-foreground)] block">If All Hit (Winnings)</span><strong class="text-sm" style="color:var(--success);">+$${fmtNum(fProfit, 2)}</strong></div>
+            <div><span class="text-[var(--muted-foreground)] block">Total Payout</span><strong class="text-sm">$${fmtNum(fPayout, 2)}</strong></div>
+            <div class="text-right"><span class="text-[var(--muted-foreground)] block">Bankroll If All Hit</span><strong class="text-sm" style="color:${overall.color};">$${fmtNum(newBankrollAllHit, 2)}</strong></div>
           </div>
-          ${state.slip.length >= 2 && (corr || new Set(computedRows.map(x => x.br.code)).size > 1) ? `<p class="text-xs">No parlay estimate: ${corr ? 'same-game legs aren’t independent.' : 'all legs must be at the same book.'}</p>` : state.slip.length >= 2 ? `<div class="rounded-lg border border-[var(--card-border)] p-2.5 space-y-1.5 text-xs tabular-nums" style="background:color-mix(in srgb,var(--background) 65%,transparent);">
+          ${state.slip.length >= 2 && (corr || new Set(computedRows.map(x => x.br.code)).size > 1) ? `<p class="text-xs text-[var(--muted-foreground)]">No parlay quote: ${corr ? 'same-game legs aren’t independent.' : 'all legs must be at the same book.'}</p>` : state.slip.length >= 2 ? `<div class="rounded-lg border border-[var(--card-border)] p-2.5 space-y-1.5 text-xs tabular-nums" style="background:color-mix(in srgb,var(--background) 65%,transparent);">
             <div class="flex items-center justify-between gap-2">
-              <span class="font-bold">${state.slip.length}-Leg Parlay: ${decimalToAmerican(fPDec)}</span>
-              <span style="color:${pEv >= 0 ? 'var(--success)' : 'var(--error)'};font-weight:700;">EV ${fmtSigned(pEv, 1)}%</span>
+              <span class="font-bold">${state.slip.length}-Leg Parlay Quote: ${decimalToAmerican(fPDec)}</span>
+              <span style="color:${overall.color};font-weight:700;">Grade ${overall.grade} · ${avgScore}</span>
             </div>
             <div class="flex items-center justify-between gap-2">
-              <label class="inline-flex items-center gap-1"><span class="text-[var(--muted-foreground)]">Stake $</span><input data-parlay-stake="1" type="number" min="1" step="5" value="${fmtNum(pStake, 0)}" class="w-16 px-1.5 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] text-xs font-semibold tabular-nums text-[var(--foreground)]" /></label>
-              <span class="parlay-payout-out">Gain <strong style="color:var(--success);">+$${fmtNum(pGain, 2)}</strong> · Payout <strong>$${fmtNum(pPayout, 2)}</strong></span>
+              <label class="inline-flex items-center gap-1"><span class="text-[var(--muted-foreground)]">Bet $</span><input data-parlay-stake="1" type="number" min="1" step="5" value="${fmtNum(pStake, 0)}" class="w-16 px-1.5 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] text-xs font-semibold tabular-nums text-[var(--foreground)]" /></label>
+              <span class="parlay-payout-out">Win <strong style="color:var(--success);">+$${fmtNum(pGain, 2)}</strong> · Payout <strong>$${fmtNum(pPayout, 2)}</strong></span>
             </div>
           </div>` : ''}
           <div class="flex gap-2">
@@ -2926,18 +2956,18 @@ fRisk += stake; fProfit += stake * (br.dec - 1); fPayout += stake * br.dec; fEv 
             state.parlayStake = pv; persist();
             const gOut = pv * (fPDec - 1);
             const sp = $('slipFooter').querySelector('.parlay-payout-out');
-            if (sp) sp.innerHTML = `Gain <strong style="color:var(--success);">+$${fmtNum(gOut, 2)}</strong> · Payout <strong>$${fmtNum(pv + gOut, 2)}</strong>`;
+            if (sp) sp.innerHTML = `Win <strong style="color:var(--success);">+$${fmtNum(gOut, 2)}</strong> · Payout <strong>$${fmtNum(pv + gOut, 2)}</strong>`;
           }
         };
         $('logAllSlipBtn').onclick = () => {
           const logged = computedRows.filter(row => logBetEntry(row.r, row.br, row.stake)).length;
-if (!logged) { toast('No stakes of $1 or more to log'); return; }
+          if (!logged) { toast('No bets of $1 or more to log'); return; }
           state.slipTab = 'tracker';
           renderSlip();
           toast(`Logged ${logged} bet${logged === 1 ? '' : 's'} to Tracker`);
         };
         $('copySlipBtn').onclick = () => {
-          const t = computedRows.map(row => `${row.r.prop.sport} | ${row.r.prop.player} ${row.r.prop.defaultDir} ${row.br.line} ${row.r.prop.stat} (${row.br.code} ${fmtBookPrice(row.br.code, row.br.odds, row.br.imp)}) | $${fmtNum(row.stake,2)} → $${fmtNum(row.stake * row.br.dec,2)}`).join('\n');
+          const t = computedRows.map(row => `${row.r.prop.sport} | Grade ${row.r.audit.grade} (${row.r.audit.score}) | ${row.r.prop.player} ${row.r.prop.defaultDir} ${row.br.line} ${row.r.prop.stat} (${row.br.code} ${fmtBookPrice(row.br.code, row.br.odds, row.br.imp)}) | $${fmtNum(row.stake,2)} → $${fmtNum(row.stake * row.br.dec,2)}`).join('\n');
           nativeShareOrCopy('EdgeOutlier Bet Slip', t, 'Copied slip');
         };
         $('clearSlipBtn').onclick = () => { state.slip = []; syncAfterSlipChange(); renderSlip(); };
@@ -3117,8 +3147,8 @@ if (!logged) { toast('No stakes of $1 or more to log'); return; }
     $('slipTabSlip').onclick = () => { state.slipTab = 'slip'; renderSlip(true); };
     $('slipTabTracker').onclick = () => { state.slipTab = 'tracker'; renderSlip(); };
     $('bankrollInput').addEventListener('input', e => { const v = Number(e.target.value); if (Number.isFinite(v) && v >= 10) { state.bankroll = v; persist(); renderSlip(false); if (state.view === 'detail') renderDetail(); } });
-    $('kellySelect').addEventListener('change', e => { state.kellyMult = Number(e.target.value); persist(); renderSlip(); if (state.view === 'detail') renderDetail(); });
-    $('maxCapSelect').addEventListener('change', e => { state.maxCap = Number(e.target.value); persist(); renderBreadcrumb(); renderSlip(); if (state.view === 'detail') renderDetail(); });
+    if ($('kellySelect')) $('kellySelect').addEventListener('change', e => { state.kellyMult = Number(e.target.value); persist(); renderSlip(); if (state.view === 'detail') renderDetail(); });
+    if ($('maxCapSelect')) $('maxCapSelect').addEventListener('change', e => { state.maxCap = Number(e.target.value); persist(); renderBreadcrumb(); renderSlip(); if (state.view === 'detail') renderDetail(); });
 
     // Smooth ticker controls: arrow buttons, wheel scrolling, and mouse drag-to-scroll
     const tickerEl = $('liveTicker');
