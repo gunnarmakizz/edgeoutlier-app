@@ -1,0 +1,9 @@
+{
+  "versionCode": 17,
+  "versionName": "1.12.0",
+  "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
+  "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
+  "sha256": "c3e117e7728e6fea579d113b4a50d32d7e0d11226a7ba768c8817c7df91aa003",
+  "notes": "Permanent APK link, in-app update banner, and installable live Web App (PWA).",
+  "updatedAt": "2026-12-23T05:12:48.654729Z"
+}
