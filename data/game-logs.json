@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:34:33.215Z",
+  "updatedAt": "2026-12-24T11:37:57.276Z",
   "playersSynced": 18,
   "playersTracked": 18,
   "totalGames": 310,
@@ -900,6 +900,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "DEN",
+          "home": true,
+          "rest": 1,
+          "oppRank": null,
+          "stat": 24,
+          "isH2H": false,
+          "note": "Real log"
+        },
+        {
+          "idx": 1,
           "date": "Dec 22",
           "rawDate": "2026-12-22",
           "opp": "IND",
@@ -911,7 +923,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 19",
           "rawDate": "2026-12-19",
           "opp": "MIN",
@@ -923,7 +935,7 @@
           "note": "Real log"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 17",
           "rawDate": "2026-12-17",
           "opp": "MIN",
@@ -935,7 +947,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 7",
           "rawDate": "2026-12-07",
           "opp": "OKC",
@@ -947,7 +959,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 3",
           "rawDate": "2026-12-03",
           "opp": "NO",
@@ -959,7 +971,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 1",
           "rawDate": "2026-12-01",
           "opp": "HOU",
@@ -971,7 +983,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Nov 29",
           "rawDate": "2026-11-29",
           "opp": "MEM",
@@ -983,7 +995,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Nov 28",
           "rawDate": "2026-11-28",
           "opp": "SA",
@@ -995,7 +1007,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Nov 24",
           "rawDate": "2026-11-24",
           "opp": "UTAH",
@@ -1007,7 +1019,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 21",
           "rawDate": "2026-11-21",
           "opp": "SAC",
@@ -1019,7 +1031,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 19",
           "rawDate": "2026-11-19",
           "opp": "UTAH",
@@ -1031,7 +1043,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 18",
           "rawDate": "2026-11-18",
           "opp": "CHA",
@@ -1043,7 +1055,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "PHX",
@@ -1055,7 +1067,7 @@
           "note": "H2H vs PHX"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 12",
           "rawDate": "2026-11-12",
           "opp": "MIL",
@@ -1067,7 +1079,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 10",
           "rawDate": "2026-11-10",
           "opp": "ATL",
@@ -1079,7 +1091,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 7",
           "rawDate": "2026-11-07",
           "opp": "POR",
@@ -1091,7 +1103,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 5",
           "rawDate": "2026-11-05",
           "opp": "SAC",
@@ -1103,7 +1115,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 3",
           "rawDate": "2026-11-03",
           "opp": "MIA",
@@ -1115,26 +1127,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 2",
           "rawDate": "2026-11-02",
           "opp": "TOR",
           "home": true,
-          "rest": 1,
-          "oppRank": null,
-          "stat": 45,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Oct 31",
-          "rawDate": "2026-10-31",
-          "opp": "GS",
-          "home": false,
           "rest": null,
           "oppRank": null,
-          "stat": 37,
+          "stat": 45,
           "isH2H": false,
           "note": "Real log"
         }
@@ -1148,6 +1148,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "LAL",
+          "home": false,
+          "rest": 1,
+          "oppRank": null,
+          "stat": 30,
+          "isH2H": true,
+          "note": "H2H vs LAL"
+        },
+        {
+          "idx": 1,
           "date": "Dec 22",
           "rawDate": "2026-12-22",
           "opp": "LAC",
@@ -1159,7 +1171,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 20",
           "rawDate": "2026-12-20",
           "opp": "LAL",
@@ -1171,7 +1183,7 @@
           "note": "H2H vs LAL"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 18",
           "rawDate": "2026-12-18",
           "opp": "ATL",
@@ -1183,7 +1195,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 16",
           "rawDate": "2026-12-16",
           "opp": "POR",
@@ -1195,7 +1207,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 13",
           "rawDate": "2026-12-13",
           "opp": "UTAH",
@@ -1207,7 +1219,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 11",
           "rawDate": "2026-12-11",
           "opp": "GS",
@@ -1219,7 +1231,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Dec 7",
           "rawDate": "2026-12-07",
           "opp": "SAC",
@@ -1231,7 +1243,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Dec 3",
           "rawDate": "2026-12-03",
           "opp": "PHI",
@@ -1243,7 +1255,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Dec 1",
           "rawDate": "2026-12-01",
           "opp": "DET",
@@ -1255,7 +1267,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 29",
           "rawDate": "2026-11-29",
           "opp": "TOR",
@@ -1267,7 +1279,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 28",
           "rawDate": "2026-11-28",
           "opp": "UTAH",
@@ -1279,7 +1291,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 25",
           "rawDate": "2026-11-25",
           "opp": "DAL",
@@ -1291,7 +1303,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 23",
           "rawDate": "2026-11-23",
           "opp": "CHI",
@@ -1303,7 +1315,7 @@
           "note": "Real log"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 21",
           "rawDate": "2026-11-21",
           "opp": "HOU",
@@ -1315,7 +1327,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 19",
           "rawDate": "2026-11-19",
           "opp": "BOS",
@@ -1327,7 +1339,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 17",
           "rawDate": "2026-11-17",
           "opp": "PHX",
@@ -1339,7 +1351,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "NO",
@@ -1351,7 +1363,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 12",
           "rawDate": "2026-11-12",
           "opp": "MEM",
@@ -1363,26 +1375,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 10",
           "rawDate": "2026-11-10",
           "opp": "HOU",
           "home": false,
-          "rest": 1,
-          "oppRank": null,
-          "stat": 50,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Nov 7",
-          "rawDate": "2026-11-07",
-          "opp": "IND",
-          "home": true,
           "rest": null,
           "oppRank": null,
-          "stat": 40,
+          "stat": 50,
           "isH2H": false,
           "note": "Real log"
         }
@@ -1396,6 +1396,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "BKN",
+          "home": false,
+          "rest": 2,
+          "oppRank": null,
+          "stat": 16,
+          "isH2H": false,
+          "note": "Real log"
+        },
+        {
+          "idx": 1,
           "date": "Dec 21",
           "rawDate": "2026-12-21",
           "opp": "NO",
@@ -1407,7 +1419,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 19",
           "rawDate": "2026-12-19",
           "opp": "CHI",
@@ -1419,7 +1431,7 @@
           "note": "Real log"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 17",
           "rawDate": "2026-12-17",
           "opp": "TOR",
@@ -1431,7 +1443,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 16",
           "rawDate": "2026-12-16",
           "opp": "CLE",
@@ -1443,7 +1455,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 14",
           "rawDate": "2026-12-14",
           "opp": "LAC",
@@ -1455,7 +1467,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 12",
           "rawDate": "2026-12-12",
           "opp": "BOS",
@@ -1467,7 +1479,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Dec 9",
           "rawDate": "2026-12-09",
           "opp": "MEM",
@@ -1479,7 +1491,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Dec 5",
           "rawDate": "2026-12-05",
           "opp": "DAL",
@@ -1491,7 +1503,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Dec 3",
           "rawDate": "2026-12-03",
           "opp": "TOR",
@@ -1503,7 +1515,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 29",
           "rawDate": "2026-11-29",
           "opp": "BOS",
@@ -1515,7 +1527,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 28",
           "rawDate": "2026-11-28",
           "opp": "LAL",
@@ -1527,7 +1539,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 26",
           "rawDate": "2026-11-26",
           "opp": "POR",
@@ -1539,7 +1551,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 22",
           "rawDate": "2026-11-22",
           "opp": "NO",
@@ -1551,7 +1563,7 @@
           "note": "Real log"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 20",
           "rawDate": "2026-11-20",
           "opp": "LAC",
@@ -1563,7 +1575,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 18",
           "rawDate": "2026-11-18",
           "opp": "DET",
@@ -1575,7 +1587,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "UTAH",
@@ -1587,7 +1599,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 14",
           "rawDate": "2026-11-14",
           "opp": "GS",
@@ -1599,7 +1611,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 12",
           "rawDate": "2026-11-12",
           "opp": "CHI",
@@ -1611,26 +1623,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 10",
           "rawDate": "2026-11-10",
           "opp": "PHX",
           "home": false,
-          "rest": 1,
-          "oppRank": null,
-          "stat": 11,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Nov 8",
-          "rawDate": "2026-11-08",
-          "opp": "POR",
-          "home": false,
           "rest": null,
           "oppRank": null,
-          "stat": 7,
+          "stat": 11,
           "isH2H": false,
           "note": "Real log"
         }
@@ -1644,6 +1644,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "NO",
+          "home": false,
+          "rest": 0,
+          "oppRank": null,
+          "stat": 20,
+          "isH2H": false,
+          "note": "Real log"
+        },
+        {
+          "idx": 1,
           "date": "Dec 23",
           "rawDate": "2026-12-23",
           "opp": "DET",
@@ -1655,7 +1667,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 21",
           "rawDate": "2026-12-21",
           "opp": "ATL",
@@ -1667,7 +1679,7 @@
           "note": "Real log"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 19",
           "rawDate": "2026-12-19",
           "opp": "CHA",
@@ -1679,7 +1691,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 17",
           "rawDate": "2026-12-17",
           "opp": "SAC",
@@ -1691,7 +1703,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 13",
           "rawDate": "2026-12-13",
           "opp": "TOR",
@@ -1703,7 +1715,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 11",
           "rawDate": "2026-12-11",
           "opp": "PHX",
@@ -1715,7 +1727,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Dec 7",
           "rawDate": "2026-12-07",
           "opp": "LAL",
@@ -1727,7 +1739,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Dec 3",
           "rawDate": "2026-12-03",
           "opp": "BKN",
@@ -1739,7 +1751,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Dec 1",
           "rawDate": "2026-12-01",
           "opp": "BKN",
@@ -1751,7 +1763,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 29",
           "rawDate": "2026-11-29",
           "opp": "MIL",
@@ -1763,7 +1775,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 26",
           "rawDate": "2026-11-26",
           "opp": "MIN",
@@ -1775,7 +1787,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 24",
           "rawDate": "2026-11-24",
           "opp": "IND",
@@ -1787,7 +1799,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 21",
           "rawDate": "2026-11-21",
           "opp": "NO",
@@ -1799,7 +1811,7 @@
           "note": "Real log"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 19",
           "rawDate": "2026-11-19",
           "opp": "ATL",
@@ -1811,7 +1823,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 16",
           "rawDate": "2026-11-16",
           "opp": "SAC",
@@ -1823,7 +1835,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 14",
           "rawDate": "2026-11-14",
           "opp": "LAC",
@@ -1835,7 +1847,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 12",
           "rawDate": "2026-11-12",
           "opp": "POR",
@@ -1847,7 +1859,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 11",
           "rawDate": "2026-11-11",
           "opp": "POR",
@@ -1859,26 +1871,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 8",
           "rawDate": "2026-11-08",
           "opp": "WSH",
           "home": true,
-          "rest": 0,
-          "oppRank": null,
-          "stat": 30,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Nov 7",
-          "rawDate": "2026-11-07",
-          "opp": "MEM",
-          "home": false,
           "rest": null,
           "oppRank": null,
-          "stat": 28,
+          "stat": 30,
           "isH2H": false,
           "note": "Real log"
         }
@@ -1892,6 +1892,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "CHI",
+          "home": true,
+          "rest": 1,
+          "oppRank": null,
+          "stat": 28,
+          "isH2H": false,
+          "note": "Real log"
+        },
+        {
+          "idx": 1,
           "date": "Dec 22",
           "rawDate": "2026-12-22",
           "opp": "CHI",
@@ -1903,7 +1915,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 20",
           "rawDate": "2026-12-20",
           "opp": "SAC",
@@ -1915,7 +1927,7 @@
           "note": "Real log"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 19",
           "rawDate": "2026-12-19",
           "opp": "LAC",
@@ -1927,7 +1939,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 17",
           "rawDate": "2026-12-17",
           "opp": "MEM",
@@ -1939,7 +1951,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 15",
           "rawDate": "2026-12-15",
           "opp": "CHI",
@@ -1951,7 +1963,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 13",
           "rawDate": "2026-12-13",
           "opp": "NY",
@@ -1963,7 +1975,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Dec 11",
           "rawDate": "2026-12-11",
           "opp": "CLE",
@@ -1975,7 +1987,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Dec 4",
           "rawDate": "2026-12-04",
           "opp": "WSH",
@@ -1987,7 +1999,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Dec 2",
           "rawDate": "2026-12-02",
           "opp": "ATL",
@@ -1999,7 +2011,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 29",
           "rawDate": "2026-11-29",
           "opp": "CLE",
@@ -2011,7 +2023,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 28",
           "rawDate": "2026-11-28",
           "opp": "NY",
@@ -2023,7 +2035,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 25",
           "rawDate": "2026-11-25",
           "opp": "PHI",
@@ -2035,7 +2047,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 19",
           "rawDate": "2026-11-19",
           "opp": "MIL",
@@ -2047,7 +2059,7 @@
           "note": "Real log"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 17",
           "rawDate": "2026-11-17",
           "opp": "HOU",
@@ -2059,7 +2071,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "DET",
@@ -2071,7 +2083,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 14",
           "rawDate": "2026-11-14",
           "opp": "CLE",
@@ -2083,7 +2095,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 11",
           "rawDate": "2026-11-11",
           "opp": "UTAH",
@@ -2095,7 +2107,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 9",
           "rawDate": "2026-11-09",
           "opp": "SAC",
@@ -2107,26 +2119,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 6",
           "rawDate": "2026-11-06",
           "opp": "GS",
           "home": false,
-          "rest": 0,
-          "oppRank": null,
-          "stat": 20,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Nov 5",
-          "rawDate": "2026-11-05",
-          "opp": "LAC",
-          "home": false,
           "rest": null,
           "oppRank": null,
-          "stat": 27,
+          "stat": 20,
           "isH2H": false,
           "note": "Real log"
         }
@@ -2140,6 +2140,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "POR",
+          "home": true,
+          "rest": 2,
+          "oppRank": null,
+          "stat": 36,
+          "isH2H": false,
+          "note": "Real log"
+        },
+        {
+          "idx": 1,
           "date": "Dec 21",
           "rawDate": "2026-12-21",
           "opp": "DET",
@@ -2151,7 +2163,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 19",
           "rawDate": "2026-12-19",
           "opp": "UTAH",
@@ -2163,7 +2175,7 @@
           "note": "Real log"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 17",
           "rawDate": "2026-12-17",
           "opp": "WSH",
@@ -2175,7 +2187,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 13",
           "rawDate": "2026-12-13",
           "opp": "BKN",
@@ -2187,7 +2199,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 12",
           "rawDate": "2026-12-12",
           "opp": "SA",
@@ -2199,7 +2211,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 9",
           "rawDate": "2026-12-09",
           "opp": "ATL",
@@ -2211,7 +2223,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Dec 6",
           "rawDate": "2026-12-06",
           "opp": "DET",
@@ -2223,7 +2235,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Dec 3",
           "rawDate": "2026-12-03",
           "opp": "CHA",
@@ -2235,7 +2247,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Dec 1",
           "rawDate": "2026-12-01",
           "opp": "DAL",
@@ -2247,7 +2259,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 29",
           "rawDate": "2026-11-29",
           "opp": "SA",
@@ -2259,7 +2271,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 28",
           "rawDate": "2026-11-28",
           "opp": "ATL",
@@ -2271,7 +2283,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 25",
           "rawDate": "2026-11-25",
           "opp": "WSH",
@@ -2283,7 +2295,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 23",
           "rawDate": "2026-11-23",
           "opp": "GS",
@@ -2295,7 +2307,7 @@
           "note": "Real log"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 19",
           "rawDate": "2026-11-19",
           "opp": "DEN",
@@ -2307,7 +2319,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 17",
           "rawDate": "2026-11-17",
           "opp": "ORL",
@@ -2319,7 +2331,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "DAL",
@@ -2331,7 +2343,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 12",
           "rawDate": "2026-11-12",
           "opp": "TOR",
@@ -2343,7 +2355,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 11",
           "rawDate": "2026-11-11",
           "opp": "PHI",
@@ -2355,26 +2367,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 9",
           "rawDate": "2026-11-09",
           "opp": "MIL",
           "home": false,
-          "rest": 1,
-          "oppRank": null,
-          "stat": 31,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Nov 7",
-          "rawDate": "2026-11-07",
-          "opp": "CHA",
-          "home": false,
           "rest": null,
           "oppRank": null,
-          "stat": 51,
+          "stat": 31,
           "isH2H": false,
           "note": "Real log"
         }
@@ -2388,6 +2388,18 @@
       "games": [
         {
           "idx": 0,
+          "date": "Dec 24",
+          "rawDate": "2026-12-24",
+          "opp": "SAC",
+          "home": false,
+          "rest": 0,
+          "oppRank": null,
+          "stat": 61,
+          "isH2H": false,
+          "note": "Real log"
+        },
+        {
+          "idx": 1,
           "date": "Dec 23",
           "rawDate": "2026-12-23",
           "opp": "GS",
@@ -2399,7 +2411,7 @@
           "note": "Real log"
         },
         {
-          "idx": 1,
+          "idx": 2,
           "date": "Dec 20",
           "rawDate": "2026-12-20",
           "opp": "CHI",
@@ -2411,7 +2423,7 @@
           "note": "Real log"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "date": "Dec 18",
           "rawDate": "2026-12-18",
           "opp": "PHI",
@@ -2423,7 +2435,7 @@
           "note": "Real log"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "date": "Dec 17",
           "rawDate": "2026-12-17",
           "opp": "BKN",
@@ -2435,7 +2447,7 @@
           "note": "Real log"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "date": "Dec 15",
           "rawDate": "2026-12-15",
           "opp": "MIL",
@@ -2447,7 +2459,7 @@
           "note": "Real log"
         },
         {
-          "idx": 5,
+          "idx": 6,
           "date": "Dec 11",
           "rawDate": "2026-12-11",
           "opp": "POR",
@@ -2459,7 +2471,7 @@
           "note": "Real log"
         },
         {
-          "idx": 6,
+          "idx": 7,
           "date": "Dec 5",
           "rawDate": "2026-12-05",
           "opp": "SA",
@@ -2471,7 +2483,7 @@
           "note": "Real log"
         },
         {
-          "idx": 7,
+          "idx": 8,
           "date": "Dec 3",
           "rawDate": "2026-12-03",
           "opp": "ORL",
@@ -2483,7 +2495,7 @@
           "note": "Real log"
         },
         {
-          "idx": 8,
+          "idx": 9,
           "date": "Dec 1",
           "rawDate": "2026-12-01",
           "opp": "BOS",
@@ -2495,7 +2507,7 @@
           "note": "Real log"
         },
         {
-          "idx": 9,
+          "idx": 10,
           "date": "Nov 28",
           "rawDate": "2026-11-28",
           "opp": "PHX",
@@ -2507,7 +2519,7 @@
           "note": "Real log"
         },
         {
-          "idx": 10,
+          "idx": 11,
           "date": "Nov 25",
           "rawDate": "2026-11-25",
           "opp": "DEN",
@@ -2519,7 +2531,7 @@
           "note": "Real log"
         },
         {
-          "idx": 11,
+          "idx": 12,
           "date": "Nov 23",
           "rawDate": "2026-11-23",
           "opp": "UTAH",
@@ -2531,7 +2543,7 @@
           "note": "Real log"
         },
         {
-          "idx": 12,
+          "idx": 13,
           "date": "Nov 22",
           "rawDate": "2026-11-22",
           "opp": "LAC",
@@ -2543,7 +2555,7 @@
           "note": "Real log"
         },
         {
-          "idx": 13,
+          "idx": 14,
           "date": "Nov 19",
           "rawDate": "2026-11-19",
           "opp": "GS",
@@ -2555,7 +2567,7 @@
           "note": "Real log"
         },
         {
-          "idx": 14,
+          "idx": 15,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "BOS",
@@ -2567,7 +2579,7 @@
           "note": "Real log"
         },
         {
-          "idx": 15,
+          "idx": 16,
           "date": "Nov 15",
           "rawDate": "2026-11-15",
           "opp": "CLE",
@@ -2579,7 +2591,7 @@
           "note": "Real log"
         },
         {
-          "idx": 16,
+          "idx": 17,
           "date": "Nov 13",
           "rawDate": "2026-11-13",
           "opp": "MIN",
@@ -2591,7 +2603,7 @@
           "note": "Real log"
         },
         {
-          "idx": 17,
+          "idx": 18,
           "date": "Nov 10",
           "rawDate": "2026-11-10",
           "opp": "IND",
@@ -2603,26 +2615,14 @@
           "note": "Real log"
         },
         {
-          "idx": 18,
+          "idx": 19,
           "date": "Nov 9",
           "rawDate": "2026-11-09",
           "opp": "BKN",
           "home": true,
-          "rest": 1,
-          "oppRank": null,
-          "stat": 42,
-          "isH2H": false,
-          "note": "Real log"
-        },
-        {
-          "idx": 19,
-          "date": "Nov 7",
-          "rawDate": "2026-11-07",
-          "opp": "UTAH",
-          "home": true,
           "rest": null,
           "oppRank": null,
-          "stat": 38,
+          "stat": 42,
           "isH2H": false,
           "note": "Real log"
         }
