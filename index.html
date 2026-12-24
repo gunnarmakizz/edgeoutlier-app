@@ -244,8 +244,34 @@
         <div id="favTeamsPulse"></div>
       </div>
 
-      <!-- CLEAN SCOREBOARD & BOX SCORES SECTION -->
-      <div class="surface-card overflow-hidden">
+      <!-- TODAY'S LIVE GAMES (Free ESPN 30-min Auto-Sync — visible in Simple & Pro mode) -->
+      <div id="todayLiveGamesCard" class="surface-card overflow-hidden">
+        <div class="px-4 py-3 border-b border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-bold text-sm sm:text-base flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full live-dot" style="background:var(--success);"></span>
+              Today’s Live Games
+              <span id="espnCountBadge" class="text-xs font-semibold px-2 py-0.5 rounded-full" style="background:color-mix(in srgb,var(--success) 14%,transparent);color:var(--success);">Live</span>
+            </h2>
+            <p id="espnMetaText" class="text-xs text-[var(--muted-foreground)] mt-0.5">Real NFL, NBA &amp; NHL scores, status &amp; spreads — updates every 30 min (free).</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="inline-flex rounded-md border border-[var(--border)] overflow-hidden bg-[var(--background)]" id="espnLeagueBar">
+              <button data-elg="ALL" type="button" class="elg-pill px-2.5 py-1 text-xs font-semibold">All</button>
+              <button data-elg="NFL" type="button" class="elg-pill px-2.5 py-1 text-xs font-semibold border-l border-[var(--border)]">NFL</button>
+              <button data-elg="NBA" type="button" class="elg-pill px-2.5 py-1 text-xs font-semibold border-l border-[var(--border)]">NBA</button>
+              <button data-elg="NHL" type="button" class="elg-pill px-2.5 py-1 text-xs font-semibold border-l border-[var(--border)]">NHL</button>
+            </div>
+            <button id="espnRefreshBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] text-xs font-semibold hover:border-[var(--primary)] transition" aria-label="Refresh live games">↻</button>
+          </div>
+        </div>
+        <div id="espnGamesBody" class="p-4">
+          <div class="text-xs text-[var(--muted-foreground)]">Loading today’s real live games…</div>
+        </div>
+      </div>
+
+      <!-- CLEAN SCOREBOARD & BOX SCORES SECTION (Legacy featured games — Pro Mode) -->
+      <div class="pro-only surface-card overflow-hidden">
         <div class="px-4 py-3 border-b border-[var(--border)] flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 class="font-bold text-sm sm:text-base">Scoreboard &amp; Key Box Scores</h2>
@@ -730,7 +756,7 @@
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.15.1 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.16.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -741,7 +767,7 @@
             <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">App Updates</span>
             <button id="checkUpdateBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Check for Updates</button>
           </div>
-          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.15.1 (build 22)</div>
+          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.16.0 (build 23)</div>
           <div class="flex flex-wrap gap-3 pt-0.5">
             <a href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Permanent APK Link ↗</a>
             <a href="https://gunnarmakizz.github.io/edgeoutlier-app/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Live Web App (PWA) ↗</a>
@@ -817,7 +843,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.15.1</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.16.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -1629,6 +1655,7 @@ function invNorm(p) { let lo = -6, hi = 6; for (let i = 0; i < 50; i++) { const 
       // Simulated random odds drift is permanently disabled.
       // Quotes only change when real data is fetched from GitHub Cloud.
       if (typeof syncPlayerPropsSnapshot === 'function') syncPlayerPropsSnapshot(true);
+      if (typeof syncEspnScoreboardSnapshot === 'function') syncEspnScoreboardSnapshot(true);
       if (typeof syncCloudFeedSnapshot === 'function') syncCloudFeedSnapshot(true);
       state.lastUpdated = new Date();
       updateTimestampUI();
@@ -3553,13 +3580,94 @@ return true;
     const DEFAULT_GAME_LOGS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/game-logs.json';
     const DEFAULT_TEAM_FACTS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/team-facts.json';
     const DEFAULT_PLAYER_PROPS_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/player-props.json';
+    const DEFAULT_ESPN_SCOREBOARD_FEED = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/espn-scoreboard.json';
     const CLOUD_CACHE_KEY = 'edgeoutlier_cloud_cache_v1';
     const LOGS_CACHE_KEY = 'edgeoutlier_gamelogs_cache_v1';
     const TEAM_FACTS_CACHE_KEY = 'edgeoutlier_teamfacts_cache_v1';
     const PROPS_CACHE_KEY = 'edgeoutlier_playerprops_cache_v1';
+    const ESPN_CACHE_KEY = 'edgeoutlier_espn_scoreboard_v1';
     let cloudLeagueFilter = 'ALL';
+    let espnLeagueFilter = 'ALL';
     let cloudSnapshot = null;
     let teamFactsSnapshot = null;
+    let espnSnapshot = null;
+    try {
+      const cachedEspn = localStorage.getItem(ESPN_CACHE_KEY);
+      if (cachedEspn) espnSnapshot = JSON.parse(cachedEspn);
+    } catch (e) {}
+    function renderTodayLiveGames() {
+      const body = $('espnGamesBody');
+      const meta = $('espnMetaText');
+      const badge = $('espnCountBadge');
+      if (!body) return;
+      document.querySelectorAll('.elg-pill').forEach(btn => {
+        const a = (btn.dataset.elg || 'ALL') === espnLeagueFilter;
+        btn.style.background = a ? 'var(--primary)' : 'transparent';
+        btn.style.color = a ? 'var(--primary-foreground)' : 'var(--foreground)';
+      });
+      const all = (espnSnapshot && Array.isArray(espnSnapshot.games)) ? espnSnapshot.games : [];
+      const games = espnLeagueFilter === 'ALL' ? all : all.filter(g => g.sport === espnLeagueFilter);
+      if (badge) badge.textContent = all.length ? `${all.length} games` : 'Live';
+      if (meta && espnSnapshot && espnSnapshot.updatedAt) {
+        const d = new Date(espnSnapshot.updatedAt);
+        const age = typeof fmtAgeShort === 'function' ? fmtAgeShort(espnSnapshot.updatedAt) : '';
+        const dateStr = d.toLocaleDateString([], { weekday:'short', month:'short', day:'numeric' });
+        const timeStr = d.toLocaleTimeString([], { hour:'numeric', minute:'2-digit' });
+        meta.textContent = `Updated ${dateStr} · ${timeStr}${age ? ` (${age})` : ''} · Free live ESPN feed (every 30 min)`;
+      }
+      if (!games.length) {
+        body.innerHTML = `<div class="text-xs text-[var(--muted-foreground)]">${all.length ? 'No games in this league today.' : 'Waiting for first live ESPN scoreboard sync… tap ↻ to check.'}</div>`;
+        return;
+      }
+      const shown = games.slice(0, 18);
+      body.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">${shown.map(g => {
+        const lgColor = (LEAGUES[g.sport] && LEAGUES[g.sport].color) || 'var(--primary)';
+        const isLive = g.state === 'in';
+        const isFinal = g.state === 'post';
+        const stColor = isLive ? 'var(--success)' : isFinal ? 'var(--muted-foreground)' : 'var(--primary)';
+        const showScores = isLive || isFinal;
+        const aScore = (g.away && g.away.score != null) ? g.away.score : '';
+        const hScore = (g.home && g.home.score != null) ? g.home.score : '';
+        const smUrl = statMuseUrl(g.sport, `${g.away.name} vs ${g.home.name} last 5 games`);
+        return `<div class="rounded-lg border border-[var(--card-border)] p-3 flex flex-col gap-2" style="background:color-mix(in srgb,var(--content) 30%,transparent);">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="font-bold" style="color:${lgColor};">${esc(g.sport)}</span>
+            <span class="font-semibold tabular-nums" style="color:${stColor};">${isLive ? '● LIVE · ' : ''}${esc(g.statusText || (isFinal ? 'FINAL' : 'Scheduled'))}</span>
+          </div>
+          <div class="space-y-1 text-xs sm:text-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span class="truncate ${g.away.winner ? 'font-bold' : 'font-medium'}">${esc(g.away.shortName || g.away.name)} <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${esc(g.away.record || '')}</span></span>
+              <span class="font-bold tabular-nums shrink-0">${showScores ? esc(String(aScore)) : ''}</span>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="truncate ${g.home.winner ? 'font-bold' : 'font-medium'}">${esc(g.home.shortName || g.home.name)} <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${esc(g.home.record || '')}</span></span>
+              <span class="font-bold tabular-nums shrink-0">${showScores ? esc(String(hScore)) : ''}</span>
+            </div>
+          </div>
+          <div class="pt-1.5 border-t border-[var(--card-border)] flex items-center justify-between gap-2 text-[11px] text-[var(--muted-foreground)]">
+            <span class="truncate">${esc([g.odds, g.broadcast].filter(Boolean).join(' · ') || g.venue || '')}</span>
+            <a href="${smUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold shrink-0 hover:underline" style="color:var(--link);">H2H ↗</a>
+          </div>
+        </div>`;
+      }).join('')}</div>${games.length > shown.length ? `<div class="mt-2.5 text-xs text-[var(--muted-foreground)]">Showing ${shown.length} of ${games.length} live games today.</div>` : ''}`;
+    }
+    async function syncEspnScoreboardSnapshot(silent) {
+      const cacheBust = Math.floor(Date.now() / 60000);
+      try {
+        const resp = await fetch(`${DEFAULT_ESPN_SCOREBOARD_FEED}?t=${cacheBust}`, { headers: { Accept: 'application/json' } });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const snap = await resp.json();
+        espnSnapshot = snap;
+        try { localStorage.setItem(ESPN_CACHE_KEY, JSON.stringify(snap)); } catch (e) {}
+        renderTodayLiveGames();
+        if (!silent) toast(`Refreshed ${(snap && snap.totalGames) || 0} live games`);
+        return true;
+      } catch (err) {
+        renderTodayLiveGames();
+        if (!silent) toast('Live games feed unreachable — showing cached');
+        return false;
+      }
+    }
     window.__realPropMeta = window.__realPropMeta || {};
     try {
       const cached = localStorage.getItem(CLOUD_CACHE_KEY);
@@ -4114,8 +4222,15 @@ return true;
       cloudLeagueFilter = btn.dataset.clg || 'ALL';
       renderLiveCloudSlate();
     });
+    document.querySelectorAll('.elg-pill').forEach(btn => btn.onclick = () => {
+      espnLeagueFilter = btn.dataset.elg || 'ALL';
+      renderTodayLiveGames();
+    });
+    if ($('espnRefreshBtn')) {
+      $('espnRefreshBtn').onclick = () => syncEspnScoreboardSnapshot(false);
+    }
     if ($('cloudSlateRefreshBtn')) {
-      $('cloudSlateRefreshBtn').onclick = () => { syncCloudFeedSnapshot(false); syncPlayerPropsSnapshot(false); syncGameLogsSnapshot(true); syncTeamFactsSnapshot(true); };
+      $('cloudSlateRefreshBtn').onclick = () => { syncEspnScoreboardSnapshot(true); syncCloudFeedSnapshot(false); syncPlayerPropsSnapshot(false); syncGameLogsSnapshot(true); syncTeamFactsSnapshot(true); };
     }
     if ($('statMuseQuickBar')) {
       $('statMuseQuickBar').addEventListener('submit', e => {
@@ -4129,8 +4244,8 @@ return true;
     }
 
     // In-App Update Check (Option 1: permanent EdgeOutlier-latest.apk + data/version.json)
-    const APP_VERSION_CODE = 22;
-    const APP_VERSION_NAME = '1.15.1';
+    const APP_VERSION_CODE = 23;
+    const APP_VERSION_NAME = '1.16.0';
     const VERSION_FEED_URL = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/version.json';
     const PERMANENT_APK_URL = 'https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk';
     async function checkForAppUpdate(manual) {
@@ -4181,11 +4296,13 @@ return true;
     updateSlipHeaderTabs();
     updateTimestampUI();
     renderTicker();
+    renderTodayLiveGames();
     renderLiveCloudSlate();
     switchView('leagues');
     if (!state.ageVerified) {
       $('ageGateBackdrop').classList.remove('opacity-0', 'pointer-events-none');
     }
+    syncEspnScoreboardSnapshot(true);
     syncCloudFeedSnapshot(true);
     syncPlayerPropsSnapshot(true);
     syncGameLogsSnapshot(true);
