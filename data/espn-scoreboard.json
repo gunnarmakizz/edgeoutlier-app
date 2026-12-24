@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-24T16:15:57.166Z",
+  "updatedAt": "2026-12-24T17:12:35.690Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -153,7 +153,7 @@
       "statusText": "12/25 - 5:00 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
-      "odds": "LAL -3.5 · O/U 223.5",
+      "odds": "LAL -3.5 · O/U 222.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -207,7 +207,7 @@
       "statusText": "12/25 - 8:15 PM EST",
       "venue": "Lumen Field",
       "broadcast": "Fox",
-      "odds": "SEA -3.5 · O/U 39.5",
+      "odds": "SEA -3.5 · O/U 38.5",
       "away": {
         "code": "LAR",
         "name": "Los Angeles Rams",
