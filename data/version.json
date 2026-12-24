@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "1.15.1",
-  "releasedAt": "2026-12-23",
+  "versionCode": 23,
+  "versionName": "1.16.0",
+  "releasedAt": "2026-12-24",
   "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
-  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.15.1.apk",
+  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.16.0.apk",
   "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
-  "sha256": "6fecbe625dd0ca763694a39428d2ce667a42ac9545e0028736687a0ce55b7835",
-  "notes": "Simple / Pro mode now transforms every screen immediately: hides Box Scores & Live Cloud Slate on Home, and hides 5-Point Audit, teammate strip, odds movement chart & defense splits on Player Detail when in Simple Mode."
+  "sha256": "7f31b0be7a6f81a4940e9665214d6cfe77e2a439c843dbd963cf51d17836cce9",
+  "notes": "Real-time Today's Live Games card powered by free ESPN public scoreboard syncing every 30 minutes (0 API credits) \u2014 visible in both Simple and Pro modes with exact updated date/time."
 }
