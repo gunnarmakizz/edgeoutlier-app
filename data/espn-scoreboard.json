@@ -1,0 +1,12 @@
+{
+  "source": "espn-public-scoreboard",
+  "updatedAt": null,
+  "counts": {
+    "NFL": 0,
+    "NBA": 0,
+    "NHL": 0
+  },
+  "totalGames": 0,
+  "errors": [],
+  "games": []
+}
