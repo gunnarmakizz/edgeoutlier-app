@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-23T17:51:11.026Z",
+  "updatedAt": "2026-12-24T15:07:39.127Z",
   "eventsFetched": 2,
   "propsUpdated": 3,
-  "totalProps": 3,
+  "totalProps": 5,
   "quota": {
-    "remaining": 468,
-    "used": 32,
+    "remaining": 459,
+    "used": 41,
     "buffer": 80
   },
   "errors": [],
@@ -101,39 +101,102 @@
       "sport": "NBA",
       "market": "player_points_rebounds_assists",
       "stat": "PRA",
-      "eventId": "69f628aec5d6e8c8d01f3ed078188c6e",
-      "awayTeam": "Portland Trail Blazers",
+      "eventId": "d60e7fc0690e4dff121a086395e24de4",
+      "awayTeam": "Miami Heat",
       "homeTeam": "Boston Celtics",
-      "commenceTime": "2026-12-24T00:40:00Z",
-      "fetchedAt": "2026-12-23T17:51:11.026Z",
+      "commenceTime": "2026-12-25T19:30:00Z",
+      "fetchedAt": "2026-12-24T15:07:39.127Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
-          "line": 41.5,
-          "over": -114,
-          "under": -114,
-          "lastUpdate": "2026-12-23T17:51:07Z"
-        },
-        "DK": {
-          "bookTitle": "DraftKings",
-          "line": 42.5,
-          "over": -110,
-          "under": -119,
-          "lastUpdate": "2026-12-23T17:51:06Z"
+          "line": 43.5,
+          "over": -108,
+          "under": -122,
+          "lastUpdate": "2026-12-24T15:06:34Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 42.5,
-          "over": -114,
-          "under": -118,
-          "lastUpdate": "2026-12-23T17:50:00Z"
+          "over": -122,
+          "under": -110,
+          "lastUpdate": "2026-12-24T15:06:36Z"
         },
-        "MGM": {
-          "bookTitle": "BetMGM",
-          "line": 41.5,
-          "over": -115,
-          "under": -115,
-          "lastUpdate": "2026-12-23T17:51:05Z"
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 43.5,
+          "over": -109,
+          "under": -121,
+          "lastUpdate": "2026-12-24T15:06:56Z"
+        }
+      }
+    },
+    "victor-wembanyama-sas": {
+      "id": "victor-wembanyama-sas",
+      "player": "Victor Wembanyama",
+      "sport": "NBA",
+      "market": "player_rebounds",
+      "stat": "REB",
+      "eventId": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "awayTeam": "San Antonio Spurs",
+      "homeTeam": "New York Knicks",
+      "commenceTime": "2026-12-25T17:00:00Z",
+      "fetchedAt": "2026-12-24T15:07:39.127Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 11.5,
+          "over": -118,
+          "under": -112,
+          "lastUpdate": "2026-12-24T15:06:52Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 12.5,
+          "over": 105,
+          "under": -141,
+          "lastUpdate": "2026-12-24T15:06:59Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 11.5,
+          "over": -120,
+          "under": -110,
+          "lastUpdate": "2026-12-24T15:07:05Z"
+        }
+      }
+    },
+    "giannis-mia": {
+      "id": "giannis-mia",
+      "player": "Giannis Antetokounmpo",
+      "sport": "NBA",
+      "market": "player_points",
+      "stat": "PTS",
+      "eventId": "d60e7fc0690e4dff121a086395e24de4",
+      "awayTeam": "Miami Heat",
+      "homeTeam": "Boston Celtics",
+      "commenceTime": "2026-12-25T19:30:00Z",
+      "fetchedAt": "2026-12-24T15:07:39.127Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 26.5,
+          "over": -118,
+          "under": -112,
+          "lastUpdate": "2026-12-24T15:06:34Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 26.5,
+          "over": -109,
+          "under": -124,
+          "lastUpdate": "2026-12-24T15:06:36Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 26.5,
+          "over": -117,
+          "under": -109,
+          "lastUpdate": "2026-12-24T15:06:56Z"
         }
       }
     }
