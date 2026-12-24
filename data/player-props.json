@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-24T15:07:39.127Z",
+  "updatedAt": "2026-12-24T17:46:29.239Z",
   "eventsFetched": 2,
   "propsUpdated": 3,
   "totalProps": 5,
   "quota": {
-    "remaining": 459,
-    "used": 41,
+    "remaining": 444,
+    "used": 56,
     "buffer": 80
   },
   "errors": [],
@@ -105,28 +105,35 @@
       "awayTeam": "Miami Heat",
       "homeTeam": "Boston Celtics",
       "commenceTime": "2026-12-25T19:30:00Z",
-      "fetchedAt": "2026-12-24T15:07:39.127Z",
+      "fetchedAt": "2026-12-24T17:46:29.239Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
-          "line": 43.5,
-          "over": -108,
-          "under": -122,
-          "lastUpdate": "2026-12-24T15:06:34Z"
+          "line": 42.5,
+          "over": -125,
+          "under": -106,
+          "lastUpdate": "2026-12-24T17:46:26Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 42.5,
-          "over": -122,
-          "under": -110,
-          "lastUpdate": "2026-12-24T15:06:36Z"
+          "over": -115,
+          "under": -117,
+          "lastUpdate": "2026-12-24T17:45:22Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
+          "line": 42.5,
+          "over": -116,
+          "under": -114,
+          "lastUpdate": "2026-12-24T17:45:44Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
           "line": 43.5,
-          "over": -109,
-          "under": -121,
-          "lastUpdate": "2026-12-24T15:06:56Z"
+          "over": -110,
+          "under": -120,
+          "lastUpdate": "2026-12-24T17:46:15Z"
         }
       }
     },
@@ -140,28 +147,35 @@
       "awayTeam": "San Antonio Spurs",
       "homeTeam": "New York Knicks",
       "commenceTime": "2026-12-25T17:00:00Z",
-      "fetchedAt": "2026-12-24T15:07:39.127Z",
+      "fetchedAt": "2026-12-24T17:46:29.239Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
           "line": 11.5,
-          "over": -118,
-          "under": -112,
-          "lastUpdate": "2026-12-24T15:06:52Z"
+          "over": -136,
+          "under": 102,
+          "lastUpdate": "2026-12-24T17:45:46Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 12.5,
           "over": 105,
           "under": -141,
-          "lastUpdate": "2026-12-24T15:06:59Z"
+          "lastUpdate": "2026-12-24T17:45:58Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
           "line": 11.5,
+          "over": -124,
+          "under": -106,
+          "lastUpdate": "2026-12-24T17:44:59Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 11.5,
           "over": -120,
-          "under": -110,
-          "lastUpdate": "2026-12-24T15:07:05Z"
+          "under": -111,
+          "lastUpdate": "2026-12-24T17:46:13Z"
         }
       }
     },
@@ -175,28 +189,35 @@
       "awayTeam": "Miami Heat",
       "homeTeam": "Boston Celtics",
       "commenceTime": "2026-12-25T19:30:00Z",
-      "fetchedAt": "2026-12-24T15:07:39.127Z",
+      "fetchedAt": "2026-12-24T17:46:29.239Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
           "line": 26.5,
           "over": -118,
           "under": -112,
-          "lastUpdate": "2026-12-24T15:06:34Z"
+          "lastUpdate": "2026-12-24T17:46:26Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 26.5,
-          "over": -109,
-          "under": -124,
-          "lastUpdate": "2026-12-24T15:06:36Z"
+          "over": -115,
+          "under": -117,
+          "lastUpdate": "2026-12-24T17:45:22Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
           "line": 26.5,
           "over": -117,
           "under": -109,
-          "lastUpdate": "2026-12-24T15:06:56Z"
+          "lastUpdate": "2026-12-24T17:45:44Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 26.5,
+          "over": -115,
+          "under": -115,
+          "lastUpdate": "2026-12-24T17:46:15Z"
         }
       }
     }
