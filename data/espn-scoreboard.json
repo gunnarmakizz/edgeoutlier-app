@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-24T18:06:38.670Z",
+  "updatedAt": "2026-12-24T19:19:08.434Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -99,7 +99,7 @@
       "statusText": "12/25 - 2:30 PM EST",
       "venue": "TD Garden",
       "broadcast": "ABC",
-      "odds": "BOS -6.5 · O/U 227.5",
+      "odds": "BOS -6.5 · O/U 226.5",
       "away": {
         "code": "MIA",
         "name": "Miami Heat",
@@ -423,7 +423,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
-      "odds": "NSH -162 · O/U 5.5",
+      "odds": "NSH -155 · O/U 5.5",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
