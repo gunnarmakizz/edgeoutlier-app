@@ -20,7 +20,7 @@ async function fetchJson(url) {
   const resp = await fetch(url, {
     headers: {
       'Accept': 'application/json',
-      'User-Agent': 'EdgeOutlier-Bot/1.0',
+      'User-Agent': 'Mozilla/5.0 EdgeOutlier/1.16',
     },
   });
   if (!resp.ok) {
