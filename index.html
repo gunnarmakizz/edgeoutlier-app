@@ -750,13 +750,32 @@
     </div>
   </div>
 
+  <!-- Live Game Edge Breakdown Modal -->
+  <div id="espnGameBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/55 opacity-0 pointer-events-none flex items-center justify-center p-3 sm:p-4">
+    <div id="espnGameModal" class="surface-card w-full max-w-2xl max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-start justify-between gap-3 px-4 py-3.5 border-b border-[var(--border)]">
+        <div class="min-w-0">
+          <div id="espnModalMeta" class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">Live Game</div>
+          <h2 id="espnModalTitle" class="font-bold text-base sm:text-lg truncate">Matchup Breakdown</h2>
+          <p id="espnModalSub" class="text-xs text-[var(--muted-foreground)] truncate mt-0.5"></p>
+        </div>
+        <button id="closeEspnGameModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] shrink-0" aria-label="Close game breakdown">✕</button>
+      </div>
+      <div id="espnGameModalBody" class="p-4 overflow-y-auto space-y-4 text-xs sm:text-sm"></div>
+      <div class="px-4 py-2.5 border-t border-[var(--border)] flex items-center justify-between gap-2 text-xs">
+        <span class="text-[var(--muted-foreground)]">Verify final lines at your sportsbook before wagering.</span>
+        <button id="doneEspnGameModalBtn" type="button" class="px-3.5 py-1.5 rounded-md font-semibold" style="background: var(--primary); color: var(--primary-foreground);">Close</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Settings, Backup & Compliance Modal -->
   <div id="settingsBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/50 opacity-0 pointer-events-none flex items-center justify-center p-4">
     <div id="settingsModal" class="surface-card w-full max-w-lg max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
         <div>
           <h2 class="font-bold text-base">Settings, Backup &amp; About</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.16.0 · com.edgeoutlier.app</p>
+          <p class="text-xs text-[var(--muted-foreground)]">EdgeOutlier v1.17.0 · com.edgeoutlier.app</p>
         </div>
         <button id="closeSettingsModalBtn" type="button" class="p-1.5 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]" aria-label="Close settings">✕</button>
       </div>
@@ -767,7 +786,7 @@
             <span class="font-bold uppercase tracking-wider text-[var(--muted-foreground)]">App Updates</span>
             <button id="checkUpdateBtn" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)] transition">Check for Updates</button>
           </div>
-          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.16.0 (build 23)</div>
+          <div id="updateStatusText" class="text-[var(--muted-foreground)]">Installed: v1.17.0 (build 24)</div>
           <div class="flex flex-wrap gap-3 pt-0.5">
             <a href="https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Permanent APK Link ↗</a>
             <a href="https://gunnarmakizz.github.io/edgeoutlier-app/" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] font-semibold hover:underline">Live Web App (PWA) ↗</a>
@@ -843,7 +862,7 @@
         </span>
         <div>
           <h2 id="ageGateTitle" class="font-bold text-base">Welcome to EdgeOutlier</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.16.0</p>
+          <p class="text-xs text-[var(--muted-foreground)]">Informational Sports Analytics · v1.17.0</p>
         </div>
       </div>
       <div class="space-y-2 text-xs leading-relaxed text-[var(--muted-foreground)]">
@@ -3595,6 +3614,147 @@ return true;
       const cachedEspn = localStorage.getItem(ESPN_CACHE_KEY);
       if (cachedEspn) espnSnapshot = JSON.parse(cachedEspn);
     } catch (e) {}
+    function closeEspnGameModal() {
+      const bd = $('espnGameBackdrop');
+      if (bd) bd.classList.add('opacity-0', 'pointer-events-none');
+    }
+    function normTeamKey(s) {
+      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/^la clippers$/, 'los angeles clippers').replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+    function openEspnGameModal(gameId) {
+      const all = (espnSnapshot && Array.isArray(espnSnapshot.games)) ? espnSnapshot.games : [];
+      const g = all.find(x => String(x.id) === String(gameId));
+      if (!g) return;
+      const bd = $('espnGameBackdrop');
+      const body = $('espnGameModalBody');
+      if (!bd || !body) return;
+
+      const isLive = g.state === 'in';
+      const isFinal = g.state === 'post';
+      const showScores = isLive || isFinal;
+      const lgColor = (LEAGUES[g.sport] && LEAGUES[g.sport].color) || 'var(--primary)';
+
+      $('espnModalMeta').textContent = `${g.sport} · ${isLive ? '● LIVE · ' : ''}${g.statusText || (isFinal ? 'FINAL' : 'Upcoming')}`;
+      $('espnModalMeta').style.color = isLive ? 'var(--success)' : lgColor;
+      $('espnModalTitle').textContent = `${g.away.name} @ ${g.home.name}`;
+      $('espnModalSub').textContent = [g.venue, g.broadcast].filter(Boolean).join(' · ') || 'Live ESPN game breakdown';
+
+      // Match real best US sportsbook moneylines from data/live-data.json
+      const awayKey = normTeamKey(g.away.name);
+      const homeKey = normTeamKey(g.home.name);
+      const cloudGames = (cloudSnapshot && Array.isArray(cloudSnapshot.games)) ? cloudSnapshot.games : [];
+      const oddsMatch = cloudGames.find(cg => cg.sport === g.sport && normTeamKey(cg.awayTeam) === awayKey && normTeamKey(cg.homeTeam) === homeKey);
+      const awayML = oddsMatch && typeof bestMoneylineFor === 'function' ? bestMoneylineFor(oddsMatch.books, oddsMatch.awayTeam) : null;
+      const homeML = oddsMatch && typeof bestMoneylineFor === 'function' ? bestMoneylineFor(oddsMatch.books, oddsMatch.homeTeam) : null;
+
+      // Match real Team Edge Facts from data/team-facts.json
+      const awayFact = typeof getTeamFact === 'function' ? getTeamFact({ league: g.sport, fullName: g.away.name }) : null;
+      const homeFact = typeof getTeamFact === 'function' ? getTeamFact({ league: g.sport, fullName: g.home.name }) : null;
+
+      // Match tracked player props playing in this game
+      const matchedProps = getAllEval().filter(r => {
+        if (r.prop.sport !== g.sport) return false;
+        const tm = TEAMS[r.prop.team];
+        if (!tm) return false;
+        const tk = normTeamKey(tm.fullName || tm.name);
+        return tk === awayKey || tk === homeKey;
+      });
+
+      const scoreBlock = `<div class="rounded-lg border border-[var(--card-border)] p-3 space-y-2" style="background:color-mix(in srgb,var(--content) 35%,transparent);">
+        <div class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+          <div class="min-w-0">
+            <span class="font-bold">${esc(g.away.name)}</span>
+            <span class="text-xs text-[var(--muted-foreground)] ml-1">${esc(g.away.record || '')}</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0 tabular-nums">
+            ${awayML ? `<span class="text-xs font-bold px-2 py-0.5 rounded" style="background:color-mix(in srgb,var(--success) 13%,transparent);color:var(--success);">ML ${fmtAmerOdds(awayML.price)} · ${esc(awayML.book)}</span>` : ''}
+            ${showScores ? `<span class="text-base font-extrabold">${esc(String(g.away.score ?? ''))}</span>` : ''}
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+          <div class="min-w-0">
+            <span class="font-bold">${esc(g.home.name)}</span>
+            <span class="text-xs text-[var(--muted-foreground)] ml-1">${esc(g.home.record || '')}</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0 tabular-nums">
+            ${homeML ? `<span class="text-xs font-bold px-2 py-0.5 rounded" style="background:color-mix(in srgb,var(--success) 13%,transparent);color:var(--success);">ML ${fmtAmerOdds(homeML.price)} · ${esc(homeML.book)}</span>` : ''}
+            ${showScores ? `<span class="text-base font-extrabold">${esc(String(g.home.score ?? ''))}</span>` : ''}
+          </div>
+        </div>
+        ${g.odds ? `<div class="pt-2 border-t border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span class="text-[var(--muted-foreground)]">Consensus Line</span>
+          <strong class="tabular-nums" style="color:var(--primary);">${esc(g.odds)}</strong>
+        </div>` : ''}
+      </div>`;
+
+      const factCard = (label, teamName, fact) => {
+        if (!fact) return `<div class="rounded-lg border border-[var(--card-border)] p-3 text-xs text-[var(--muted-foreground)]"><strong>${esc(teamName)}</strong> — No nightly edge fact cached yet.</div>`;
+        const stCol = String(fact.streak).startsWith('W') ? 'var(--success)' : String(fact.streak).startsWith('L') ? 'var(--error)' : 'var(--muted-foreground)';
+        return `<div class="rounded-lg border border-[var(--card-border)] p-3 space-y-1.5" style="background:color-mix(in srgb,var(--primary) 5%,transparent);">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="font-bold truncate">${esc(teamName)} <span class="font-normal text-[var(--muted-foreground)]">(${esc(label)})</span></span>
+            <span class="font-bold shrink-0" style="color:${stCol};">${esc(fact.streak || '')}</span>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)] tabular-nums">${esc(fact.record || '')} · ${esc(fact.home || '')} Home · ${esc(fact.road || '')} Away</div>
+          <p class="text-xs leading-snug"><strong style="color:var(--primary);">Edge Fact:</strong> ${esc(fact.edgeFact || '')}</p>
+        </div>`;
+      };
+
+      const factsBlock = `<div class="space-y-2">
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Team Stats &amp; Edge Facts</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          ${factCard('Away', g.away.shortName || g.away.name, awayFact)}
+          ${factCard('Home', g.home.shortName || g.home.name, homeFact)}
+        </div>
+      </div>`;
+
+      const propsBlock = matchedProps.length ? `<div class="space-y-2">
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Tracked Player Props in This Game (${matchedProps.length})</div>
+        <div class="space-y-2">${matchedProps.map(r => {
+          const inSlip = state.slip.some(s => s.id === r.prop.id);
+          const gc = gradeColor(r.audit.grade);
+          const gLabel = state.simpleMode ? simpleGradeLabel(r.audit.grade) : `${r.audit.grade} · ${r.audit.score}`;
+          return `<div class="rounded-lg border border-[var(--card-border)] p-2.5 flex items-center justify-between gap-2 text-xs">
+            <div class="min-w-0">
+              <div class="font-bold truncate flex items-center gap-1.5 flex-wrap">
+                <span>${esc(r.prop.player)}</span>
+                ${realPropBadgeHtml(r.prop.id)}
+                <span class="px-1.5 py-0.5 rounded font-bold" style="background:color-mix(in srgb,${gc} 15%,transparent);color:${gc};">${gLabel}</span>
+              </div>
+              <div class="text-[var(--muted-foreground)] mt-0.5">${esc(r.prop.defaultDir)} ${r.best.line} ${esc(r.prop.stat)} · <strong>${r.best.code} ${fmtBookPrice(r.best.code, r.best.odds, r.best.imp)}</strong> · Hit ${r.sL10.hits} of ${r.sL10.decis}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              ${!r.prop.block ? `<button type="button" data-espn-addslip="${r.prop.id}" class="px-2 py-1 rounded border text-[11px] font-semibold" style="${inSlip ? 'background:color-mix(in srgb,var(--success) 15%,transparent);border-color:var(--success);color:var(--success);' : 'border-color:var(--border);'}">${inSlip ? 'In Slip ✓' : '+ Slip'}</button>` : ''}
+              <button type="button" data-espn-openprop="${r.prop.id}" class="px-2 py-1 rounded border border-[var(--primary)] text-[11px] font-semibold" style="color:var(--primary);">Details →</button>
+            </div>
+          </div>`;
+        }).join('')}</div>
+      </div>` : `<div class="rounded-lg border border-[var(--card-border)] p-3 text-xs text-[var(--muted-foreground)]">No tracked player props are pinned for this matchup yet. Use the quick StatMuse edge buttons below to check player trends, H2H, and scoring splits.</div>`;
+
+      const researchBlock = `<div class="space-y-2">
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Quick Edge Research (StatMuse ↗)</div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <a href="${statMuseUrl(g.sport, `${g.away.name} vs ${g.home.name} last 5 games`)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)]" style="color:var(--link);">H2H Last 5 ↗</a>
+          <a href="${statMuseUrl(g.sport, `${g.away.name} last 10 games record points`)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)]" style="color:var(--link);">${esc(g.away.shortName || g.away.code)} Last 10 ↗</a>
+          <a href="${statMuseUrl(g.sport, `${g.home.name} last 10 games record points`)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)]" style="color:var(--link);">${esc(g.home.shortName || g.home.code)} Last 10 ↗</a>
+          <a href="${statMuseUrl(g.sport, `${g.away.name} vs ${g.home.name} over under trend`)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-md border border-[var(--border)] font-semibold hover:border-[var(--primary)]" style="color:var(--link);">O/U Trend ↗</a>
+        </div>
+      </div>`;
+
+      body.innerHTML = scoreBlock + factsBlock + propsBlock + researchBlock;
+      body.querySelectorAll('[data-espn-openprop]').forEach(btn => btn.onclick = () => {
+        closeEspnGameModal();
+        openDetail(btn.dataset.espnOpenprop);
+      });
+      body.querySelectorAll('[data-espn-addslip]').forEach(btn => btn.onclick = () => {
+        const pid = btn.dataset.espnAddslip;
+        if (state.slip.some(s => s.id === pid)) { closeEspnGameModal(); openSlip(); return; }
+        const r = getAllEval().find(x => x.prop.id === pid);
+        if (r) { addToSlip(r.prop, r.best); openEspnGameModal(gameId); }
+      });
+
+      bd.classList.remove('opacity-0', 'pointer-events-none');
+    }
     function renderTodayLiveGames() {
       const body = $('espnGamesBody');
       const meta = $('espnMetaText');
@@ -3606,50 +3766,77 @@ return true;
         btn.style.color = a ? 'var(--primary-foreground)' : 'var(--foreground)';
       });
       const all = (espnSnapshot && Array.isArray(espnSnapshot.games)) ? espnSnapshot.games : [];
-      const games = espnLeagueFilter === 'ALL' ? all : all.filter(g => g.sport === espnLeagueFilter);
       if (badge) badge.textContent = all.length ? `${all.length} games` : 'Live';
       if (meta && espnSnapshot && espnSnapshot.updatedAt) {
         const d = new Date(espnSnapshot.updatedAt);
         const age = typeof fmtAgeShort === 'function' ? fmtAgeShort(espnSnapshot.updatedAt) : '';
         const dateStr = d.toLocaleDateString([], { weekday:'short', month:'short', day:'numeric' });
         const timeStr = d.toLocaleTimeString([], { hour:'numeric', minute:'2-digit' });
-        meta.textContent = `Updated ${dateStr} · ${timeStr}${age ? ` (${age})` : ''} · Free live ESPN feed (every 30 min)`;
+        meta.textContent = `Updated ${dateStr} · ${timeStr}${age ? ` (${age})` : ''} · Tap a league to open · Tap any game for edges`;
       }
-      if (!games.length) {
-        body.innerHTML = `<div class="text-xs text-[var(--muted-foreground)]">${all.length ? 'No games in this league today.' : 'Waiting for first live ESPN scoreboard sync… tap ↻ to check.'}</div>`;
+      if (!all.length) {
+        body.innerHTML = `<div class="text-xs text-[var(--muted-foreground)]">Waiting for first live ESPN scoreboard sync… tap ↻ to check.</div>`;
         return;
       }
-      const shown = games.slice(0, 18);
-      body.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">${shown.map(g => {
-        const lgColor = (LEAGUES[g.sport] && LEAGUES[g.sport].color) || 'var(--primary)';
-        const isLive = g.state === 'in';
-        const isFinal = g.state === 'post';
-        const stColor = isLive ? 'var(--success)' : isFinal ? 'var(--muted-foreground)' : 'var(--primary)';
-        const showScores = isLive || isFinal;
-        const aScore = (g.away && g.away.score != null) ? g.away.score : '';
-        const hScore = (g.home && g.home.score != null) ? g.home.score : '';
-        const smUrl = statMuseUrl(g.sport, `${g.away.name} vs ${g.home.name} last 5 games`);
-        return `<div class="rounded-lg border border-[var(--card-border)] p-3 flex flex-col gap-2" style="background:color-mix(in srgb,var(--content) 30%,transparent);">
-          <div class="flex items-center justify-between gap-2 text-xs">
-            <span class="font-bold" style="color:${lgColor};">${esc(g.sport)}</span>
-            <span class="font-semibold tabular-nums" style="color:${stColor};">${isLive ? '● LIVE · ' : ''}${esc(g.statusText || (isFinal ? 'FINAL' : 'Scheduled'))}</span>
-          </div>
-          <div class="space-y-1 text-xs sm:text-sm">
-            <div class="flex items-center justify-between gap-2">
-              <span class="truncate ${g.away.winner ? 'font-bold' : 'font-medium'}">${esc(g.away.shortName || g.away.name)} <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${esc(g.away.record || '')}</span></span>
-              <span class="font-bold tabular-nums shrink-0">${showScores ? esc(String(aScore)) : ''}</span>
+
+      if (typeof window.__openEspnLeagues === 'undefined') window.__openEspnLeagues = new Set();
+      const leagues = espnLeagueFilter === 'ALL' ? ['NFL', 'NBA', 'NHL'] : [espnLeagueFilter];
+      const forceOpen = espnLeagueFilter !== 'ALL';
+
+      const sections = leagues.map(lg => {
+        const lgGames = all.filter(g => g.sport === lg);
+        if (!lgGames.length) return '';
+        const lgColor = (LEAGUES[lg] && LEAGUES[lg].color) || 'var(--primary)';
+        const liveCnt = lgGames.filter(g => g.state === 'in').length;
+        const isOpen = forceOpen || window.__openEspnLeagues.has(lg);
+        const inner = isOpen ? `<div class="p-3 border-t border-[var(--card-border)]"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">${lgGames.slice(0, 16).map(g => {
+          const isLive = g.state === 'in';
+          const isFinal = g.state === 'post';
+          const stColor = isLive ? 'var(--success)' : isFinal ? 'var(--muted-foreground)' : 'var(--primary)';
+          const showScores = isLive || isFinal;
+          const aScore = (g.away && g.away.score != null) ? g.away.score : '';
+          const hScore = (g.home && g.home.score != null) ? g.home.score : '';
+          return `<button type="button" data-open-espn-game="${esc(g.id)}" class="w-full text-left rounded-lg border border-[var(--card-border)] p-3 flex flex-col gap-2 hover:border-[var(--primary)] transition cursor-pointer" style="background:color-mix(in srgb,var(--content) 30%,transparent);">
+            <div class="flex items-center justify-between gap-2 text-xs w-full">
+              <span class="font-semibold tabular-nums" style="color:${stColor};">${isLive ? '● LIVE · ' : ''}${esc(g.statusText || (isFinal ? 'FINAL' : 'Scheduled'))}</span>
+              <span class="text-[11px] font-semibold" style="color:var(--link);">Edge info →</span>
             </div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="truncate ${g.home.winner ? 'font-bold' : 'font-medium'}">${esc(g.home.shortName || g.home.name)} <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${esc(g.home.record || '')}</span></span>
-              <span class="font-bold tabular-nums shrink-0">${showScores ? esc(String(hScore)) : ''}</span>
+            <div class="space-y-1 text-xs sm:text-sm w-full">
+              <div class="flex items-center justify-between gap-2">
+                <span class="truncate ${g.away.winner ? 'font-bold' : 'font-medium'}">${esc(g.away.shortName || g.away.name)} <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${esc(g.away.record || '')}</span></span>
+                <span class="font-bold tabular-nums shrink-0">${showScores ? esc(String(aScore)) : ''}</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="truncate ${g.home.winner ? 'font-bold' : 'font-medium'}">${esc(g.home.shortName || g.home.name)} <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${esc(g.home.record || '')}</span></span>
+                <span class="font-bold tabular-nums shrink-0">${showScores ? esc(String(hScore)) : ''}</span>
+              </div>
             </div>
-          </div>
-          <div class="pt-1.5 border-t border-[var(--card-border)] flex items-center justify-between gap-2 text-[11px] text-[var(--muted-foreground)]">
-            <span class="truncate">${esc([g.odds, g.broadcast].filter(Boolean).join(' · ') || g.venue || '')}</span>
-            <a href="${smUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold shrink-0 hover:underline" style="color:var(--link);">H2H ↗</a>
-          </div>
+            ${(g.odds || g.broadcast) ? `<div class="pt-1.5 border-t border-[var(--card-border)] text-[11px] text-[var(--muted-foreground)] truncate w-full">${esc([g.odds, g.broadcast].filter(Boolean).join(' · '))}</div>` : ''}
+          </button>`;
+        }).join('')}</div>${lgGames.length > 16 ? `<div class="mt-2 text-xs text-[var(--muted-foreground)]">Showing ${16} of ${lgGames.length} ${lg} games.</div>` : ''}</div>` : '';
+
+        return `<div class="rounded-lg border border-[var(--card-border)] overflow-hidden" style="background:color-mix(in srgb,var(--content) 20%,transparent);">
+          <button type="button" data-toggle-espn-lg="${lg}" aria-expanded="${isOpen}" class="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left hover:opacity-90 transition">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
+              <span class="w-2.5 h-2.5 rounded-full" style="background:${lgColor};"></span>
+              <span>${lg}</span>
+              <span class="text-[var(--muted-foreground)] font-normal">(${lgGames.length} games)</span>
+              ${liveCnt ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold" style="background:color-mix(in srgb,var(--success) 15%,transparent);color:var(--success);">● ${liveCnt} LIVE</span>` : ''}
+            </div>
+            <span class="text-xs font-semibold text-[var(--muted-foreground)]">${isOpen ? 'Hide ▴' : 'Show ▾'}</span>
+          </button>
+          ${inner}
         </div>`;
-      }).join('')}</div>${games.length > shown.length ? `<div class="mt-2.5 text-xs text-[var(--muted-foreground)]">Showing ${shown.length} of ${games.length} live games today.</div>` : ''}`;
+      }).filter(Boolean).join('');
+
+      body.innerHTML = `<div class="space-y-2.5">${sections || `<div class="text-xs text-[var(--muted-foreground)]">No games in this league today.</div>`}</div>`;
+      body.querySelectorAll('[data-toggle-espn-lg]').forEach(btn => btn.onclick = () => {
+        const lg = btn.dataset.toggleEspnLg;
+        if (window.__openEspnLeagues.has(lg)) window.__openEspnLeagues.delete(lg);
+        else window.__openEspnLeagues.add(lg);
+        renderTodayLiveGames();
+      });
+      body.querySelectorAll('[data-open-espn-game]').forEach(btn => btn.onclick = () => openEspnGameModal(btn.dataset.openEspnGame));
     }
     async function syncEspnScoreboardSnapshot(silent) {
       const cacheBust = Math.floor(Date.now() / 60000);
@@ -4207,6 +4394,7 @@ return true;
         closeSlip();
         closeFavModal();
         closeSettingsModal();
+        closeEspnGameModal();
       }
     });
     window.addEventListener('resize', () => {
@@ -4229,6 +4417,9 @@ return true;
     if ($('espnRefreshBtn')) {
       $('espnRefreshBtn').onclick = () => syncEspnScoreboardSnapshot(false);
     }
+    if ($('closeEspnGameModalBtn')) $('closeEspnGameModalBtn').onclick = closeEspnGameModal;
+    if ($('doneEspnGameModalBtn')) $('doneEspnGameModalBtn').onclick = closeEspnGameModal;
+    if ($('espnGameBackdrop')) $('espnGameBackdrop').addEventListener('click', e => { if (e.target === $('espnGameBackdrop')) closeEspnGameModal(); });
     if ($('cloudSlateRefreshBtn')) {
       $('cloudSlateRefreshBtn').onclick = () => { syncEspnScoreboardSnapshot(true); syncCloudFeedSnapshot(false); syncPlayerPropsSnapshot(false); syncGameLogsSnapshot(true); syncTeamFactsSnapshot(true); };
     }
@@ -4244,8 +4435,8 @@ return true;
     }
 
     // In-App Update Check (Option 1: permanent EdgeOutlier-latest.apk + data/version.json)
-    const APP_VERSION_CODE = 23;
-    const APP_VERSION_NAME = '1.16.0';
+    const APP_VERSION_CODE = 24;
+    const APP_VERSION_NAME = '1.17.0';
     const VERSION_FEED_URL = 'https://raw.githubusercontent.com/gunnarmakizz/edgeoutlier-app/main/data/version.json';
     const PERMANENT_APK_URL = 'https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk';
     async function checkForAppUpdate(manual) {
