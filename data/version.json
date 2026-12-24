@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "1.16.0",
+  "versionCode": 24,
+  "versionName": "1.17.0",
   "releasedAt": "2026-12-24",
   "downloadUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-latest.apk",
-  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.16.0.apk",
+  "versionedUrl": "https://github.com/gunnarmakizz/edgeoutlier-app/raw/main/releases/EdgeOutlier-release-v1.17.0.apk",
   "webAppUrl": "https://gunnarmakizz.github.io/edgeoutlier-app/",
-  "sha256": "7f31b0be7a6f81a4940e9665214d6cfe77e2a439c843dbd963cf51d17836cce9",
-  "notes": "Real-time Today's Live Games card powered by free ESPN public scoreboard syncing every 30 minutes (0 API credits) \u2014 visible in both Simple and Pro modes with exact updated date/time."
+  "sha256": "4468d5d627b2fd5395303f8dc656a6bd1de8c3c0531a527aa2db9fce62d5d730",
+  "notes": "Today's Live Games now split into collapsible NFL/NBA/NHL league dropdowns (closed by default). Tap any live game to open its Edge Breakdown modal with best US sportsbook moneylines, team edge facts, tracked player props, and StatMuse research links."
 }
