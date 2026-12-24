@@ -1,0 +1,37 @@
+name: Update Live ESPN Scoreboard
+
+on:
+  schedule:
+    # Every 30 minutes (FREE — uses ESPN public scoreboard, 0 Odds API credits)
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scoreboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch live NFL, NBA, and NHL scoreboards from ESPN
+        run: node scripts/fetch-espn-scoreboard.mjs
+
+      - name: Commit updated espn-scoreboard.json
+        run: |
+          if git diff --quiet data/espn-scoreboard.json; then
+            echo "No changes to espn-scoreboard.json"
+            exit 0
+          fi
+          git config user.name "EdgeOutlier Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/espn-scoreboard.json
+          git commit -m "chore: auto-update live ESPN scoreboard"
+          git push
