@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T22:01:36.104Z",
+  "updatedAt": "2026-12-25T23:00:09.547Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -10,39 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401909098",
-      "sport": "NBA",
-      "date": "2026-12-25T19:30Z",
-      "shortName": "MIA @ BOS",
-      "state": "in",
-      "statusText": "29.3 - 4th",
-      "venue": "TD Garden",
-      "broadcast": "ABC",
-      "odds": "",
-      "away": {
-        "code": "MIA",
-        "name": "Miami Heat",
-        "shortName": "Heat",
-        "score": 85,
-        "record": "20-10",
-        "winner": false
-      },
-      "home": {
-        "code": "BOS",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "score": 131,
-        "record": "22-8",
-        "winner": false
-      }
-    },
-    {
       "id": "401873142",
       "sport": "NFL",
       "date": "2026-12-25T21:30Z",
       "shortName": "BUF @ DEN",
       "state": "in",
-      "statusText": "3:54 - 1st",
+      "statusText": "0:47 - 2nd",
       "venue": "Empower Field at Mile High",
       "broadcast": "Netflix",
       "odds": "",
@@ -50,7 +23,7 @@
         "code": "BUF",
         "name": "Buffalo Bills",
         "shortName": "Bills",
-        "score": 3,
+        "score": 10,
         "record": "12-2",
         "winner": false
       },
@@ -58,7 +31,7 @@
         "code": "DEN",
         "name": "Denver Broncos",
         "shortName": "Broncos",
-        "score": 3,
+        "score": 6,
         "record": "11-3",
         "winner": false
       }
@@ -68,16 +41,16 @@
       "sport": "NBA",
       "date": "2026-12-25T22:00Z",
       "shortName": "PHI @ LAL",
-      "state": "pre",
-      "statusText": "12/25 - 5:00 PM EST",
+      "state": "in",
+      "statusText": "8:03 - 2nd",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
-      "odds": "LAL -2.5 · O/U 218.5",
+      "odds": "",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
         "shortName": "76ers",
-        "score": 0,
+        "score": 39,
         "record": "19-11",
         "winner": false
       },
@@ -85,7 +58,7 @@
         "code": "LAL",
         "name": "Los Angeles Lakers",
         "shortName": "Lakers",
-        "score": 0,
+        "score": 44,
         "record": "23-7",
         "winner": false
       }
@@ -870,6 +843,33 @@
         "shortName": "Bears",
         "score": 21,
         "record": "12-3",
+        "winner": true
+      }
+    },
+    {
+      "id": "401909098",
+      "sport": "NBA",
+      "date": "2026-12-25T19:30Z",
+      "shortName": "MIA @ BOS",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "TD Garden",
+      "broadcast": "ABC",
+      "odds": "",
+      "away": {
+        "code": "MIA",
+        "name": "Miami Heat",
+        "shortName": "Heat",
+        "score": 85,
+        "record": "20-11",
+        "winner": false
+      },
+      "home": {
+        "code": "BOS",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "score": 131,
+        "record": "23-8",
         "winner": true
       }
     }
