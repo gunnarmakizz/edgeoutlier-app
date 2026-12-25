@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T09:41:42.787Z",
+  "updatedAt": "2026-12-25T10:39:16.255Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -18,7 +18,7 @@
       "statusText": "12/25 - 12:00 PM EST",
       "venue": "Madison Square Garden",
       "broadcast": "ABC",
-      "odds": "SA -5.5 · O/U 213.5",
+      "odds": "SA -5.5 · O/U 212.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
@@ -234,7 +234,7 @@
       "statusText": "12/26 - 4:30 PM EST",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -8.5 · O/U 53.5",
+      "odds": "CIN -7.5 · O/U 53.5",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
