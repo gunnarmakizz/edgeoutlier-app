@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-24T17:46:29.239Z",
+  "updatedAt": "2026-12-25T17:43:28.594Z",
   "eventsFetched": 2,
   "propsUpdated": 3,
-  "totalProps": 5,
+  "totalProps": 6,
   "quota": {
-    "remaining": 444,
-    "used": 56,
+    "remaining": 429,
+    "used": 71,
     "buffer": 80
   },
   "errors": [],
@@ -105,35 +105,35 @@
       "awayTeam": "Miami Heat",
       "homeTeam": "Boston Celtics",
       "commenceTime": "2026-12-25T19:30:00Z",
-      "fetchedAt": "2026-12-24T17:46:29.239Z",
+      "fetchedAt": "2026-12-25T17:43:28.594Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
-          "line": 42.5,
-          "over": -125,
-          "under": -106,
-          "lastUpdate": "2026-12-24T17:46:26Z"
+          "line": 43.5,
+          "over": -115,
+          "under": -111,
+          "lastUpdate": "2026-12-25T17:42:09Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
-          "line": 42.5,
-          "over": -115,
-          "under": -117,
-          "lastUpdate": "2026-12-24T17:45:22Z"
+          "line": 43.5,
+          "over": -121,
+          "under": -112,
+          "lastUpdate": "2026-12-25T17:43:25Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
-          "line": 42.5,
-          "over": -116,
-          "under": -114,
-          "lastUpdate": "2026-12-24T17:45:44Z"
+          "line": 43.5,
+          "over": -106,
+          "under": -124,
+          "lastUpdate": "2026-12-25T17:43:10Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 43.5,
           "over": -110,
           "under": -120,
-          "lastUpdate": "2026-12-24T17:46:15Z"
+          "lastUpdate": "2026-12-25T17:43:09Z"
         }
       }
     },
@@ -189,35 +189,77 @@
       "awayTeam": "Miami Heat",
       "homeTeam": "Boston Celtics",
       "commenceTime": "2026-12-25T19:30:00Z",
-      "fetchedAt": "2026-12-24T17:46:29.239Z",
+      "fetchedAt": "2026-12-25T17:43:28.594Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
           "line": 26.5,
-          "over": -118,
-          "under": -112,
-          "lastUpdate": "2026-12-24T17:46:26Z"
+          "over": -102,
+          "under": -125,
+          "lastUpdate": "2026-12-25T17:42:09Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
           "line": 26.5,
-          "over": -115,
-          "under": -117,
-          "lastUpdate": "2026-12-24T17:45:22Z"
+          "over": -118,
+          "under": -114,
+          "lastUpdate": "2026-12-25T17:43:25Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
           "line": 26.5,
-          "over": -117,
-          "under": -109,
-          "lastUpdate": "2026-12-24T17:45:44Z"
+          "over": -106,
+          "under": -120,
+          "lastUpdate": "2026-12-25T17:43:10Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 26.5,
+          "over": -105,
+          "under": -125,
+          "lastUpdate": "2026-12-25T17:43:09Z"
+        }
+      }
+    },
+    "josh-allen-buf": {
+      "id": "josh-allen-buf",
+      "player": "Josh Allen",
+      "sport": "NFL",
+      "market": "player_pass_yds",
+      "stat": "PASS YDS",
+      "eventId": "126f27c71e8130ef87de0d137e833d9b",
+      "awayTeam": "Buffalo Bills",
+      "homeTeam": "Denver Broncos",
+      "commenceTime": "2026-12-25T21:30:00Z",
+      "fetchedAt": "2026-12-25T17:43:28.594Z",
+      "books": {
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 238.5,
+          "over": -111,
+          "under": -113,
+          "lastUpdate": "2026-12-25T17:43:26Z"
+        },
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 236.5,
+          "over": -113,
+          "under": -113,
+          "lastUpdate": "2026-12-25T17:42:58Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 237.5,
           "over": -115,
           "under": -115,
-          "lastUpdate": "2026-12-24T17:46:15Z"
+          "lastUpdate": "2026-12-25T17:42:59Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 243.5,
+          "over": -115,
+          "under": -114,
+          "lastUpdate": "2026-12-25T17:42:24Z"
         }
       }
     }
