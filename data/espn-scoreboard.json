@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T12:39:47.997Z",
+  "updatedAt": "2026-12-25T13:47:50.825Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -234,7 +234,7 @@
       "statusText": "12/26 - 4:30 PM EST",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -7.5 · O/U 53.5",
+      "odds": "CIN -8.5 · O/U 53.5",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
@@ -801,7 +801,7 @@
       "statusText": "12/27 - 8:20 PM EST",
       "venue": "AT&T Stadium",
       "broadcast": "NBC",
-      "odds": "JAX -3.5 · O/U 55.5",
+      "odds": "JAX -3.5 · O/U 54.5",
       "away": {
         "code": "JAX",
         "name": "Jacksonville Jaguars",
