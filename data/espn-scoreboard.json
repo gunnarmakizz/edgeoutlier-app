@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T20:29:32.557Z",
+  "updatedAt": "2026-12-25T21:10:16.675Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -15,7 +15,7 @@
       "date": "2026-12-25T18:00Z",
       "shortName": "GB @ CHI",
       "state": "in",
-      "statusText": "9:32 - 4th",
+      "statusText": "1:12 - 4th",
       "venue": "Soldier Field",
       "broadcast": "Netflix",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "GB",
         "name": "Green Bay Packers",
         "shortName": "Packers",
-        "score": 10,
+        "score": 19,
         "record": "8-6",
         "winner": false
       },
@@ -42,7 +42,7 @@
       "date": "2026-12-25T19:30Z",
       "shortName": "MIA @ BOS",
       "state": "in",
-      "statusText": "6:20 - 2nd",
+      "statusText": "9:18 - 3rd",
       "venue": "TD Garden",
       "broadcast": "ABC",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "MIA",
         "name": "Miami Heat",
         "shortName": "Heat",
-        "score": 34,
+        "score": 41,
         "record": "20-10",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "BOS",
         "name": "Boston Celtics",
         "shortName": "Celtics",
-        "score": 44,
+        "score": 64,
         "record": "22-8",
         "winner": false
       }
@@ -99,7 +99,7 @@
       "statusText": "12/25 - 5:00 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
-      "odds": "LAL -1.5 · O/U 219.5",
+      "odds": "LAL -1.5 · O/U 218.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -153,7 +153,7 @@
       "statusText": "12/25 - 8:15 PM EST",
       "venue": "Lumen Field",
       "broadcast": "Fox",
-      "odds": "SEA -3.5 · O/U 38.5",
+      "odds": "SEA -4.5 · O/U 38.5",
       "away": {
         "code": "LAR",
         "name": "Los Angeles Rams",
@@ -558,7 +558,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "odds": "TB -3 · O/U 42.5",
+      "odds": "TB -3 · O/U 41.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
