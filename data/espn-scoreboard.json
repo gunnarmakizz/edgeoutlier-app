@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T18:36:39.749Z",
+  "updatedAt": "2026-12-25T19:38:13.086Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -15,7 +15,7 @@
       "date": "2026-12-25T17:00Z",
       "shortName": "SA @ NY",
       "state": "in",
-      "statusText": "10:02 - 3rd",
+      "statusText": "53.1 - 4th",
       "venue": "Madison Square Garden",
       "broadcast": "ABC",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "SA",
         "name": "San Antonio Spurs",
         "shortName": "Spurs",
-        "score": 54,
+        "score": 85,
         "record": "26-6",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "NY",
         "name": "New York Knicks",
         "shortName": "Knicks",
-        "score": 47,
+        "score": 82,
         "record": "15-15",
         "winner": false
       }
@@ -42,7 +42,7 @@
       "date": "2026-12-25T18:00Z",
       "shortName": "GB @ CHI",
       "state": "in",
-      "statusText": "2:41 - 1st",
+      "statusText": "Halftime",
       "venue": "Soldier Field",
       "broadcast": "Netflix",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "GB",
         "name": "Green Bay Packers",
         "shortName": "Packers",
-        "score": 0,
+        "score": 10,
         "record": "8-6",
         "winner": false
       },
