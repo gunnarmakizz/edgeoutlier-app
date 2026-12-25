@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T19:38:13.086Z",
+  "updatedAt": "2026-12-25T20:29:32.557Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -10,39 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401909097",
-      "sport": "NBA",
-      "date": "2026-12-25T17:00Z",
-      "shortName": "SA @ NY",
-      "state": "in",
-      "statusText": "53.1 - 4th",
-      "venue": "Madison Square Garden",
-      "broadcast": "ABC",
-      "odds": "",
-      "away": {
-        "code": "SA",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "score": 85,
-        "record": "26-6",
-        "winner": false
-      },
-      "home": {
-        "code": "NY",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "score": 82,
-        "record": "15-15",
-        "winner": false
-      }
-    },
-    {
       "id": "401873141",
       "sport": "NFL",
       "date": "2026-12-25T18:00Z",
       "shortName": "GB @ CHI",
       "state": "in",
-      "statusText": "Halftime",
+      "statusText": "9:32 - 4th",
       "venue": "Soldier Field",
       "broadcast": "Netflix",
       "odds": "",
@@ -58,7 +31,7 @@
         "code": "CHI",
         "name": "Chicago Bears",
         "shortName": "Bears",
-        "score": 7,
+        "score": 21,
         "record": "11-3",
         "winner": false
       }
@@ -68,16 +41,16 @@
       "sport": "NBA",
       "date": "2026-12-25T19:30Z",
       "shortName": "MIA @ BOS",
-      "state": "pre",
-      "statusText": "12/25 - 2:30 PM EST",
+      "state": "in",
+      "statusText": "6:20 - 2nd",
       "venue": "TD Garden",
       "broadcast": "ABC",
-      "odds": "BOS -6.5 · O/U 226.5",
+      "odds": "",
       "away": {
         "code": "MIA",
         "name": "Miami Heat",
         "shortName": "Heat",
-        "score": 0,
+        "score": 34,
         "record": "20-10",
         "winner": false
       },
@@ -85,7 +58,7 @@
         "code": "BOS",
         "name": "Boston Celtics",
         "shortName": "Celtics",
-        "score": 0,
+        "score": 44,
         "record": "22-8",
         "winner": false
       }
@@ -870,6 +843,33 @@
         "shortName": "Eagles",
         "score": 13,
         "record": "4-11",
+        "winner": false
+      }
+    },
+    {
+      "id": "401909097",
+      "sport": "NBA",
+      "date": "2026-12-25T17:00Z",
+      "shortName": "SA @ NY",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Madison Square Garden",
+      "broadcast": "ABC",
+      "odds": "",
+      "away": {
+        "code": "SA",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "score": 93,
+        "record": "27-6",
+        "winner": true
+      },
+      "home": {
+        "code": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "score": 91,
+        "record": "15-16",
         "winner": false
       }
     }
