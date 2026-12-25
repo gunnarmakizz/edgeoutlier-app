@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T21:10:16.675Z",
+  "updatedAt": "2026-12-25T22:01:36.104Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -10,39 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401873141",
-      "sport": "NFL",
-      "date": "2026-12-25T18:00Z",
-      "shortName": "GB @ CHI",
-      "state": "in",
-      "statusText": "1:12 - 4th",
-      "venue": "Soldier Field",
-      "broadcast": "Netflix",
-      "odds": "",
-      "away": {
-        "code": "GB",
-        "name": "Green Bay Packers",
-        "shortName": "Packers",
-        "score": 19,
-        "record": "8-6",
-        "winner": false
-      },
-      "home": {
-        "code": "CHI",
-        "name": "Chicago Bears",
-        "shortName": "Bears",
-        "score": 21,
-        "record": "11-3",
-        "winner": false
-      }
-    },
-    {
       "id": "401909098",
       "sport": "NBA",
       "date": "2026-12-25T19:30Z",
       "shortName": "MIA @ BOS",
       "state": "in",
-      "statusText": "9:18 - 3rd",
+      "statusText": "29.3 - 4th",
       "venue": "TD Garden",
       "broadcast": "ABC",
       "odds": "",
@@ -50,7 +23,7 @@
         "code": "MIA",
         "name": "Miami Heat",
         "shortName": "Heat",
-        "score": 41,
+        "score": 85,
         "record": "20-10",
         "winner": false
       },
@@ -58,7 +31,7 @@
         "code": "BOS",
         "name": "Boston Celtics",
         "shortName": "Celtics",
-        "score": 64,
+        "score": 131,
         "record": "22-8",
         "winner": false
       }
@@ -68,16 +41,16 @@
       "sport": "NFL",
       "date": "2026-12-25T21:30Z",
       "shortName": "BUF @ DEN",
-      "state": "pre",
-      "statusText": "12/25 - 4:30 PM EST",
+      "state": "in",
+      "statusText": "3:54 - 1st",
       "venue": "Empower Field at Mile High",
       "broadcast": "Netflix",
-      "odds": "BUF -3 · O/U 53.5",
+      "odds": "",
       "away": {
         "code": "BUF",
         "name": "Buffalo Bills",
         "shortName": "Bills",
-        "score": 0,
+        "score": 3,
         "record": "12-2",
         "winner": false
       },
@@ -85,7 +58,7 @@
         "code": "DEN",
         "name": "Denver Broncos",
         "shortName": "Broncos",
-        "score": 0,
+        "score": 3,
         "record": "11-3",
         "winner": false
       }
@@ -99,7 +72,7 @@
       "statusText": "12/25 - 5:00 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
-      "odds": "LAL -1.5 · O/U 218.5",
+      "odds": "LAL -2.5 · O/U 218.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -871,6 +844,33 @@
         "score": 91,
         "record": "15-16",
         "winner": false
+      }
+    },
+    {
+      "id": "401873141",
+      "sport": "NFL",
+      "date": "2026-12-25T18:00Z",
+      "shortName": "GB @ CHI",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Soldier Field",
+      "broadcast": "Netflix",
+      "odds": "",
+      "away": {
+        "code": "GB",
+        "name": "Green Bay Packers",
+        "shortName": "Packers",
+        "score": 19,
+        "record": "8-7",
+        "winner": false
+      },
+      "home": {
+        "code": "CHI",
+        "name": "Chicago Bears",
+        "shortName": "Bears",
+        "score": 21,
+        "record": "12-3",
+        "winner": true
       }
     }
   ]
