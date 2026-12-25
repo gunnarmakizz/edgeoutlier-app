@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-24T23:59:36.833Z",
+  "updatedAt": "2026-12-25T00:57:23.165Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -18,7 +18,7 @@
       "statusText": "12/24 - 8:15 PM EST",
       "venue": "Lincoln Financial Field",
       "broadcast": "Prime Video",
-      "odds": "HOU -6 · O/U 35.5",
+      "odds": "HOU -6.5 · O/U 35.5",
       "away": {
         "code": "HOU",
         "name": "Houston Texans",
@@ -234,7 +234,7 @@
       "statusText": "12/25 - 10:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "ABC",
-      "odds": "DEN -3.5 · O/U 236.5",
+      "odds": "DEN -4.5 · O/U 233.5",
       "away": {
         "code": "DEN",
         "name": "Denver Nuggets",
