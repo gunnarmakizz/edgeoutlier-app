@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T08:52:28.727Z",
+  "updatedAt": "2026-12-25T09:41:42.787Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -45,7 +45,7 @@
       "statusText": "12/25 - 1:00 PM EST",
       "venue": "Soldier Field",
       "broadcast": "Netflix",
-      "odds": "CHI -3 · O/U 47.5",
+      "odds": "CHI -3.5 · O/U 47.5",
       "away": {
         "code": "GB",
         "name": "Green Bay Packers",
@@ -234,7 +234,7 @@
       "statusText": "12/26 - 4:30 PM EST",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -7.5 · O/U 53.5",
+      "odds": "CIN -8.5 · O/U 53.5",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
@@ -396,7 +396,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
-      "odds": "NSH -155 · O/U 5.5",
+      "odds": "NSH -148 · O/U 5.5",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
