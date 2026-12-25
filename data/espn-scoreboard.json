@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T15:36:06.056Z",
+  "updatedAt": "2026-12-25T16:37:02.680Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -18,7 +18,7 @@
       "statusText": "12/25 - 12:00 PM EST",
       "venue": "Madison Square Garden",
       "broadcast": "ABC",
-      "odds": "SA -4.5 · O/U 212.5",
+      "odds": "SA -4.5 · O/U 211.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
@@ -126,7 +126,7 @@
       "statusText": "12/25 - 5:00 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
-      "odds": "PHI -1.5 · O/U 219.5",
+      "odds": "LAL -1.5 · O/U 219.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -207,7 +207,7 @@
       "statusText": "12/25 - 10:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "ABC",
-      "odds": "DEN -4.5 · O/U 234.5",
+      "odds": "DEN -4.5 · O/U 236.5",
       "away": {
         "code": "DEN",
         "name": "Denver Nuggets",
