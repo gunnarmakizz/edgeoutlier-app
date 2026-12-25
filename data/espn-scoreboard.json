@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T10:39:16.255Z",
+  "updatedAt": "2026-12-25T11:33:47.901Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -207,7 +207,7 @@
       "statusText": "12/25 - 10:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "ABC",
-      "odds": "DEN -4.5 · O/U 233.5",
+      "odds": "DEN -4.5 · O/U 234.5",
       "away": {
         "code": "DEN",
         "name": "Denver Nuggets",
