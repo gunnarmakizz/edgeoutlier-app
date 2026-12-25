@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T13:47:50.825Z",
+  "updatedAt": "2026-12-25T14:39:46.819Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -153,7 +153,7 @@
       "statusText": "12/25 - 8:00 PM EST",
       "venue": "Target Center",
       "broadcast": "ABC",
-      "odds": "MIN -5.5 · O/U 223.5",
+      "odds": "MIN -4.5 · O/U 223.5",
       "away": {
         "code": "OKC",
         "name": "Oklahoma City Thunder",
