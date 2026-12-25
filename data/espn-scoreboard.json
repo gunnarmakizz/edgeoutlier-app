@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T23:00:09.547Z",
+  "updatedAt": "2026-12-25T23:35:09.575Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -15,7 +15,7 @@
       "date": "2026-12-25T21:30Z",
       "shortName": "BUF @ DEN",
       "state": "in",
-      "statusText": "0:47 - 2nd",
+      "statusText": "8:05 - 3rd",
       "venue": "Empower Field at Mile High",
       "broadcast": "Netflix",
       "odds": "",
@@ -42,7 +42,7 @@
       "date": "2026-12-25T22:00Z",
       "shortName": "PHI @ LAL",
       "state": "in",
-      "statusText": "8:03 - 2nd",
+      "statusText": "Halftime",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "PHI",
         "name": "Philadelphia 76ers",
         "shortName": "76ers",
-        "score": 39,
+        "score": 63,
         "record": "19-11",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "LAL",
         "name": "Los Angeles Lakers",
         "shortName": "Lakers",
-        "score": 44,
+        "score": 61,
         "record": "23-7",
         "winner": false
       }
@@ -99,7 +99,7 @@
       "statusText": "12/25 - 8:15 PM EST",
       "venue": "Lumen Field",
       "broadcast": "Fox",
-      "odds": "SEA -4.5 · O/U 38.5",
+      "odds": "SEA -3.5 · O/U 38.5",
       "away": {
         "code": "LAR",
         "name": "Los Angeles Rams",
