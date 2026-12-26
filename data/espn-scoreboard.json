@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-25T23:35:09.575Z",
+  "updatedAt": "2026-12-26T00:42:15.649Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -15,7 +15,7 @@
       "date": "2026-12-25T21:30Z",
       "shortName": "BUF @ DEN",
       "state": "in",
-      "statusText": "8:05 - 3rd",
+      "statusText": "1:25 - 4th",
       "venue": "Empower Field at Mile High",
       "broadcast": "Netflix",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "BUF",
         "name": "Buffalo Bills",
         "shortName": "Bills",
-        "score": 10,
+        "score": 17,
         "record": "12-2",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "DEN",
         "name": "Denver Broncos",
         "shortName": "Broncos",
-        "score": 6,
+        "score": 20,
         "record": "11-3",
         "winner": false
       }
@@ -42,7 +42,7 @@
       "date": "2026-12-25T22:00Z",
       "shortName": "PHI @ LAL",
       "state": "in",
-      "statusText": "Halftime",
+      "statusText": "36.2 - 4th",
       "venue": "crypto.com Arena",
       "broadcast": "ABC",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "PHI",
         "name": "Philadelphia 76ers",
         "shortName": "76ers",
-        "score": 63,
+        "score": 124,
         "record": "19-11",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "LAL",
         "name": "Los Angeles Lakers",
         "shortName": "Lakers",
-        "score": 61,
+        "score": 101,
         "record": "23-7",
         "winner": false
       }
@@ -612,7 +612,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Acrisure Stadium",
       "broadcast": "Fox",
-      "odds": "CAR -3 · O/U 42.5",
+      "odds": "CAR -2.5 · O/U 42.5",
       "away": {
         "code": "CAR",
         "name": "Carolina Panthers",
@@ -693,7 +693,7 @@
       "statusText": "12/27 - 4:25 PM EST",
       "venue": "Arrowhead Stadium",
       "broadcast": "CBS",
-      "odds": "SF -3 · O/U 47.5",
+      "odds": "SF -2.5 · O/U 46.5",
       "away": {
         "code": "SF",
         "name": "San Francisco 49ers",
