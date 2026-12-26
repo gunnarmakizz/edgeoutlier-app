@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T10:59:21.614Z",
+  "updatedAt": "2026-12-26T11:31:55.694Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -477,7 +477,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Acrisure Stadium",
       "broadcast": "Fox",
-      "odds": "CAR -2.5 · O/U 42.5",
+      "odds": "CAR -3 · O/U 42.5",
       "away": {
         "code": "CAR",
         "name": "Carolina Panthers",
