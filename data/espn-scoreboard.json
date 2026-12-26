@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T22:58:03.249Z",
+  "updatedAt": "2026-12-26T23:28:38.993Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -15,7 +15,7 @@
       "date": "2026-12-26T21:30Z",
       "shortName": "CIN @ IND",
       "state": "in",
-      "statusText": "Halftime",
+      "statusText": "9:52 - 3rd",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "CIN",
         "name": "Cincinnati Bengals",
         "shortName": "Bengals",
-        "score": 20,
+        "score": 27,
         "record": "9-5",
         "winner": false
       },
@@ -42,7 +42,7 @@
       "date": "2026-12-26T22:00Z",
       "shortName": "IND @ UTAH",
       "state": "in",
-      "statusText": "3:53 - 2nd",
+      "statusText": "9:58 - 3rd",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "IND",
         "name": "Indiana Pacers",
         "shortName": "Pacers",
-        "score": 48,
+        "score": 69,
         "record": "13-17",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "UTAH",
         "name": "Utah Jazz",
         "shortName": "Jazz",
-        "score": 40,
+        "score": 52,
         "record": "8-23",
         "winner": false
       }
@@ -68,16 +68,16 @@
       "sport": "NBA",
       "date": "2026-12-26T23:00Z",
       "shortName": "NO @ BKN",
-      "state": "pre",
-      "statusText": "12/26 - 6:00 PM EST",
+      "state": "in",
+      "statusText": "2:20 - 1st",
       "venue": "Barclays Center",
       "broadcast": "NBA League Pass",
-      "odds": "BKN -2.5 · O/U 222.5",
+      "odds": "",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
         "shortName": "Pelicans",
-        "score": 0,
+        "score": 21,
         "record": "8-24",
         "winner": false
       },
@@ -85,7 +85,7 @@
         "code": "BKN",
         "name": "Brooklyn Nets",
         "shortName": "Nets",
-        "score": 0,
+        "score": 23,
         "record": "11-19",
         "winner": false
       }
@@ -95,11 +95,11 @@
       "sport": "NHL",
       "date": "2026-12-26T23:00Z",
       "shortName": "TB @ FLA",
-      "state": "pre",
-      "statusText": "12/26 - 6:00 PM EST",
+      "state": "in",
+      "statusText": "8:31 - 1st",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "TB -115 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Lightning",
@@ -126,7 +126,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Kia Center",
       "broadcast": "NBA League Pass",
-      "odds": "ORL -3.5 · O/U 216.5",
+      "odds": "ORL -4.5 · O/U 215.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Raptors",
@@ -288,7 +288,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Grand Casino Arena",
       "broadcast": "ESPN+",
-      "odds": "MIN -218 · O/U 6.5",
+      "odds": "MIN -230 · O/U 6.5",
       "away": {
         "code": "WPG",
         "name": "Winnipeg Jets",
