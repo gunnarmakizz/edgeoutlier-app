@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T19:29:45.913Z",
+  "updatedAt": "2026-12-26T20:01:50.657Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -15,7 +15,7 @@
       "date": "2026-12-26T18:00Z",
       "shortName": "POR @ WSH",
       "state": "in",
-      "statusText": "11:57 - 3rd",
+      "statusText": "10:15 - 4th",
       "venue": "Capital One Arena",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "POR",
         "name": "Portland Trail Blazers",
         "shortName": "Trail Blazers",
-        "score": 56,
+        "score": 86,
         "record": "17-13",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "WSH",
         "name": "Washington Wizards",
         "shortName": "Wizards",
-        "score": 64,
+        "score": 97,
         "record": "11-20",
         "winner": false
       }
@@ -288,7 +288,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Lenovo Center",
       "broadcast": "ESPN+",
-      "odds": "CAR -360 · O/U 6.5",
+      "odds": "CAR -375 · O/U 6.5",
       "away": {
         "code": "PIT",
         "name": "Pittsburgh Penguins",
@@ -585,7 +585,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "odds": "TB -3.5 · O/U 41.5",
+      "odds": "TB -3 · O/U 41.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
