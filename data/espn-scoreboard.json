@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T02:39:19.958Z",
+  "updatedAt": "2026-12-26T03:37:19.972Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -10,39 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401909100",
-      "sport": "NBA",
-      "date": "2026-12-26T01:00Z",
-      "shortName": "OKC @ MIN",
-      "state": "in",
-      "statusText": "6:12 - 3rd",
-      "venue": "Target Center",
-      "broadcast": "ABC",
-      "odds": "",
-      "away": {
-        "code": "OKC",
-        "name": "Oklahoma City Thunder",
-        "shortName": "Thunder",
-        "score": 68,
-        "record": "16-14",
-        "winner": false
-      },
-      "home": {
-        "code": "MIN",
-        "name": "Minnesota Timberwolves",
-        "shortName": "Timberwolves",
-        "score": 68,
-        "record": "21-10",
-        "winner": false
-      }
-    },
-    {
       "id": "401873143",
       "sport": "NFL",
       "date": "2026-12-26T01:15Z",
       "shortName": "LAR @ SEA",
       "state": "in",
-      "statusText": "0:12 - 2nd",
+      "statusText": "13:08 - 4th",
       "venue": "Lumen Field",
       "broadcast": "Fox",
       "odds": "",
@@ -50,7 +23,7 @@
         "code": "LAR",
         "name": "Los Angeles Rams",
         "shortName": "Rams",
-        "score": 7,
+        "score": 10,
         "record": "8-6",
         "winner": false
       },
@@ -58,7 +31,7 @@
         "code": "SEA",
         "name": "Seattle Seahawks",
         "shortName": "Seahawks",
-        "score": 10,
+        "score": 17,
         "record": "9-5",
         "winner": false
       }
@@ -99,7 +72,7 @@
       "statusText": "12/26 - 4:30 PM EST",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -8.5 · O/U 53.5",
+      "odds": "CIN -8.5 · O/U 52.5",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
@@ -870,6 +843,33 @@
         "shortName": "Lakers",
         "score": 104,
         "record": "23-8",
+        "winner": false
+      }
+    },
+    {
+      "id": "401909100",
+      "sport": "NBA",
+      "date": "2026-12-26T01:00Z",
+      "shortName": "OKC @ MIN",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Target Center",
+      "broadcast": "ABC",
+      "odds": "",
+      "away": {
+        "code": "OKC",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "score": 114,
+        "record": "17-14",
+        "winner": true
+      },
+      "home": {
+        "code": "MIN",
+        "name": "Minnesota Timberwolves",
+        "shortName": "Timberwolves",
+        "score": 107,
+        "record": "21-11",
         "winner": false
       }
     }
