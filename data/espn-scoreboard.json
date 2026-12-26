@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T01:50:04.979Z",
+  "updatedAt": "2026-12-26T02:39:19.958Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -15,7 +15,7 @@
       "date": "2026-12-26T01:00Z",
       "shortName": "OKC @ MIN",
       "state": "in",
-      "statusText": "7:48 - 2nd",
+      "statusText": "6:12 - 3rd",
       "venue": "Target Center",
       "broadcast": "ABC",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "OKC",
         "name": "Oklahoma City Thunder",
         "shortName": "Thunder",
-        "score": 35,
+        "score": 68,
         "record": "16-14",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "MIN",
         "name": "Minnesota Timberwolves",
         "shortName": "Timberwolves",
-        "score": 44,
+        "score": 68,
         "record": "21-10",
         "winner": false
       }
@@ -42,7 +42,7 @@
       "date": "2026-12-26T01:15Z",
       "shortName": "LAR @ SEA",
       "state": "in",
-      "statusText": "0:36 - 1st",
+      "statusText": "0:12 - 2nd",
       "venue": "Lumen Field",
       "broadcast": "Fox",
       "odds": "",
@@ -58,7 +58,7 @@
         "code": "SEA",
         "name": "Seattle Seahawks",
         "shortName": "Seahawks",
-        "score": 3,
+        "score": 10,
         "record": "9-5",
         "winner": false
       }
@@ -72,7 +72,7 @@
       "statusText": "12/25 - 10:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "ABC",
-      "odds": "DEN -4.5 · O/U 235.5",
+      "odds": "DEN -3.5 · O/U 236.5",
       "away": {
         "code": "DEN",
         "name": "Denver Nuggets",
@@ -234,7 +234,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Lenovo Center",
       "broadcast": "ESPN+",
-      "odds": "CAR -325 · O/U 6.5",
+      "odds": "CAR -345 · O/U 6.5",
       "away": {
         "code": "PIT",
         "name": "Pittsburgh Penguins",
