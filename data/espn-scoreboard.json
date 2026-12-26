@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T05:33:19.897Z",
+  "updatedAt": "2026-12-26T06:40:04.038Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -9,33 +9,6 @@
   "totalGames": 32,
   "errors": [],
   "games": [
-    {
-      "id": "401909101",
-      "sport": "NBA",
-      "date": "2026-12-26T03:30Z",
-      "shortName": "DEN @ GS",
-      "state": "in",
-      "statusText": "End of 3rd",
-      "venue": "Chase Center",
-      "broadcast": "ABC",
-      "odds": "",
-      "away": {
-        "code": "DEN",
-        "name": "Denver Nuggets",
-        "shortName": "Nuggets",
-        "score": 92,
-        "record": "16-12",
-        "winner": false
-      },
-      "home": {
-        "code": "GS",
-        "name": "Golden State Warriors",
-        "shortName": "Warriors",
-        "score": 84,
-        "record": "15-15",
-        "winner": false
-      }
-    },
     {
       "id": "401873145",
       "sport": "NFL",
@@ -871,6 +844,33 @@
         "score": 20,
         "record": "10-5",
         "winner": true
+      }
+    },
+    {
+      "id": "401909101",
+      "sport": "NBA",
+      "date": "2026-12-26T03:30Z",
+      "shortName": "DEN @ GS",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Chase Center",
+      "broadcast": "ABC",
+      "odds": "",
+      "away": {
+        "code": "DEN",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "score": 116,
+        "record": "17-12",
+        "winner": true
+      },
+      "home": {
+        "code": "GS",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "score": 108,
+        "record": "15-16",
+        "winner": false
       }
     }
   ]
