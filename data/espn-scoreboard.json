@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T00:42:15.649Z",
+  "updatedAt": "2026-12-26T01:50:04.979Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -10,74 +10,20 @@
   "errors": [],
   "games": [
     {
-      "id": "401873142",
-      "sport": "NFL",
-      "date": "2026-12-25T21:30Z",
-      "shortName": "BUF @ DEN",
-      "state": "in",
-      "statusText": "1:25 - 4th",
-      "venue": "Empower Field at Mile High",
-      "broadcast": "Netflix",
-      "odds": "",
-      "away": {
-        "code": "BUF",
-        "name": "Buffalo Bills",
-        "shortName": "Bills",
-        "score": 17,
-        "record": "12-2",
-        "winner": false
-      },
-      "home": {
-        "code": "DEN",
-        "name": "Denver Broncos",
-        "shortName": "Broncos",
-        "score": 20,
-        "record": "11-3",
-        "winner": false
-      }
-    },
-    {
-      "id": "401909099",
-      "sport": "NBA",
-      "date": "2026-12-25T22:00Z",
-      "shortName": "PHI @ LAL",
-      "state": "in",
-      "statusText": "36.2 - 4th",
-      "venue": "crypto.com Arena",
-      "broadcast": "ABC",
-      "odds": "",
-      "away": {
-        "code": "PHI",
-        "name": "Philadelphia 76ers",
-        "shortName": "76ers",
-        "score": 124,
-        "record": "19-11",
-        "winner": false
-      },
-      "home": {
-        "code": "LAL",
-        "name": "Los Angeles Lakers",
-        "shortName": "Lakers",
-        "score": 101,
-        "record": "23-7",
-        "winner": false
-      }
-    },
-    {
       "id": "401909100",
       "sport": "NBA",
       "date": "2026-12-26T01:00Z",
       "shortName": "OKC @ MIN",
-      "state": "pre",
-      "statusText": "12/25 - 8:00 PM EST",
+      "state": "in",
+      "statusText": "7:48 - 2nd",
       "venue": "Target Center",
       "broadcast": "ABC",
-      "odds": "MIN -4.5 · O/U 223.5",
+      "odds": "",
       "away": {
         "code": "OKC",
         "name": "Oklahoma City Thunder",
         "shortName": "Thunder",
-        "score": 0,
+        "score": 35,
         "record": "16-14",
         "winner": false
       },
@@ -85,7 +31,7 @@
         "code": "MIN",
         "name": "Minnesota Timberwolves",
         "shortName": "Timberwolves",
-        "score": 0,
+        "score": 44,
         "record": "21-10",
         "winner": false
       }
@@ -95,16 +41,16 @@
       "sport": "NFL",
       "date": "2026-12-26T01:15Z",
       "shortName": "LAR @ SEA",
-      "state": "pre",
-      "statusText": "12/25 - 8:15 PM EST",
+      "state": "in",
+      "statusText": "0:36 - 1st",
       "venue": "Lumen Field",
       "broadcast": "Fox",
-      "odds": "SEA -3.5 · O/U 38.5",
+      "odds": "",
       "away": {
         "code": "LAR",
         "name": "Los Angeles Rams",
         "shortName": "Rams",
-        "score": 0,
+        "score": 7,
         "record": "8-6",
         "winner": false
       },
@@ -112,7 +58,7 @@
         "code": "SEA",
         "name": "Seattle Seahawks",
         "shortName": "Seahawks",
-        "score": 0,
+        "score": 3,
         "record": "9-5",
         "winner": false
       }
@@ -871,6 +817,60 @@
         "score": 131,
         "record": "23-8",
         "winner": true
+      }
+    },
+    {
+      "id": "401873142",
+      "sport": "NFL",
+      "date": "2026-12-25T21:30Z",
+      "shortName": "BUF @ DEN",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Empower Field at Mile High",
+      "broadcast": "Netflix",
+      "odds": "",
+      "away": {
+        "code": "BUF",
+        "name": "Buffalo Bills",
+        "shortName": "Bills",
+        "score": 24,
+        "record": "13-2",
+        "winner": true
+      },
+      "home": {
+        "code": "DEN",
+        "name": "Denver Broncos",
+        "shortName": "Broncos",
+        "score": 20,
+        "record": "11-4",
+        "winner": false
+      }
+    },
+    {
+      "id": "401909099",
+      "sport": "NBA",
+      "date": "2026-12-25T22:00Z",
+      "shortName": "PHI @ LAL",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "crypto.com Arena",
+      "broadcast": "ABC",
+      "odds": "",
+      "away": {
+        "code": "PHI",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "score": 126,
+        "record": "20-11",
+        "winner": true
+      },
+      "home": {
+        "code": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "score": 104,
+        "record": "23-8",
+        "winner": false
       }
     }
   ]
