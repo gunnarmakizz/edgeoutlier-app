@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T14:59:58.452Z",
+  "updatedAt": "2026-12-26T15:33:46.791Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -45,7 +45,7 @@
       "statusText": "12/26 - 6:00 PM EST",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -125 · O/U 5.5",
+      "odds": "FLA -120 · O/U 5.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Lightning",
@@ -207,7 +207,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Grand Casino Arena",
       "broadcast": "ESPN+",
-      "odds": "MIN -205 · O/U 6.5",
+      "odds": "MIN -218 · O/U 6.5",
       "away": {
         "code": "WPG",
         "name": "Winnipeg Jets",
@@ -450,7 +450,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
-      "odds": "NYJ -3 · O/U 41.5",
+      "odds": "NYJ -2.5 · O/U 40.5",
       "away": {
         "code": "NE",
         "name": "New England Patriots",
