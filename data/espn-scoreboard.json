@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T20:01:50.657Z",
+  "updatedAt": "2026-12-26T21:00:01.331Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -10,47 +10,20 @@
   "errors": [],
   "games": [
     {
-      "id": "401910187",
-      "sport": "NBA",
-      "date": "2026-12-26T18:00Z",
-      "shortName": "POR @ WSH",
-      "state": "in",
-      "statusText": "10:15 - 4th",
-      "venue": "Capital One Arena",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "POR",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "score": 86,
-        "record": "17-13",
-        "winner": false
-      },
-      "home": {
-        "code": "WSH",
-        "name": "Washington Wizards",
-        "shortName": "Wizards",
-        "score": 97,
-        "record": "11-20",
-        "winner": false
-      }
-    },
-    {
       "id": "401910188",
       "sport": "NBA",
       "date": "2026-12-26T20:30Z",
       "shortName": "CHA @ ATL",
-      "state": "pre",
-      "statusText": "12/26 - 3:30 PM EST",
+      "state": "in",
+      "statusText": "3:22 - 1st",
       "venue": "State Farm Arena",
       "broadcast": "NBA League Pass",
-      "odds": "ATL -5.5 · O/U 211.5",
+      "odds": "",
       "away": {
         "code": "CHA",
         "name": "Charlotte Hornets",
         "shortName": "Hornets",
-        "score": 0,
+        "score": 27,
         "record": "11-18",
         "winner": false
       },
@@ -58,7 +31,7 @@
         "code": "ATL",
         "name": "Atlanta Hawks",
         "shortName": "Hawks",
-        "score": 0,
+        "score": 32,
         "record": "18-11",
         "winner": false
       }
@@ -126,7 +99,7 @@
       "statusText": "12/26 - 6:00 PM EST",
       "venue": "Barclays Center",
       "broadcast": "NBA League Pass",
-      "odds": "BKN -2.5 · O/U 223.5",
+      "odds": "BKN -1.5 · O/U 223.5",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
@@ -180,7 +153,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Kia Center",
       "broadcast": "NBA League Pass",
-      "odds": "ORL -3.5 · O/U 215.5",
+      "odds": "ORL -3.5 · O/U 216.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Raptors",
@@ -261,7 +234,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Bell Centre",
       "broadcast": "ESPN+",
-      "odds": "MTL -155 · O/U 6.5",
+      "odds": "MTL -148 · O/U 6.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Maple Leafs",
@@ -585,7 +558,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "odds": "TB -3 · O/U 41.5",
+      "odds": "TB -3.5 · O/U 41.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
@@ -951,6 +924,33 @@
         "shortName": "Seahawks",
         "score": 20,
         "record": "10-5",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910187",
+      "sport": "NBA",
+      "date": "2026-12-26T18:00Z",
+      "shortName": "POR @ WSH",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Capital One Arena",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "POR",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "score": 113,
+        "record": "17-14",
+        "winner": false
+      },
+      "home": {
+        "code": "WSH",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "score": 123,
+        "record": "12-20",
         "winner": true
       }
     }
