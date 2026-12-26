@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T07:47:03.282Z",
+  "updatedAt": "2026-12-26T08:36:05.596Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -72,7 +72,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "TD Garden",
       "broadcast": "ESPN+",
-      "odds": "BOS -125 · O/U 6.5",
+      "odds": "BOS -130 · O/U 6.5",
       "away": {
         "code": "NYI",
         "name": "New York Islanders",
@@ -126,7 +126,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Bell Centre",
       "broadcast": "ESPN+",
-      "odds": "MTL -192 · O/U 6.5",
+      "odds": "MTL -185 · O/U 6.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Maple Leafs",
