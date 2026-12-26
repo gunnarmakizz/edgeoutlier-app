@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T03:37:19.972Z",
+  "updatedAt": "2026-12-26T04:39:17.193Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -10,47 +10,20 @@
   "errors": [],
   "games": [
     {
-      "id": "401873143",
-      "sport": "NFL",
-      "date": "2026-12-26T01:15Z",
-      "shortName": "LAR @ SEA",
-      "state": "in",
-      "statusText": "13:08 - 4th",
-      "venue": "Lumen Field",
-      "broadcast": "Fox",
-      "odds": "",
-      "away": {
-        "code": "LAR",
-        "name": "Los Angeles Rams",
-        "shortName": "Rams",
-        "score": 10,
-        "record": "8-6",
-        "winner": false
-      },
-      "home": {
-        "code": "SEA",
-        "name": "Seattle Seahawks",
-        "shortName": "Seahawks",
-        "score": 17,
-        "record": "9-5",
-        "winner": false
-      }
-    },
-    {
       "id": "401909101",
       "sport": "NBA",
       "date": "2026-12-26T03:30Z",
       "shortName": "DEN @ GS",
-      "state": "pre",
-      "statusText": "12/25 - 10:30 PM EST",
+      "state": "in",
+      "statusText": "1:44 - 2nd",
       "venue": "Chase Center",
       "broadcast": "ABC",
-      "odds": "DEN -3.5 · O/U 236.5",
+      "odds": "",
       "away": {
         "code": "DEN",
         "name": "Denver Nuggets",
         "shortName": "Nuggets",
-        "score": 0,
+        "score": 50,
         "record": "16-12",
         "winner": false
       },
@@ -58,7 +31,7 @@
         "code": "GS",
         "name": "Golden State Warriors",
         "shortName": "Warriors",
-        "score": 0,
+        "score": 56,
         "record": "15-15",
         "winner": false
       }
@@ -72,7 +45,7 @@
       "statusText": "12/26 - 4:30 PM EST",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -8.5 · O/U 52.5",
+      "odds": "CIN -8.5 · O/U 53.5",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
@@ -871,6 +844,33 @@
         "score": 107,
         "record": "21-11",
         "winner": false
+      }
+    },
+    {
+      "id": "401873143",
+      "sport": "NFL",
+      "date": "2026-12-26T01:15Z",
+      "shortName": "LAR @ SEA",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Lumen Field",
+      "broadcast": "Fox",
+      "odds": "",
+      "away": {
+        "code": "LAR",
+        "name": "Los Angeles Rams",
+        "shortName": "Rams",
+        "score": 13,
+        "record": "8-7",
+        "winner": false
+      },
+      "home": {
+        "code": "SEA",
+        "name": "Seattle Seahawks",
+        "shortName": "Seahawks",
+        "score": 20,
+        "record": "10-5",
+        "winner": true
       }
     }
   ]
