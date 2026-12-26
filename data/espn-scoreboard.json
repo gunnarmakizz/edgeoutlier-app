@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T18:33:16.479Z",
+  "updatedAt": "2026-12-26T19:29:45.913Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -15,7 +15,7 @@
       "date": "2026-12-26T18:00Z",
       "shortName": "POR @ WSH",
       "state": "in",
-      "statusText": "2:38 - 1st",
+      "statusText": "11:57 - 3rd",
       "venue": "Capital One Arena",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "POR",
         "name": "Portland Trail Blazers",
         "shortName": "Trail Blazers",
-        "score": 19,
+        "score": 56,
         "record": "17-13",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "WSH",
         "name": "Washington Wizards",
         "shortName": "Wizards",
-        "score": 27,
+        "score": 64,
         "record": "11-20",
         "winner": false
       }
@@ -153,7 +153,7 @@
       "statusText": "12/26 - 6:00 PM EST",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -115 · O/U 6.5",
+      "odds": "FLA -110 · O/U 6.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Lightning",
@@ -180,7 +180,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Kia Center",
       "broadcast": "NBA League Pass",
-      "odds": "ORL -3.5 · O/U 216.5",
+      "odds": "ORL -3.5 · O/U 215.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Raptors",
@@ -504,7 +504,7 @@
       "statusText": "12/26 - 10:00 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "ESPN+",
-      "odds": "UTAH -122 · O/U 6.5",
+      "odds": "UTAH -130 · O/U 6.5",
       "away": {
         "code": "UTA",
         "name": "Utah Mammoth",
@@ -585,7 +585,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "odds": "TB -3 · O/U 41.5",
+      "odds": "TB -3.5 · O/U 41.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
