@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T21:32:27.834Z",
+  "updatedAt": "2026-12-26T22:25:36.894Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -15,7 +15,7 @@
       "date": "2026-12-26T20:30Z",
       "shortName": "CHA @ ATL",
       "state": "in",
-      "statusText": "Halftime",
+      "statusText": "8:24 - 4th",
       "venue": "State Farm Arena",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "CHA",
         "name": "Charlotte Hornets",
         "shortName": "Hornets",
-        "score": 62,
+        "score": 97,
         "record": "11-18",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "ATL",
         "name": "Atlanta Hawks",
         "shortName": "Hawks",
-        "score": 66,
+        "score": 96,
         "record": "18-11",
         "winner": false
       }
@@ -41,16 +41,16 @@
       "sport": "NFL",
       "date": "2026-12-26T21:30Z",
       "shortName": "CIN @ IND",
-      "state": "pre",
-      "statusText": "12/26 - 4:30 PM EST",
+      "state": "in",
+      "statusText": "5:44 - 2nd",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -9.5 · O/U 53.5",
+      "odds": "",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
         "shortName": "Bengals",
-        "score": 0,
+        "score": 10,
         "record": "9-5",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "IND",
         "name": "Indianapolis Colts",
         "shortName": "Colts",
-        "score": 0,
+        "score": 13,
         "record": "4-10",
         "winner": false
       }
@@ -68,16 +68,16 @@
       "sport": "NBA",
       "date": "2026-12-26T22:00Z",
       "shortName": "IND @ UTAH",
-      "state": "pre",
-      "statusText": "12/26 - 5:00 PM EST",
+      "state": "in",
+      "statusText": "5:26 - 1st",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
-      "odds": "IND -2.5 · O/U 232.5",
+      "odds": "",
       "away": {
         "code": "IND",
         "name": "Indiana Pacers",
         "shortName": "Pacers",
-        "score": 0,
+        "score": 16,
         "record": "13-17",
         "winner": false
       },
@@ -85,7 +85,7 @@
         "code": "UTAH",
         "name": "Utah Jazz",
         "shortName": "Jazz",
-        "score": 0,
+        "score": 8,
         "record": "8-23",
         "winner": false
       }
@@ -99,7 +99,7 @@
       "statusText": "12/26 - 6:00 PM EST",
       "venue": "Barclays Center",
       "broadcast": "NBA League Pass",
-      "odds": "BKN -1.5 · O/U 223.5",
+      "odds": "BKN -2.5 · O/U 223.5",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
@@ -126,7 +126,7 @@
       "statusText": "12/26 - 6:00 PM EST",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -110 · O/U 6.5",
+      "odds": "FLA -105 · O/U 6.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Lightning",
@@ -207,7 +207,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "KeyBank Center",
       "broadcast": "ESPN+",
-      "odds": "NJ -142 · O/U 6.5",
+      "odds": "NJ -148 · O/U 6.5",
       "away": {
         "code": "NJ",
         "name": "New Jersey Devils",
@@ -531,7 +531,7 @@
       "statusText": "12/26 - 10:30 PM EST",
       "venue": "Intuit Dome",
       "broadcast": "NBA League Pass",
-      "odds": "MEM -9.5 · O/U 221.5",
+      "odds": "MEM -9.5 · O/U 222.5",
       "away": {
         "code": "MEM",
         "name": "Memphis Grizzlies",
