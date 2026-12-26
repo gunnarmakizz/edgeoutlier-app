@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-25T17:43:28.594Z",
+  "updatedAt": "2026-12-26T17:38:30.429Z",
   "eventsFetched": 2,
-  "propsUpdated": 3,
-  "totalProps": 6,
+  "propsUpdated": 1,
+  "totalProps": 7,
   "quota": {
-    "remaining": 429,
-    "used": 71,
+    "remaining": 415,
+    "used": 85,
     "buffer": 80
   },
   "errors": [],
@@ -260,6 +260,48 @@
           "over": -115,
           "under": -114,
           "lastUpdate": "2026-12-25T17:42:24Z"
+        }
+      }
+    },
+    "joe-burrow-cin": {
+      "id": "joe-burrow-cin",
+      "player": "Joe Burrow",
+      "sport": "NFL",
+      "market": "player_pass_yds",
+      "stat": "PASS YDS",
+      "eventId": "ca8982dccb6c3ae01525800317287f02",
+      "awayTeam": "Cincinnati Bengals",
+      "homeTeam": "Indianapolis Colts",
+      "commenceTime": "2026-12-26T21:30:00Z",
+      "fetchedAt": "2026-12-26T17:38:30.429Z",
+      "books": {
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 300.5,
+          "over": -111,
+          "under": -113,
+          "lastUpdate": "2026-12-26T17:38:14Z"
+        },
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 294.5,
+          "over": -113,
+          "under": -113,
+          "lastUpdate": "2026-12-26T17:38:20Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 298.5,
+          "over": -114,
+          "under": -115,
+          "lastUpdate": "2026-12-26T17:37:41Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 297.5,
+          "over": -115,
+          "under": -115,
+          "lastUpdate": "2026-12-26T17:36:08Z"
         }
       }
     }
