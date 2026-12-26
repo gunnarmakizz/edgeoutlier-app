@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T16:28:15.244Z",
+  "updatedAt": "2026-12-26T17:05:01.350Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -18,7 +18,7 @@
       "statusText": "12/26 - 1:00 PM EST",
       "venue": "Capital One Arena",
       "broadcast": "NBA League Pass",
-      "odds": "POR -6.5 · O/U 221.5",
+      "odds": "POR -5.5 · O/U 219.5",
       "away": {
         "code": "POR",
         "name": "Portland Trail Blazers",
@@ -180,7 +180,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Kia Center",
       "broadcast": "NBA League Pass",
-      "odds": "ORL -3.5 · O/U 216.5",
+      "odds": "ORL -3.5 · O/U 215.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Raptors",
@@ -234,7 +234,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "KeyBank Center",
       "broadcast": "ESPN+",
-      "odds": "NJ -142 · O/U 6.5",
+      "odds": "NJ -148 · O/U 6.5",
       "away": {
         "code": "NJ",
         "name": "New Jersey Devils",
@@ -261,7 +261,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Bell Centre",
       "broadcast": "ESPN+",
-      "odds": "MTL -185 · O/U 6.5",
+      "odds": "MTL -155 · O/U 6.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Maple Leafs",
@@ -396,7 +396,7 @@
       "statusText": "12/26 - 8:00 PM EST",
       "venue": "United Center",
       "broadcast": "NBA League Pass",
-      "odds": "DET -4.5 · O/U 223.5",
+      "odds": "DET -4.5 · O/U 224.5",
       "away": {
         "code": "DET",
         "name": "Detroit Pistons",
