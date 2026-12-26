@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-26T11:31:55.694Z",
+  "updatedAt": "2026-12-26T12:36:03.605Z",
   "counts": {
     "NFL": 16,
     "NBA": 5,
@@ -18,7 +18,7 @@
       "statusText": "12/26 - 4:30 PM EST",
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "odds": "CIN -8.5 · O/U 53.5",
+      "odds": "CIN -9.5 · O/U 53.5",
       "away": {
         "code": "CIN",
         "name": "Cincinnati Bengals",
@@ -180,7 +180,7 @@
       "statusText": "12/26 - 7:00 PM EST",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
-      "odds": "NSH -148 · O/U 5.5",
+      "odds": "NSH -142 · O/U 5.5",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
