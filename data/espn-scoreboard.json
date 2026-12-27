@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-27T16:36:15.339Z",
+  "updatedAt": "2026-12-27T17:25:01.799Z",
   "counts": {
     "NFL": 16,
     "NBA": 12,
@@ -207,7 +207,7 @@
       "statusText": "12/27 - 3:30 PM EST",
       "venue": "Toyota Center (Houston)",
       "broadcast": "NBA League Pass",
-      "odds": "HOU -17.5 · O/U 217.5",
+      "odds": "HOU -17.5 · O/U 218.5",
       "away": {
         "code": "OKC",
         "name": "Oklahoma City Thunder",
@@ -342,7 +342,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Kaseya Center",
       "broadcast": "NBA League Pass",
-      "odds": "MIA -9.5 · O/U 218.5",
+      "odds": "MIA -9.5 · O/U 217.5",
       "away": {
         "code": "CHA",
         "name": "Charlotte Hornets",
@@ -450,7 +450,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Nationwide Arena",
       "broadcast": "ESPN+",
-      "odds": "EDM -180 · O/U 6.5",
+      "odds": "EDM -180 · O/U 5.5",
       "away": {
         "code": "EDM",
         "name": "Edmonton Oilers",
@@ -693,7 +693,7 @@
       "statusText": "12/27 - 8:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA League Pass",
-      "odds": "MIN -1.5 · O/U 228.5",
+      "odds": "MIN -1.5 · O/U 229.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
