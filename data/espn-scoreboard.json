@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-27T05:37:10.161Z",
+  "updatedAt": "2026-12-27T06:41:04.114Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -10,87 +10,6 @@
   "errors": [],
   "games": [
     {
-      "id": "401893003",
-      "sport": "NHL",
-      "date": "2026-12-27T03:00Z",
-      "shortName": "UTA @ LA",
-      "state": "in",
-      "statusText": "3:32 - 3rd",
-      "venue": "crypto.com Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "UTA",
-        "name": "Utah Mammoth",
-        "shortName": "Mammoth",
-        "score": 0,
-        "record": "20-14-5",
-        "winner": false
-      },
-      "home": {
-        "code": "LA",
-        "name": "Los Angeles Kings",
-        "shortName": "Kings",
-        "score": 4,
-        "record": "15-17-3",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893004",
-      "sport": "NHL",
-      "date": "2026-12-27T03:00Z",
-      "shortName": "VGK @ SJ",
-      "state": "in",
-      "statusText": "2:09 - OT",
-      "venue": "SAP Center at San Jose",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "VGK",
-        "name": "Vegas Golden Knights",
-        "shortName": "Golden Knights",
-        "score": 3,
-        "record": "20-9-9",
-        "winner": false
-      },
-      "home": {
-        "code": "SJ",
-        "name": "San Jose Sharks",
-        "shortName": "Sharks",
-        "score": 3,
-        "record": "19-18-3",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910194",
-      "sport": "NBA",
-      "date": "2026-12-27T03:30Z",
-      "shortName": "MEM @ LAC",
-      "state": "in",
-      "statusText": "7:57 - 4th",
-      "venue": "Intuit Dome",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "MEM",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "score": 106,
-        "record": "21-11",
-        "winner": false
-      },
-      "home": {
-        "code": "LAC",
-        "name": "LA Clippers",
-        "shortName": "Clippers",
-        "score": 85,
-        "record": "6-23",
-        "winner": false
-      }
-    },
-    {
       "id": "401873146",
       "sport": "NFL",
       "date": "2026-12-27T18:00Z",
@@ -99,7 +18,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "odds": "TB -3.5 · O/U 40.5",
+      "odds": "TB -3 · O/U 40.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
@@ -207,7 +126,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Acrisure Stadium",
       "broadcast": "Fox",
-      "odds": "CAR -3 · O/U 42.5",
+      "odds": "CAR -2.5 · O/U 42.5",
       "away": {
         "code": "CAR",
         "name": "Carolina Panthers",
@@ -952,6 +871,87 @@
         "score": 2,
         "record": "15-20-4",
         "winner": true
+      }
+    },
+    {
+      "id": "401893003",
+      "sport": "NHL",
+      "date": "2026-12-27T03:00Z",
+      "shortName": "UTA @ LA",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "crypto.com Arena",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "UTA",
+        "name": "Utah Mammoth",
+        "shortName": "Mammoth",
+        "score": 0,
+        "record": "20-15-5",
+        "winner": false
+      },
+      "home": {
+        "code": "LA",
+        "name": "Los Angeles Kings",
+        "shortName": "Kings",
+        "score": 4,
+        "record": "16-17-3",
+        "winner": true
+      }
+    },
+    {
+      "id": "401893004",
+      "sport": "NHL",
+      "date": "2026-12-27T03:00Z",
+      "shortName": "VGK @ SJ",
+      "state": "post",
+      "statusText": "Final/SO",
+      "venue": "SAP Center at San Jose",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "VGK",
+        "name": "Vegas Golden Knights",
+        "shortName": "Golden Knights",
+        "score": 3,
+        "record": "20-9-10",
+        "winner": false
+      },
+      "home": {
+        "code": "SJ",
+        "name": "San Jose Sharks",
+        "shortName": "Sharks",
+        "score": 4,
+        "record": "20-18-3",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910194",
+      "sport": "NBA",
+      "date": "2026-12-27T03:30Z",
+      "shortName": "MEM @ LAC",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Intuit Dome",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "MEM",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "score": 122,
+        "record": "22-11",
+        "winner": true
+      },
+      "home": {
+        "code": "LAC",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "score": 100,
+        "record": "6-24",
+        "winner": false
       }
     }
   ]
