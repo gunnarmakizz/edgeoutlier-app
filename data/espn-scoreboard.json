@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-27T17:25:01.799Z",
+  "updatedAt": "2026-12-27T17:57:35.600Z",
   "counts": {
     "NFL": 16,
     "NBA": 12,
@@ -18,7 +18,7 @@
       "statusText": "12/27 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "odds": "TB -3 · O/U 40.5",
+      "odds": "TB -3.5 · O/U 40.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
@@ -180,7 +180,7 @@
       "statusText": "12/27 - 3:00 PM EST",
       "venue": "United Center",
       "broadcast": "ESPN+",
-      "odds": "PHI -148 · O/U 5.5",
+      "odds": "PHI -142 · O/U 5.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia Flyers",
@@ -234,7 +234,7 @@
       "statusText": "12/27 - 4:05 PM EST",
       "venue": "Allegiant Stadium",
       "broadcast": "Fox",
-      "odds": "LV -3 · O/U 51.5",
+      "odds": "LV -3 · O/U 52.5",
       "away": {
         "code": "TEN",
         "name": "Tennessee Titans",
@@ -315,7 +315,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Rocket Arena",
       "broadcast": "NBA League Pass",
-      "odds": "CLE -11.5 · O/U 228.5",
+      "odds": "CLE -9.5 · O/U 228.5",
       "away": {
         "code": "WSH",
         "name": "Washington Wizards",
@@ -342,7 +342,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Kaseya Center",
       "broadcast": "NBA League Pass",
-      "odds": "MIA -9.5 · O/U 217.5",
+      "odds": "MIA -9.5 · O/U 215.5",
       "away": {
         "code": "CHA",
         "name": "Charlotte Hornets",
@@ -369,7 +369,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Madison Square Garden",
       "broadcast": "NBA League Pass",
-      "odds": "NY -11.5 · O/U 212.5",
+      "odds": "NY -10.5 · O/U 212.5",
       "away": {
         "code": "BKN",
         "name": "Brooklyn Nets",
@@ -423,7 +423,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Golden 1 Center",
       "broadcast": "NBA League Pass",
-      "odds": "UTAH -2.5 · O/U 236.5",
+      "odds": "UTAH -2.5 · O/U 235.5",
       "away": {
         "code": "UTAH",
         "name": "Utah Jazz",
@@ -612,7 +612,7 @@
       "statusText": "12/27 - 8:00 PM EST",
       "venue": "Ball Arena",
       "broadcast": "NBA League Pass",
-      "odds": "DEN -10.5 · O/U 232.5",
+      "odds": "DEN -10.5 · O/U 233.5",
       "away": {
         "code": "IND",
         "name": "Indiana Pacers",
@@ -666,7 +666,7 @@
       "statusText": "12/27 - 8:20 PM EST",
       "venue": "AT&T Stadium",
       "broadcast": "NBC",
-      "odds": "JAX -3 · O/U 55.5",
+      "odds": "JAX -3 · O/U 56.5",
       "away": {
         "code": "JAX",
         "name": "Jacksonville Jaguars",
@@ -693,7 +693,7 @@
       "statusText": "12/27 - 8:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA League Pass",
-      "odds": "MIN -1.5 · O/U 229.5",
+      "odds": "MIN -1.5 · O/U 230.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
