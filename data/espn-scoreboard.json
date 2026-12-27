@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-27T18:37:17.456Z",
+  "updatedAt": "2026-12-27T19:30:54.365Z",
   "counts": {
     "NFL": 16,
     "NBA": 12,
@@ -15,7 +15,7 @@
       "date": "2026-12-27T18:00Z",
       "shortName": "TB @ ATL",
       "state": "in",
-      "statusText": "11:18 - 2nd",
+      "statusText": "Halftime",
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "TB",
         "name": "Tampa Bay Buccaneers",
         "shortName": "Buccaneers",
-        "score": 7,
+        "score": 20,
         "record": "5-9",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "ATL",
         "name": "Atlanta Falcons",
         "shortName": "Falcons",
-        "score": 3,
+        "score": 6,
         "record": "4-10",
         "winner": false
       }
@@ -42,7 +42,7 @@
       "date": "2026-12-27T18:00Z",
       "shortName": "LAC @ MIA",
       "state": "in",
-      "statusText": "15:00 - 2nd",
+      "statusText": "Halftime",
       "venue": "Hard Rock Stadium",
       "broadcast": "Fox",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "LAC",
         "name": "Los Angeles Chargers",
         "shortName": "Chargers",
-        "score": 3,
+        "score": 12,
         "record": "2-12",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "MIA",
         "name": "Miami Dolphins",
         "shortName": "Dolphins",
-        "score": 0,
+        "score": 7,
         "record": "1-13",
         "winner": false
       }
@@ -69,7 +69,7 @@
       "date": "2026-12-27T18:00Z",
       "shortName": "ARI @ NO",
       "state": "in",
-      "statusText": "4:25 - 1st",
+      "statusText": "0:12 - 2nd",
       "venue": "Caesars Superdome",
       "broadcast": "Fox",
       "odds": "",
@@ -77,7 +77,7 @@
         "code": "ARI",
         "name": "Arizona Cardinals",
         "shortName": "Cardinals",
-        "score": 3,
+        "score": 13,
         "record": "4-10",
         "winner": false
       },
@@ -85,7 +85,7 @@
         "code": "NO",
         "name": "New Orleans Saints",
         "shortName": "Saints",
-        "score": 7,
+        "score": 21,
         "record": "4-10",
         "winner": false
       }
@@ -96,7 +96,7 @@
       "date": "2026-12-27T18:00Z",
       "shortName": "NE @ NYJ",
       "state": "in",
-      "statusText": "14:59 - 2nd",
+      "statusText": "Halftime",
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
       "odds": "",
@@ -112,7 +112,7 @@
         "code": "NYJ",
         "name": "New York Jets",
         "shortName": "Jets",
-        "score": 7,
+        "score": 17,
         "record": "5-9",
         "winner": false
       }
@@ -123,7 +123,7 @@
       "date": "2026-12-27T18:00Z",
       "shortName": "CAR @ PIT",
       "state": "in",
-      "statusText": "2:49 - 1st",
+      "statusText": "Halftime",
       "venue": "Acrisure Stadium",
       "broadcast": "Fox",
       "odds": "",
@@ -131,7 +131,7 @@
         "code": "CAR",
         "name": "Carolina Panthers",
         "shortName": "Panthers",
-        "score": 0,
+        "score": 7,
         "record": "8-6",
         "winner": false
       },
@@ -150,7 +150,7 @@
       "date": "2026-12-27T18:00Z",
       "shortName": "CLE @ BAL",
       "state": "in",
-      "statusText": "1:24 - 1st",
+      "statusText": "Halftime",
       "venue": "M&T Bank Stadium",
       "broadcast": "CBS",
       "odds": "",
@@ -158,7 +158,7 @@
         "code": "CLE",
         "name": "Cleveland Browns",
         "shortName": "Browns",
-        "score": 3,
+        "score": 6,
         "record": "8-6",
         "winner": false
       },
@@ -166,7 +166,7 @@
         "code": "BAL",
         "name": "Baltimore Ravens",
         "shortName": "Ravens",
-        "score": 7,
+        "score": 13,
         "record": "4-9-1",
         "winner": false
       }
@@ -342,7 +342,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Kaseya Center",
       "broadcast": "NBA League Pass",
-      "odds": "MIA -10.5 · O/U 216.5",
+      "odds": "MIA -9.5 · O/U 216.5",
       "away": {
         "code": "CHA",
         "name": "Charlotte Hornets",
@@ -423,7 +423,7 @@
       "statusText": "12/27 - 6:00 PM EST",
       "venue": "Golden 1 Center",
       "broadcast": "NBA League Pass",
-      "odds": "UTAH -2.5 · O/U 235.5",
+      "odds": "UTAH -2.5 · O/U 234.5",
       "away": {
         "code": "UTAH",
         "name": "Utah Jazz",
@@ -504,7 +504,7 @@
       "statusText": "12/27 - 7:00 PM EST",
       "venue": "Frost Bank Center",
       "broadcast": "NBA League Pass",
-      "odds": "SA -4.5 · O/U 221.5",
+      "odds": "SA -4.5 · O/U 219.5",
       "away": {
         "code": "ATL",
         "name": "Atlanta Hawks",
