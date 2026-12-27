@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-27T06:41:04.114Z",
+  "updatedAt": "2026-12-27T07:46:38.137Z",
   "counts": {
     "NFL": 16,
     "NBA": 8,
@@ -207,7 +207,7 @@
       "statusText": "12/27 - 4:25 PM EST",
       "venue": "Arrowhead Stadium",
       "broadcast": "CBS",
-      "odds": "SF -2.5 · O/U 46.5",
+      "odds": "SF -3 · O/U 46.5",
       "away": {
         "code": "SF",
         "name": "San Francisco 49ers",
