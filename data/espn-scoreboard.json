@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T22:32:13.764Z",
+  "updatedAt": "2026-12-28T23:32:49.754Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -99,7 +99,7 @@
       "statusText": "12/28 - 7:00 PM EST",
       "venue": "Lenovo Center",
       "broadcast": "ESPN+",
-      "odds": "CAR -238 · O/U 5.5",
+      "odds": "CAR -238 · O/U 6.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Lightning",
@@ -126,7 +126,7 @@
       "statusText": "12/28 - 7:30 PM EST",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA League Pass",
-      "odds": "TOR -4.5 · O/U 222.5",
+      "odds": "TOR -4.5 · O/U 223.5",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
@@ -153,7 +153,7 @@
       "statusText": "12/28 - 8:00 PM EST",
       "venue": "TD Garden",
       "broadcast": "NBC",
-      "odds": "BOS -10.5 · O/U 221.5",
+      "odds": "BOS -9.5 · O/U 221.5",
       "away": {
         "code": "CLE",
         "name": "Cleveland Cavaliers",
@@ -288,7 +288,7 @@
       "statusText": "12/28 - 10:30 PM EST",
       "venue": "Ball Arena",
       "broadcast": "NBC",
-      "odds": "DEN -5.5 · O/U 230.5",
+      "odds": "DEN -6.5 · O/U 230.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
