@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T18:39:56.573Z",
+  "updatedAt": "2026-12-28T19:41:37.105Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -14,11 +14,11 @@
       "sport": "NHL",
       "date": "2026-12-28T19:00Z",
       "shortName": "VGK @ MIN",
-      "state": "pre",
-      "statusText": "12/28 - 2:00 PM EST",
+      "state": "in",
+      "statusText": "3:47 - 1st",
       "venue": "Grand Casino Arena",
       "broadcast": "ESPN+",
-      "odds": "MIN -148 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "VGK",
         "name": "Vegas Golden Knights",
@@ -31,7 +31,7 @@
         "code": "MIN",
         "name": "Minnesota Wild",
         "shortName": "Wild",
-        "score": 0,
+        "score": 1,
         "record": "24-9-7",
         "winner": false
       }
@@ -153,7 +153,7 @@
       "statusText": "12/28 - 7:30 PM EST",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA League Pass",
-      "odds": "TOR -3.5 · O/U 222.5",
+      "odds": "TOR -4.5 · O/U 222.5",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
