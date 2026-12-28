@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T17:40:25.953Z",
+  "updatedAt": "2026-12-28T18:39:56.573Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -45,7 +45,7 @@
       "statusText": "12/28 - 7:00 PM EST",
       "venue": "KeyBank Center",
       "broadcast": "ESPN+",
-      "odds": "BUF -142 · O/U 6.5",
+      "odds": "BUF -135 · O/U 6.5",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
@@ -126,7 +126,7 @@
       "statusText": "12/28 - 7:00 PM EST",
       "venue": "Lenovo Center",
       "broadcast": "ESPN+",
-      "odds": "CAR -218 · O/U 6.5",
+      "odds": "CAR -238 · O/U 5.5",
       "away": {
         "code": "TB",
         "name": "Tampa Bay Lightning",
