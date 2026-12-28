@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T04:33:33.121Z",
+  "updatedAt": "2026-12-28T05:54:08.523Z",
   "counts": {
     "NFL": 16,
     "NBA": 12,
@@ -9,33 +9,6 @@
   "totalGames": 35,
   "errors": [],
   "games": [
-    {
-      "id": "401873154",
-      "sport": "NFL",
-      "date": "2026-12-28T01:20Z",
-      "shortName": "JAX @ DAL",
-      "state": "in",
-      "statusText": "1:03 - 4th",
-      "venue": "AT&T Stadium",
-      "broadcast": "NBC",
-      "odds": "",
-      "away": {
-        "code": "JAX",
-        "name": "Jacksonville Jaguars",
-        "shortName": "Jaguars",
-        "score": 30,
-        "record": "10-4",
-        "winner": false
-      },
-      "home": {
-        "code": "DAL",
-        "name": "Dallas Cowboys",
-        "shortName": "Cowboys",
-        "score": 24,
-        "record": "5-9",
-        "winner": false
-      }
-    },
     {
       "id": "401873155",
       "sport": "NFL",
@@ -871,6 +844,33 @@
         "score": 4,
         "record": "19-18-3",
         "winner": true
+      }
+    },
+    {
+      "id": "401873154",
+      "sport": "NFL",
+      "date": "2026-12-28T01:20Z",
+      "shortName": "JAX @ DAL",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "AT&T Stadium",
+      "broadcast": "NBC",
+      "odds": "",
+      "away": {
+        "code": "JAX",
+        "name": "Jacksonville Jaguars",
+        "shortName": "Jaguars",
+        "score": 30,
+        "record": "11-4",
+        "winner": true
+      },
+      "home": {
+        "code": "DAL",
+        "name": "Dallas Cowboys",
+        "shortName": "Cowboys",
+        "score": 24,
+        "record": "5-10",
+        "winner": false
       }
     },
     {
