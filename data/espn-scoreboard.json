@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T20:30:57.405Z",
+  "updatedAt": "2026-12-28T21:31:02.999Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -15,7 +15,7 @@
       "date": "2026-12-28T19:00Z",
       "shortName": "VGK @ MIN",
       "state": "in",
-      "statusText": "6:31 - 2nd",
+      "statusText": "3:33 - 3rd",
       "venue": "Grand Casino Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "VGK",
         "name": "Vegas Golden Knights",
         "shortName": "Golden Knights",
-        "score": 1,
+        "score": 3,
         "record": "20-9-10",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "MIN",
         "name": "Minnesota Wild",
         "shortName": "Wild",
-        "score": 2,
+        "score": 3,
         "record": "24-9-7",
         "winner": false
       }
