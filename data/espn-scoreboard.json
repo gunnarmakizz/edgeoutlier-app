@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T21:31:02.999Z",
+  "updatedAt": "2026-12-28T22:32:13.764Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -10,33 +10,6 @@
   "errors": [],
   "games": [
     {
-      "id": "401893012",
-      "sport": "NHL",
-      "date": "2026-12-28T19:00Z",
-      "shortName": "VGK @ MIN",
-      "state": "in",
-      "statusText": "3:33 - 3rd",
-      "venue": "Grand Casino Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "VGK",
-        "name": "Vegas Golden Knights",
-        "shortName": "Golden Knights",
-        "score": 3,
-        "record": "20-9-10",
-        "winner": false
-      },
-      "home": {
-        "code": "MIN",
-        "name": "Minnesota Wild",
-        "shortName": "Wild",
-        "score": 3,
-        "record": "24-9-7",
-        "winner": false
-      }
-    },
-    {
       "id": "401893013",
       "sport": "NHL",
       "date": "2026-12-29T00:00Z",
@@ -45,7 +18,7 @@
       "statusText": "12/28 - 7:00 PM EST",
       "venue": "KeyBank Center",
       "broadcast": "ESPN+",
-      "odds": "BUF -130 · O/U 6.5",
+      "odds": "BUF -125 · O/U 6.5",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
@@ -315,7 +288,7 @@
       "statusText": "12/28 - 10:30 PM EST",
       "venue": "Ball Arena",
       "broadcast": "NBC",
-      "odds": "DEN -5.5 · O/U 229.5",
+      "odds": "DEN -5.5 · O/U 230.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
@@ -736,6 +709,33 @@
         "score": 24,
         "record": "5-10",
         "winner": false
+      }
+    },
+    {
+      "id": "401893012",
+      "sport": "NHL",
+      "date": "2026-12-28T19:00Z",
+      "shortName": "VGK @ MIN",
+      "state": "post",
+      "statusText": "Final/OT",
+      "venue": "Grand Casino Arena",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "VGK",
+        "name": "Vegas Golden Knights",
+        "shortName": "Golden Knights",
+        "score": 3,
+        "record": "20-9-11",
+        "winner": false
+      },
+      "home": {
+        "code": "MIN",
+        "name": "Minnesota Wild",
+        "shortName": "Wild",
+        "score": 4,
+        "record": "25-9-7",
+        "winner": true
       }
     }
   ]
