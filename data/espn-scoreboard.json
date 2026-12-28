@@ -1,14 +1,230 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T15:42:21.298Z",
+  "updatedAt": "2026-12-28T16:43:08.007Z",
   "counts": {
     "NFL": 16,
-    "NBA": 12,
+    "NBA": 4,
     "NHL": 7
   },
-  "totalGames": 35,
+  "totalGames": 27,
   "errors": [],
   "games": [
+    {
+      "id": "401893012",
+      "sport": "NHL",
+      "date": "2026-12-28T19:00Z",
+      "shortName": "VGK @ MIN",
+      "state": "pre",
+      "statusText": "12/28 - 2:00 PM EST",
+      "venue": "Grand Casino Arena",
+      "broadcast": "ESPN+",
+      "odds": "MIN -148 · O/U 6.5",
+      "away": {
+        "code": "VGK",
+        "name": "Vegas Golden Knights",
+        "shortName": "Golden Knights",
+        "score": 0,
+        "record": "20-9-10",
+        "winner": false
+      },
+      "home": {
+        "code": "MIN",
+        "name": "Minnesota Wild",
+        "shortName": "Wild",
+        "score": 0,
+        "record": "24-9-7",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893013",
+      "sport": "NHL",
+      "date": "2026-12-29T00:00Z",
+      "shortName": "DET @ BUF",
+      "state": "pre",
+      "statusText": "12/28 - 7:00 PM EST",
+      "venue": "KeyBank Center",
+      "broadcast": "ESPN+",
+      "odds": "BUF -142 · O/U 6.5",
+      "away": {
+        "code": "DET",
+        "name": "Detroit Red Wings",
+        "shortName": "Red Wings",
+        "score": 0,
+        "record": "14-19-5",
+        "winner": false
+      },
+      "home": {
+        "code": "BUF",
+        "name": "Buffalo Sabres",
+        "shortName": "Sabres",
+        "score": 0,
+        "record": "20-13-5",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893014",
+      "sport": "NHL",
+      "date": "2026-12-29T00:00Z",
+      "shortName": "NSH @ FLA",
+      "state": "pre",
+      "statusText": "12/28 - 7:00 PM EST",
+      "venue": "Amerant Bank Arena",
+      "broadcast": "ESPN+",
+      "odds": "FLA -175 · O/U 6.5",
+      "away": {
+        "code": "NSH",
+        "name": "Nashville Predators",
+        "shortName": "Predators",
+        "score": 0,
+        "record": "20-10-8",
+        "winner": false
+      },
+      "home": {
+        "code": "FLA",
+        "name": "Florida Panthers",
+        "shortName": "Panthers",
+        "score": 0,
+        "record": "22-11-5",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893015",
+      "sport": "NHL",
+      "date": "2026-12-29T00:00Z",
+      "shortName": "EDM @ WSH",
+      "state": "pre",
+      "statusText": "12/28 - 7:00 PM EST",
+      "venue": "Capital One Arena",
+      "broadcast": "ESPN+",
+      "odds": "WSH -170 · O/U 6.5",
+      "away": {
+        "code": "EDM",
+        "name": "Edmonton Oilers",
+        "shortName": "Oilers",
+        "score": 0,
+        "record": "28-8-4",
+        "winner": false
+      },
+      "home": {
+        "code": "WSH",
+        "name": "Washington Capitals",
+        "shortName": "Capitals",
+        "score": 0,
+        "record": "20-15-0",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893016",
+      "sport": "NHL",
+      "date": "2026-12-29T00:00Z",
+      "shortName": "TB @ CAR",
+      "state": "pre",
+      "statusText": "12/28 - 7:00 PM EST",
+      "venue": "Lenovo Center",
+      "broadcast": "ESPN+",
+      "odds": "CAR -218 · O/U 6.5",
+      "away": {
+        "code": "TB",
+        "name": "Tampa Bay Lightning",
+        "shortName": "Lightning",
+        "score": 0,
+        "record": "20-13-5",
+        "winner": false
+      },
+      "home": {
+        "code": "CAR",
+        "name": "Carolina Hurricanes",
+        "shortName": "Hurricanes",
+        "score": 0,
+        "record": "28-6-3",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910207",
+      "sport": "NBA",
+      "date": "2026-12-29T00:30Z",
+      "shortName": "NO @ TOR",
+      "state": "pre",
+      "statusText": "12/28 - 7:30 PM EST",
+      "venue": "Scotiabank Arena",
+      "broadcast": "NBA League Pass",
+      "odds": "TOR -3.5 · O/U 222.5",
+      "away": {
+        "code": "NO",
+        "name": "New Orleans Pelicans",
+        "shortName": "Pelicans",
+        "score": 0,
+        "record": "8-25",
+        "winner": false
+      },
+      "home": {
+        "code": "TOR",
+        "name": "Toronto Raptors",
+        "shortName": "Raptors",
+        "score": 0,
+        "record": "12-19",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910208",
+      "sport": "NBA",
+      "date": "2026-12-29T01:00Z",
+      "shortName": "CLE @ BOS",
+      "state": "pre",
+      "statusText": "12/28 - 8:00 PM EST",
+      "venue": "TD Garden",
+      "broadcast": "NBC",
+      "odds": "BOS -10.5 · O/U 221.5",
+      "away": {
+        "code": "CLE",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "score": 0,
+        "record": "15-17",
+        "winner": false
+      },
+      "home": {
+        "code": "BOS",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "score": 0,
+        "record": "23-8",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893017",
+      "sport": "NHL",
+      "date": "2026-12-29T01:00Z",
+      "shortName": "SJ @ WPG",
+      "state": "pre",
+      "statusText": "12/28 - 8:00 PM EST",
+      "venue": "Canada Life Centre",
+      "broadcast": "ESPN+",
+      "odds": "WPG -142 · O/U 6.5",
+      "away": {
+        "code": "SJ",
+        "name": "San Jose Sharks",
+        "shortName": "Sharks",
+        "score": 0,
+        "record": "20-18-3",
+        "winner": false
+      },
+      "home": {
+        "code": "WPG",
+        "name": "Winnipeg Jets",
+        "shortName": "Jets",
+        "score": 0,
+        "record": "20-15-5",
+        "winner": false
+      }
+    },
     {
       "id": "401873155",
       "sport": "NFL",
@@ -33,6 +249,87 @@
         "shortName": "Lions",
         "score": 0,
         "record": "11-3",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910209",
+      "sport": "NBA",
+      "date": "2026-12-29T02:00Z",
+      "shortName": "GS @ PHX",
+      "state": "pre",
+      "statusText": "12/28 - 9:00 PM EST",
+      "venue": "Mortgage Matchup Center",
+      "broadcast": "NBA League Pass",
+      "odds": "PHX -9.5 · O/U 219.5",
+      "away": {
+        "code": "GS",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "score": 0,
+        "record": "16-16",
+        "winner": false
+      },
+      "home": {
+        "code": "PHX",
+        "name": "Phoenix Suns",
+        "shortName": "Suns",
+        "score": 0,
+        "record": "15-16",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893018",
+      "sport": "NHL",
+      "date": "2026-12-29T02:30Z",
+      "shortName": "LA @ VAN",
+      "state": "pre",
+      "statusText": "12/28 - 9:30 PM EST",
+      "venue": "Rogers Arena",
+      "broadcast": "ESPN+",
+      "odds": "LA -238 · O/U 6.5",
+      "away": {
+        "code": "LA",
+        "name": "Los Angeles Kings",
+        "shortName": "Kings",
+        "score": 0,
+        "record": "16-17-3",
+        "winner": false
+      },
+      "home": {
+        "code": "VAN",
+        "name": "Vancouver Canucks",
+        "shortName": "Canucks",
+        "score": 0,
+        "record": "8-30-2",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910210",
+      "sport": "NBA",
+      "date": "2026-12-29T03:30Z",
+      "shortName": "MIN @ DEN",
+      "state": "pre",
+      "statusText": "12/28 - 10:30 PM EST",
+      "venue": "Ball Arena",
+      "broadcast": "NBC",
+      "odds": "DEN -5.5 · O/U 231.5",
+      "away": {
+        "code": "MIN",
+        "name": "Minnesota Timberwolves",
+        "shortName": "Timberwolves",
+        "score": 0,
+        "record": "21-12",
+        "winner": false
+      },
+      "home": {
+        "code": "DEN",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "score": 0,
+        "record": "18-12",
         "winner": false
       }
     },
@@ -361,60 +658,6 @@
       }
     },
     {
-      "id": "401893005",
-      "sport": "NHL",
-      "date": "2026-12-27T20:00Z",
-      "shortName": "PHI @ CHI",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "United Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "PHI",
-        "name": "Philadelphia Flyers",
-        "shortName": "Flyers",
-        "score": 1,
-        "record": "15-18-7",
-        "winner": false
-      },
-      "home": {
-        "code": "CHI",
-        "name": "Chicago Blackhawks",
-        "shortName": "Blackhawks",
-        "score": 3,
-        "record": "14-21-2",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910195",
-      "sport": "NBA",
-      "date": "2026-12-27T20:30Z",
-      "shortName": "OKC @ HOU",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Toyota Center (Houston)",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "OKC",
-        "name": "Oklahoma City Thunder",
-        "shortName": "Thunder",
-        "score": 119,
-        "record": "18-14",
-        "winner": true
-      },
-      "home": {
-        "code": "HOU",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "score": 102,
-        "record": "22-9",
-        "winner": false
-      }
-    },
-    {
       "id": "401873152",
       "sport": "NFL",
       "date": "2026-12-27T21:05Z",
@@ -469,384 +712,6 @@
       }
     },
     {
-      "id": "401893007",
-      "sport": "NHL",
-      "date": "2026-12-27T22:00Z",
-      "shortName": "NYR @ STL",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Enterprise Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "NYR",
-        "name": "New York Rangers",
-        "shortName": "Rangers",
-        "score": 4,
-        "record": "20-16-3",
-        "winner": true
-      },
-      "home": {
-        "code": "STL",
-        "name": "St. Louis Blues",
-        "shortName": "Blues",
-        "score": 2,
-        "record": "21-15-4",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910196",
-      "sport": "NBA",
-      "date": "2026-12-27T23:00Z",
-      "shortName": "WSH @ CLE",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Rocket Arena",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "WSH",
-        "name": "Washington Wizards",
-        "shortName": "Wizards",
-        "score": 104,
-        "record": "12-21",
-        "winner": false
-      },
-      "home": {
-        "code": "CLE",
-        "name": "Cleveland Cavaliers",
-        "shortName": "Cavaliers",
-        "score": 123,
-        "record": "15-17",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910197",
-      "sport": "NBA",
-      "date": "2026-12-27T23:00Z",
-      "shortName": "CHA @ MIA",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Kaseya Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "CHA",
-        "name": "Charlotte Hornets",
-        "shortName": "Hornets",
-        "score": 129,
-        "record": "13-18",
-        "winner": true
-      },
-      "home": {
-        "code": "MIA",
-        "name": "Miami Heat",
-        "shortName": "Heat",
-        "score": 123,
-        "record": "20-12",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910198",
-      "sport": "NBA",
-      "date": "2026-12-27T23:00Z",
-      "shortName": "BKN @ NY",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Madison Square Garden",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "BKN",
-        "name": "Brooklyn Nets",
-        "shortName": "Nets",
-        "score": 106,
-        "record": "12-20",
-        "winner": false
-      },
-      "home": {
-        "code": "NY",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "score": 115,
-        "record": "16-16",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910199",
-      "sport": "NBA",
-      "date": "2026-12-27T23:00Z",
-      "shortName": "MIL @ ORL",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Kia Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "MIL",
-        "name": "Milwaukee Bucks",
-        "shortName": "Bucks",
-        "score": 92,
-        "record": "5-28",
-        "winner": false
-      },
-      "home": {
-        "code": "ORL",
-        "name": "Orlando Magic",
-        "shortName": "Magic",
-        "score": 113,
-        "record": "17-14",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910200",
-      "sport": "NBA",
-      "date": "2026-12-27T23:00Z",
-      "shortName": "UTAH @ SAC",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Golden 1 Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "UTAH",
-        "name": "Utah Jazz",
-        "shortName": "Jazz",
-        "score": 122,
-        "record": "9-24",
-        "winner": true
-      },
-      "home": {
-        "code": "SAC",
-        "name": "Sacramento Kings",
-        "shortName": "Kings",
-        "score": 117,
-        "record": "4-26",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893006",
-      "sport": "NHL",
-      "date": "2026-12-27T23:00Z",
-      "shortName": "EDM @ CBJ",
-      "state": "post",
-      "statusText": "Final/OT",
-      "venue": "Nationwide Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "EDM",
-        "name": "Edmonton Oilers",
-        "shortName": "Oilers",
-        "score": 4,
-        "record": "28-8-4",
-        "winner": true
-      },
-      "home": {
-        "code": "CBJ",
-        "name": "Columbus Blue Jackets",
-        "shortName": "Blue Jackets",
-        "score": 3,
-        "record": "18-18-2",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910201",
-      "sport": "NBA",
-      "date": "2026-12-28T00:00Z",
-      "shortName": "POR @ DET",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Little Caesars Arena",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "POR",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "score": 97,
-        "record": "17-15",
-        "winner": false
-      },
-      "home": {
-        "code": "DET",
-        "name": "Detroit Pistons",
-        "shortName": "Pistons",
-        "score": 104,
-        "record": "19-13",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910202",
-      "sport": "NBA",
-      "date": "2026-12-28T00:00Z",
-      "shortName": "ATL @ SA",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Frost Bank Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "ATL",
-        "name": "Atlanta Hawks",
-        "shortName": "Hawks",
-        "score": 96,
-        "record": "18-13",
-        "winner": false
-      },
-      "home": {
-        "code": "SA",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "score": 132,
-        "record": "28-6",
-        "winner": true
-      }
-    },
-    {
-      "id": "401893008",
-      "sport": "NHL",
-      "date": "2026-12-28T00:00Z",
-      "shortName": "DAL @ MTL",
-      "state": "post",
-      "statusText": "Final/OT",
-      "venue": "Bell Centre",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "DAL",
-        "name": "Dallas Stars",
-        "shortName": "Stars",
-        "score": 2,
-        "record": "22-12-3",
-        "winner": false
-      },
-      "home": {
-        "code": "MTL",
-        "name": "Montreal Canadiens",
-        "shortName": "Canadiens",
-        "score": 3,
-        "record": "20-12-8",
-        "winner": true
-      }
-    },
-    {
-      "id": "401893009",
-      "sport": "NHL",
-      "date": "2026-12-28T00:00Z",
-      "shortName": "BOS @ NJ",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Prudential Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "BOS",
-        "name": "Boston Bruins",
-        "shortName": "Bruins",
-        "score": 4,
-        "record": "21-17-1",
-        "winner": true
-      },
-      "home": {
-        "code": "NJ",
-        "name": "New Jersey Devils",
-        "shortName": "Devils",
-        "score": 1,
-        "record": "27-13-0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893010",
-      "sport": "NHL",
-      "date": "2026-12-28T00:00Z",
-      "shortName": "OTT @ NYI",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "UBS Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "OTT",
-        "name": "Ottawa Senators",
-        "shortName": "Senators",
-        "score": 1,
-        "record": "23-11-5",
-        "winner": false
-      },
-      "home": {
-        "code": "NYI",
-        "name": "New York Islanders",
-        "shortName": "Islanders",
-        "score": 2,
-        "record": "19-13-7",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910203",
-      "sport": "NBA",
-      "date": "2026-12-28T01:00Z",
-      "shortName": "IND @ DEN",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Ball Arena",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "IND",
-        "name": "Indiana Pacers",
-        "shortName": "Pacers",
-        "score": 102,
-        "record": "14-18",
-        "winner": false
-      },
-      "home": {
-        "code": "DEN",
-        "name": "Denver Nuggets",
-        "shortName": "Nuggets",
-        "score": 125,
-        "record": "18-12",
-        "winner": true
-      }
-    },
-    {
-      "id": "401893011",
-      "sport": "NHL",
-      "date": "2026-12-28T01:00Z",
-      "shortName": "COL @ ANA",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Honda Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "COL",
-        "name": "Colorado Avalanche",
-        "shortName": "Avalanche",
-        "score": 3,
-        "record": "22-10-5",
-        "winner": false
-      },
-      "home": {
-        "code": "ANA",
-        "name": "Anaheim Ducks",
-        "shortName": "Ducks",
-        "score": 4,
-        "record": "19-18-3",
-        "winner": true
-      }
-    },
-    {
       "id": "401873154",
       "sport": "NFL",
       "date": "2026-12-28T01:20Z",
@@ -871,87 +736,6 @@
         "score": 24,
         "record": "5-10",
         "winner": false
-      }
-    },
-    {
-      "id": "401910204",
-      "sport": "NBA",
-      "date": "2026-12-28T01:30Z",
-      "shortName": "MIN @ GS",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Chase Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "MIN",
-        "name": "Minnesota Timberwolves",
-        "shortName": "Timberwolves",
-        "score": 104,
-        "record": "21-12",
-        "winner": false
-      },
-      "home": {
-        "code": "GS",
-        "name": "Golden State Warriors",
-        "shortName": "Warriors",
-        "score": 105,
-        "record": "16-16",
-        "winner": true
-      }
-    },
-    {
-      "id": "401910205",
-      "sport": "NBA",
-      "date": "2026-12-28T02:00Z",
-      "shortName": "PHI @ LAC",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Intuit Dome",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "PHI",
-        "name": "Philadelphia 76ers",
-        "shortName": "76ers",
-        "score": 119,
-        "record": "21-11",
-        "winner": true
-      },
-      "home": {
-        "code": "LAC",
-        "name": "LA Clippers",
-        "shortName": "Clippers",
-        "score": 117,
-        "record": "6-25",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910206",
-      "sport": "NBA",
-      "date": "2026-12-28T02:00Z",
-      "shortName": "MEM @ LAL",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "crypto.com Arena",
-      "broadcast": "NBA TV",
-      "odds": "",
-      "away": {
-        "code": "MEM",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "score": 98,
-        "record": "22-12",
-        "winner": false
-      },
-      "home": {
-        "code": "LAL",
-        "name": "Los Angeles Lakers",
-        "shortName": "Lakers",
-        "score": 110,
-        "record": "24-8",
-        "winner": true
       }
     }
   ]
