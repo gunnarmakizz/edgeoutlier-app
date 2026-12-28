@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-27T23:58:45.852Z",
+  "updatedAt": "2026-12-28T00:59:26.394Z",
   "counts": {
     "NFL": 16,
     "NBA": 12,
@@ -10,93 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401873152",
-      "sport": "NFL",
-      "date": "2026-12-27T21:05Z",
-      "shortName": "TEN @ LV",
-      "state": "in",
-      "statusText": "2:00 - 4th",
-      "venue": "Allegiant Stadium",
-      "broadcast": "Fox",
-      "odds": "",
-      "away": {
-        "code": "TEN",
-        "name": "Tennessee Titans",
-        "shortName": "Titans",
-        "score": 10,
-        "record": "3-11",
-        "winner": false
-      },
-      "home": {
-        "code": "LV",
-        "name": "Las Vegas Raiders",
-        "shortName": "Raiders",
-        "score": 16,
-        "record": "5-9",
-        "winner": false
-      }
-    },
-    {
-      "id": "401873153",
-      "sport": "NFL",
-      "date": "2026-12-27T21:25Z",
-      "shortName": "SF @ KC",
-      "state": "in",
-      "statusText": "3:50 - 4th",
-      "venue": "Arrowhead Stadium",
-      "broadcast": "CBS",
-      "odds": "",
-      "away": {
-        "code": "SF",
-        "name": "San Francisco 49ers",
-        "shortName": "49ers",
-        "score": 9,
-        "record": "13-1",
-        "winner": false
-      },
-      "home": {
-        "code": "KC",
-        "name": "Kansas City Chiefs",
-        "shortName": "Chiefs",
-        "score": 20,
-        "record": "9-5",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893007",
-      "sport": "NHL",
-      "date": "2026-12-27T22:00Z",
-      "shortName": "NYR @ STL",
-      "state": "in",
-      "statusText": "End of 2nd",
-      "venue": "Enterprise Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "NYR",
-        "name": "New York Rangers",
-        "shortName": "Rangers",
-        "score": 3,
-        "record": "19-16-3",
-        "winner": false
-      },
-      "home": {
-        "code": "STL",
-        "name": "St. Louis Blues",
-        "shortName": "Blues",
-        "score": 1,
-        "record": "21-14-4",
-        "winner": false
-      }
-    },
-    {
       "id": "401910196",
       "sport": "NBA",
       "date": "2026-12-27T23:00Z",
       "shortName": "WSH @ CLE",
       "state": "in",
-      "statusText": "4:25 - 2nd",
+      "statusText": "8:58 - 4th",
       "venue": "Rocket Arena",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -104,7 +23,7 @@
         "code": "WSH",
         "name": "Washington Wizards",
         "shortName": "Wizards",
-        "score": 46,
+        "score": 85,
         "record": "12-20",
         "winner": false
       },
@@ -112,7 +31,7 @@
         "code": "CLE",
         "name": "Cleveland Cavaliers",
         "shortName": "Cavaliers",
-        "score": 41,
+        "score": 98,
         "record": "14-17",
         "winner": false
       }
@@ -123,7 +42,7 @@
       "date": "2026-12-27T23:00Z",
       "shortName": "CHA @ MIA",
       "state": "in",
-      "statusText": "4:22 - 2nd",
+      "statusText": "11:04 - 4th",
       "venue": "Kaseya Center",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -131,7 +50,7 @@
         "code": "CHA",
         "name": "Charlotte Hornets",
         "shortName": "Hornets",
-        "score": 50,
+        "score": 104,
         "record": "12-18",
         "winner": false
       },
@@ -139,7 +58,7 @@
         "code": "MIA",
         "name": "Miami Heat",
         "shortName": "Heat",
-        "score": 62,
+        "score": 89,
         "record": "20-11",
         "winner": false
       }
@@ -150,7 +69,7 @@
       "date": "2026-12-27T23:00Z",
       "shortName": "BKN @ NY",
       "state": "in",
-      "statusText": "5:51 - 2nd",
+      "statusText": "0.0 - 3rd",
       "venue": "Madison Square Garden",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -158,7 +77,7 @@
         "code": "BKN",
         "name": "Brooklyn Nets",
         "shortName": "Nets",
-        "score": 50,
+        "score": 82,
         "record": "12-19",
         "winner": false
       },
@@ -166,7 +85,7 @@
         "code": "NY",
         "name": "New York Knicks",
         "shortName": "Knicks",
-        "score": 44,
+        "score": 87,
         "record": "15-16",
         "winner": false
       }
@@ -177,7 +96,7 @@
       "date": "2026-12-27T23:00Z",
       "shortName": "MIL @ ORL",
       "state": "in",
-      "statusText": "4:58 - 2nd",
+      "statusText": "10:28 - 4th",
       "venue": "Kia Center",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -185,7 +104,7 @@
         "code": "MIL",
         "name": "Milwaukee Bucks",
         "shortName": "Bucks",
-        "score": 38,
+        "score": 72,
         "record": "5-27",
         "winner": false
       },
@@ -193,7 +112,7 @@
         "code": "ORL",
         "name": "Orlando Magic",
         "shortName": "Magic",
-        "score": 46,
+        "score": 88,
         "record": "16-14",
         "winner": false
       }
@@ -204,7 +123,7 @@
       "date": "2026-12-27T23:00Z",
       "shortName": "UTAH @ SAC",
       "state": "in",
-      "statusText": "4:08 - 2nd",
+      "statusText": "9:35 - 4th",
       "venue": "Golden 1 Center",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -212,7 +131,7 @@
         "code": "UTAH",
         "name": "Utah Jazz",
         "shortName": "Jazz",
-        "score": 65,
+        "score": 99,
         "record": "8-24",
         "winner": false
       },
@@ -220,7 +139,7 @@
         "code": "SAC",
         "name": "Sacramento Kings",
         "shortName": "Kings",
-        "score": 46,
+        "score": 99,
         "record": "4-25",
         "winner": false
       }
@@ -231,7 +150,7 @@
       "date": "2026-12-27T23:00Z",
       "shortName": "EDM @ CBJ",
       "state": "in",
-      "statusText": "End of 1st",
+      "statusText": "16:09 - 3rd",
       "venue": "Nationwide Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -239,7 +158,7 @@
         "code": "EDM",
         "name": "Edmonton Oilers",
         "shortName": "Oilers",
-        "score": 1,
+        "score": 2,
         "record": "27-8-4",
         "winner": false
       },
@@ -247,7 +166,7 @@
         "code": "CBJ",
         "name": "Columbus Blue Jackets",
         "shortName": "Blue Jackets",
-        "score": 1,
+        "score": 2,
         "record": "18-18-1",
         "winner": false
       }
@@ -257,16 +176,16 @@
       "sport": "NBA",
       "date": "2026-12-28T00:00Z",
       "shortName": "POR @ DET",
-      "state": "pre",
-      "statusText": "12/27 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "7:03 - 2nd",
       "venue": "Little Caesars Arena",
       "broadcast": "NBA League Pass",
-      "odds": "DET -1.5 · O/U 219.5",
+      "odds": "",
       "away": {
         "code": "POR",
         "name": "Portland Trail Blazers",
         "shortName": "Trail Blazers",
-        "score": 0,
+        "score": 20,
         "record": "17-14",
         "winner": false
       },
@@ -274,7 +193,7 @@
         "code": "DET",
         "name": "Detroit Pistons",
         "shortName": "Pistons",
-        "score": 0,
+        "score": 48,
         "record": "18-13",
         "winner": false
       }
@@ -284,16 +203,16 @@
       "sport": "NBA",
       "date": "2026-12-28T00:00Z",
       "shortName": "ATL @ SA",
-      "state": "pre",
-      "statusText": "12/27 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "1:58 - 2nd",
       "venue": "Frost Bank Center",
       "broadcast": "NBA League Pass",
-      "odds": "SA -5.5 · O/U 218.5",
+      "odds": "",
       "away": {
         "code": "ATL",
         "name": "Atlanta Hawks",
         "shortName": "Hawks",
-        "score": 0,
+        "score": 36,
         "record": "18-12",
         "winner": false
       },
@@ -301,7 +220,7 @@
         "code": "SA",
         "name": "San Antonio Spurs",
         "shortName": "Spurs",
-        "score": 0,
+        "score": 63,
         "record": "27-6",
         "winner": false
       }
@@ -311,16 +230,16 @@
       "sport": "NHL",
       "date": "2026-12-28T00:00Z",
       "shortName": "DAL @ MTL",
-      "state": "pre",
-      "statusText": "12/27 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Bell Centre",
       "broadcast": "ESPN+",
-      "odds": "DAL -135 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "DAL",
         "name": "Dallas Stars",
         "shortName": "Stars",
-        "score": 0,
+        "score": 1,
         "record": "22-12-2",
         "winner": false
       },
@@ -328,7 +247,7 @@
         "code": "MTL",
         "name": "Montreal Canadiens",
         "shortName": "Canadiens",
-        "score": 0,
+        "score": 1,
         "record": "19-12-8",
         "winner": false
       }
@@ -338,16 +257,16 @@
       "sport": "NHL",
       "date": "2026-12-28T00:00Z",
       "shortName": "BOS @ NJ",
-      "state": "pre",
-      "statusText": "12/27 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Prudential Center",
       "broadcast": "ESPN+",
-      "odds": "NJ -198 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "BOS",
         "name": "Boston Bruins",
         "shortName": "Bruins",
-        "score": 0,
+        "score": 1,
         "record": "20-17-1",
         "winner": false
       },
@@ -355,7 +274,7 @@
         "code": "NJ",
         "name": "New Jersey Devils",
         "shortName": "Devils",
-        "score": 0,
+        "score": 1,
         "record": "27-12-0",
         "winner": false
       }
@@ -365,16 +284,16 @@
       "sport": "NHL",
       "date": "2026-12-28T00:00Z",
       "shortName": "OTT @ NYI",
-      "state": "pre",
-      "statusText": "12/27 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "UBS Arena",
       "broadcast": "ESPN+",
-      "odds": "OTT -198 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "OTT",
         "name": "Ottawa Senators",
         "shortName": "Senators",
-        "score": 0,
+        "score": 1,
         "record": "23-10-5",
         "winner": false
       },
@@ -396,7 +315,7 @@
       "statusText": "12/27 - 8:00 PM EST",
       "venue": "Ball Arena",
       "broadcast": "NBA League Pass",
-      "odds": "DEN -11.5 · O/U 231.5",
+      "odds": "DEN -12.5 · O/U 231.5",
       "away": {
         "code": "IND",
         "name": "Indiana Pacers",
@@ -477,7 +396,7 @@
       "statusText": "12/27 - 8:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA League Pass",
-      "odds": "GS -1.5 · O/U 229.5",
+      "odds": "GS -1.5 · O/U 230.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
@@ -504,7 +423,7 @@
       "statusText": "12/27 - 9:00 PM EST",
       "venue": "Intuit Dome",
       "broadcast": "NBA League Pass",
-      "odds": "PHI -9.5 · O/U 219.5",
+      "odds": "PHI -10.5 · O/U 220.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -531,7 +450,7 @@
       "statusText": "12/27 - 9:00 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "NBA TV",
-      "odds": "LAL -2.5 · O/U 222.5",
+      "odds": "MEM -1.5 · O/U 220.5",
       "away": {
         "code": "MEM",
         "name": "Memphis Grizzlies",
@@ -951,6 +870,87 @@
         "shortName": "Rockets",
         "score": 102,
         "record": "22-9",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873152",
+      "sport": "NFL",
+      "date": "2026-12-27T21:05Z",
+      "shortName": "TEN @ LV",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Allegiant Stadium",
+      "broadcast": "Fox",
+      "odds": "",
+      "away": {
+        "code": "TEN",
+        "name": "Tennessee Titans",
+        "shortName": "Titans",
+        "score": 10,
+        "record": "3-12",
+        "winner": false
+      },
+      "home": {
+        "code": "LV",
+        "name": "Las Vegas Raiders",
+        "shortName": "Raiders",
+        "score": 16,
+        "record": "6-9",
+        "winner": true
+      }
+    },
+    {
+      "id": "401873153",
+      "sport": "NFL",
+      "date": "2026-12-27T21:25Z",
+      "shortName": "SF @ KC",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Arrowhead Stadium",
+      "broadcast": "CBS",
+      "odds": "",
+      "away": {
+        "code": "SF",
+        "name": "San Francisco 49ers",
+        "shortName": "49ers",
+        "score": 9,
+        "record": "13-2",
+        "winner": false
+      },
+      "home": {
+        "code": "KC",
+        "name": "Kansas City Chiefs",
+        "shortName": "Chiefs",
+        "score": 20,
+        "record": "10-5",
+        "winner": true
+      }
+    },
+    {
+      "id": "401893007",
+      "sport": "NHL",
+      "date": "2026-12-27T22:00Z",
+      "shortName": "NYR @ STL",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Enterprise Center",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "NYR",
+        "name": "New York Rangers",
+        "shortName": "Rangers",
+        "score": 4,
+        "record": "20-16-3",
+        "winner": true
+      },
+      "home": {
+        "code": "STL",
+        "name": "St. Louis Blues",
+        "shortName": "Blues",
+        "score": 2,
+        "record": "21-15-4",
         "winner": false
       }
     }
