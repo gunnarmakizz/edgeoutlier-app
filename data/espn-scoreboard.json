@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T19:41:37.105Z",
+  "updatedAt": "2026-12-28T20:30:57.405Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -15,7 +15,7 @@
       "date": "2026-12-28T19:00Z",
       "shortName": "VGK @ MIN",
       "state": "in",
-      "statusText": "3:47 - 1st",
+      "statusText": "6:31 - 2nd",
       "venue": "Grand Casino Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "VGK",
         "name": "Vegas Golden Knights",
         "shortName": "Golden Knights",
-        "score": 0,
+        "score": 1,
         "record": "20-9-10",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "MIN",
         "name": "Minnesota Wild",
         "shortName": "Wild",
-        "score": 1,
+        "score": 2,
         "record": "24-9-7",
         "winner": false
       }
@@ -45,7 +45,7 @@
       "statusText": "12/28 - 7:00 PM EST",
       "venue": "KeyBank Center",
       "broadcast": "ESPN+",
-      "odds": "BUF -135 · O/U 6.5",
+      "odds": "BUF -130 · O/U 6.5",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
@@ -315,7 +315,7 @@
       "statusText": "12/28 - 10:30 PM EST",
       "venue": "Ball Arena",
       "broadcast": "NBC",
-      "odds": "DEN -5.5 · O/U 231.5",
+      "odds": "DEN -5.5 · O/U 229.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
