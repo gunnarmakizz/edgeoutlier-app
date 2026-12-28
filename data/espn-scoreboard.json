@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-28T14:50:47.241Z",
+  "updatedAt": "2026-12-28T15:42:21.298Z",
   "counts": {
     "NFL": 16,
     "NBA": 12,
@@ -18,7 +18,7 @@
       "statusText": "12/28 - 8:15 PM EST",
       "venue": "Ford Field",
       "broadcast": "ESPN",
-      "odds": "DET -6.5 · O/U 50.5",
+      "odds": "DET -7 · O/U 50.5",
       "away": {
         "code": "NYG",
         "name": "New York Giants",
