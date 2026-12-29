@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T03:22:07.960Z",
+  "updatedAt": "2026-12-29T05:24:52.898Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -10,128 +10,20 @@
   "errors": [],
   "games": [
     {
-      "id": "401910208",
-      "sport": "NBA",
-      "date": "2026-12-29T01:00Z",
-      "shortName": "CLE @ BOS",
-      "state": "in",
-      "statusText": "7:04 - 4th",
-      "venue": "TD Garden",
-      "broadcast": "NBC",
-      "odds": "",
-      "away": {
-        "code": "CLE",
-        "name": "Cleveland Cavaliers",
-        "shortName": "Cavaliers",
-        "score": 100,
-        "record": "15-17",
-        "winner": false
-      },
-      "home": {
-        "code": "BOS",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "score": 118,
-        "record": "23-8",
-        "winner": false
-      }
-    },
-    {
-      "id": "401873155",
-      "sport": "NFL",
-      "date": "2026-12-29T01:15Z",
-      "shortName": "NYG @ DET",
-      "state": "in",
-      "statusText": "3:12 - 3rd",
-      "venue": "Ford Field",
-      "broadcast": "ESPN",
-      "odds": "",
-      "away": {
-        "code": "NYG",
-        "name": "New York Giants",
-        "shortName": "Giants",
-        "score": 0,
-        "record": "8-5-1",
-        "winner": false
-      },
-      "home": {
-        "code": "DET",
-        "name": "Detroit Lions",
-        "shortName": "Lions",
-        "score": 14,
-        "record": "11-3",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910209",
-      "sport": "NBA",
-      "date": "2026-12-29T02:00Z",
-      "shortName": "GS @ PHX",
-      "state": "in",
-      "statusText": "11:57 - 3rd",
-      "venue": "Mortgage Matchup Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "GS",
-        "name": "Golden State Warriors",
-        "shortName": "Warriors",
-        "score": 47,
-        "record": "16-16",
-        "winner": false
-      },
-      "home": {
-        "code": "PHX",
-        "name": "Phoenix Suns",
-        "shortName": "Suns",
-        "score": 60,
-        "record": "15-16",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893018",
-      "sport": "NHL",
-      "date": "2026-12-29T02:30Z",
-      "shortName": "LA @ VAN",
-      "state": "in",
-      "statusText": "1:06 - 1st",
-      "venue": "Rogers Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "LA",
-        "name": "Los Angeles Kings",
-        "shortName": "Kings",
-        "score": 1,
-        "record": "16-17-3",
-        "winner": false
-      },
-      "home": {
-        "code": "VAN",
-        "name": "Vancouver Canucks",
-        "shortName": "Canucks",
-        "score": 2,
-        "record": "8-30-2",
-        "winner": false
-      }
-    },
-    {
       "id": "401910210",
       "sport": "NBA",
       "date": "2026-12-29T03:30Z",
       "shortName": "MIN @ DEN",
-      "state": "pre",
-      "statusText": "12/28 - 10:30 PM EST",
+      "state": "in",
+      "statusText": "2:33 - 3rd",
       "venue": "Ball Arena",
       "broadcast": "NBC",
-      "odds": "DEN -6.5 · O/U 230.5",
+      "odds": "",
       "away": {
         "code": "MIN",
         "name": "Minnesota Timberwolves",
         "shortName": "Timberwolves",
-        "score": 0,
+        "score": 83,
         "record": "21-12",
         "winner": false
       },
@@ -139,7 +31,7 @@
         "code": "DEN",
         "name": "Denver Nuggets",
         "shortName": "Nuggets",
-        "score": 0,
+        "score": 69,
         "record": "18-12",
         "winner": false
       }
@@ -712,6 +604,33 @@
       }
     },
     {
+      "id": "401910208",
+      "sport": "NBA",
+      "date": "2026-12-29T01:00Z",
+      "shortName": "CLE @ BOS",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "TD Garden",
+      "broadcast": "NBC",
+      "odds": "",
+      "away": {
+        "code": "CLE",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "score": 120,
+        "record": "15-18",
+        "winner": false
+      },
+      "home": {
+        "code": "BOS",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "score": 134,
+        "record": "24-8",
+        "winner": true
+      }
+    },
+    {
       "id": "401893017",
       "sport": "NHL",
       "date": "2026-12-29T01:00Z",
@@ -735,6 +654,87 @@
         "shortName": "Jets",
         "score": 0,
         "record": "20-16-5",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873155",
+      "sport": "NFL",
+      "date": "2026-12-29T01:15Z",
+      "shortName": "NYG @ DET",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Ford Field",
+      "broadcast": "ESPN",
+      "odds": "",
+      "away": {
+        "code": "NYG",
+        "name": "New York Giants",
+        "shortName": "Giants",
+        "score": 10,
+        "record": "8-6-1",
+        "winner": false
+      },
+      "home": {
+        "code": "DET",
+        "name": "Detroit Lions",
+        "shortName": "Lions",
+        "score": 17,
+        "record": "12-3",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910209",
+      "sport": "NBA",
+      "date": "2026-12-29T02:00Z",
+      "shortName": "GS @ PHX",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Mortgage Matchup Center",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "GS",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "score": 107,
+        "record": "16-17",
+        "winner": false
+      },
+      "home": {
+        "code": "PHX",
+        "name": "Phoenix Suns",
+        "shortName": "Suns",
+        "score": 110,
+        "record": "16-16",
+        "winner": true
+      }
+    },
+    {
+      "id": "401893018",
+      "sport": "NHL",
+      "date": "2026-12-29T02:30Z",
+      "shortName": "LA @ VAN",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Rogers Arena",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "LA",
+        "name": "Los Angeles Kings",
+        "shortName": "Kings",
+        "score": 3,
+        "record": "17-17-3",
+        "winner": true
+      },
+      "home": {
+        "code": "VAN",
+        "name": "Vancouver Canucks",
+        "shortName": "Canucks",
+        "score": 2,
+        "record": "8-31-2",
         "winner": false
       }
     }
