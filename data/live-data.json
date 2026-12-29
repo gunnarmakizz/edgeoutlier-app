@@ -1,91 +1,16 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-29T01:12:54.342Z",
+  "updatedAt": "2026-12-29T16:44:38.512Z",
   "quota": {
-    "remaining": 379,
-    "used": 121
+    "remaining": 373,
+    "used": 127
   },
   "counts": {
-    "NFL": 17,
-    "NBA": 10,
-    "NHL": 17
+    "NFL": 16,
+    "NBA": 9,
+    "NHL": 16
   },
   "games": [
-    {
-      "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "sport": "NFL",
-      "homeTeam": "Detroit Lions",
-      "awayTeam": "New York Giants",
-      "commenceTime": "2026-12-29T01:18:00Z",
-      "completed": false,
-      "scores": null,
-      "lastUpdate": "2026-12-29T01:12:44Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Detroit Lions": -340,
-            "New York Giants": 274
-          }
-        },
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Detroit Lions": -340,
-            "New York Giants": 275
-          }
-        },
-        "betus": {
-          "title": "BetUS",
-          "h2h": {
-            "Detroit Lions": -325,
-            "New York Giants": 265
-          }
-        },
-        "betonlineag": {
-          "title": "BetOnline.ag",
-          "h2h": {
-            "Detroit Lions": -365,
-            "New York Giants": 292
-          }
-        },
-        "lowvig": {
-          "title": "LowVig.ag",
-          "h2h": {
-            "Detroit Lions": -370,
-            "New York Giants": 296
-          }
-        },
-        "betrivers": {
-          "title": "BetRivers",
-          "h2h": {
-            "Detroit Lions": -335,
-            "New York Giants": 255
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Detroit Lions": -350,
-            "New York Giants": 275
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Detroit Lions": -348,
-            "New York Giants": 275
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Detroit Lions": -350,
-            "New York Giants": 275
-          }
-        }
-      }
-    },
     {
       "id": "be268ce293cf4fad1c0c867a3ca4c257",
       "sport": "NFL",
@@ -99,8 +24,8 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Baltimore Ravens": 330,
-            "Cincinnati Bengals": -421
+            "Baltimore Ravens": 359,
+            "Cincinnati Bengals": -463
           }
         },
         "betus": {
@@ -141,14 +66,14 @@
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Baltimore Ravens": 300,
-            "Cincinnati Bengals": -410
+            "Baltimore Ravens": 339,
+            "Cincinnati Bengals": -463
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Baltimore Ravens": 340,
+            "Baltimore Ravens": 360,
             "Cincinnati Bengals": -450
           }
         },
@@ -174,50 +99,64 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Jacksonville Jaguars": -305,
-            "Washington Commanders": 248
+            "Jacksonville Jaguars": -293,
+            "Washington Commanders": 239
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Jacksonville Jaguars": -330,
-            "Washington Commanders": 270
+            "Jacksonville Jaguars": -280,
+            "Washington Commanders": 235
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Jacksonville Jaguars": -335,
-            "Washington Commanders": 270
+            "Jacksonville Jaguars": -300,
+            "Washington Commanders": 245
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Jacksonville Jaguars": -290,
+            "Washington Commanders": 237
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Jacksonville Jaguars": -290,
+            "Washington Commanders": 237
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Jacksonville Jaguars": -360,
-            "Washington Commanders": 270
+            "Jacksonville Jaguars": -335,
+            "Washington Commanders": 255
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Jacksonville Jaguars": -319,
-            "Washington Commanders": 248
+            "Jacksonville Jaguars": -285,
+            "Washington Commanders": 224
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Jacksonville Jaguars": -325,
-            "Washington Commanders": 260
+            "Jacksonville Jaguars": -295,
+            "Washington Commanders": 240
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Jacksonville Jaguars": -310,
-            "Washington Commanders": 255
+            "Jacksonville Jaguars": -290,
+            "Washington Commanders": 240
           }
         }
       }
@@ -235,57 +174,57 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Kansas City Chiefs": -346,
-            "Los Angeles Chargers": 278
+            "Kansas City Chiefs": -315,
+            "Los Angeles Chargers": 256
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Kansas City Chiefs": -350,
-            "Los Angeles Chargers": 280
+            "Kansas City Chiefs": -335,
+            "Los Angeles Chargers": 272
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Kansas City Chiefs": -390,
-            "Los Angeles Chargers": 310
+            "Kansas City Chiefs": -375,
+            "Los Angeles Chargers": 300
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Kansas City Chiefs": -350,
-            "Los Angeles Chargers": 280
+            "Kansas City Chiefs": -335,
+            "Los Angeles Chargers": 270
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Kansas City Chiefs": -350,
-            "Los Angeles Chargers": 280
+            "Kansas City Chiefs": -335,
+            "Los Angeles Chargers": 270
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
             "Kansas City Chiefs": -335,
-            "Los Angeles Chargers": 255
+            "Los Angeles Chargers": 250
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Kansas City Chiefs": -340,
-            "Los Angeles Chargers": 260
+            "Kansas City Chiefs": -348,
+            "Los Angeles Chargers": 259
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Kansas City Chiefs": -350,
-            "Los Angeles Chargers": 280
+            "Kansas City Chiefs": -325,
+            "Los Angeles Chargers": 270
           }
         },
         "bovada": {
@@ -317,29 +256,29 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Atlanta Falcons": 142,
-            "New Orleans Saints": -168
+            "Atlanta Falcons": 138,
+            "New Orleans Saints": -164
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Atlanta Falcons": 142,
-            "New Orleans Saints": -165
+            "Atlanta Falcons": 138,
+            "New Orleans Saints": -160
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Atlanta Falcons": 145,
-            "New Orleans Saints": -165
+            "Atlanta Falcons": 140,
+            "New Orleans Saints": -160
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Atlanta Falcons": 145,
-            "New Orleans Saints": -165
+            "Atlanta Falcons": 140,
+            "New Orleans Saints": -160
           }
         },
         "betrivers": {
@@ -352,15 +291,15 @@
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Atlanta Falcons": 131,
-            "New Orleans Saints": -162
+            "Atlanta Falcons": 135,
+            "New Orleans Saints": -166
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Atlanta Falcons": 138,
-            "New Orleans Saints": -165
+            "Atlanta Falcons": 135,
+            "New Orleans Saints": -160
           }
         },
         "bovada": {
@@ -385,15 +324,15 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Buffalo Bills": -1560,
+            "Buffalo Bills": -1580,
             "Miami Dolphins": 900
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Buffalo Bills": -2000,
-            "Miami Dolphins": 1040
+            "Buffalo Bills": -1800,
+            "Miami Dolphins": 980
           }
         },
         "betus": {
@@ -427,7 +366,7 @@
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Buffalo Bills": -2039,
+            "Buffalo Bills": -2019,
             "Miami Dolphins": 967
           }
         },
@@ -441,8 +380,8 @@
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Buffalo Bills": -1900,
-            "Miami Dolphins": 975
+            "Buffalo Bills": -2000,
+            "Miami Dolphins": 1000
           }
         }
       }
@@ -460,8 +399,8 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Carolina Panthers": 142,
-            "Seattle Seahawks": -168
+            "Carolina Panthers": 145,
+            "Seattle Seahawks": -172
           }
         },
         "betus": {
@@ -474,8 +413,8 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Carolina Panthers": 150,
-            "Seattle Seahawks": -178
+            "Carolina Panthers": 146,
+            "Seattle Seahawks": -174
           }
         },
         "lowvig": {
@@ -496,14 +435,14 @@
           "title": "BetRivers",
           "h2h": {
             "Carolina Panthers": 145,
-            "Seattle Seahawks": -180
+            "Seattle Seahawks": -182
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Carolina Panthers": 147,
-            "Seattle Seahawks": -182
+            "Carolina Panthers": 145,
+            "Seattle Seahawks": -180
           }
         },
         "betmgm": {
@@ -516,8 +455,8 @@
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Carolina Panthers": 155,
-            "Seattle Seahawks": -180
+            "Carolina Panthers": 150,
+            "Seattle Seahawks": -175
           }
         }
       }
@@ -536,49 +475,49 @@
           "title": "DraftKings",
           "h2h": {
             "Cleveland Browns": -227,
-            "Indianapolis Colts": 188
+            "Indianapolis Colts": 189
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Cleveland Browns": -235,
-            "Indianapolis Colts": 194
+            "Cleveland Browns": -250,
+            "Indianapolis Colts": 205
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Cleveland Browns": -245,
-            "Indianapolis Colts": 205
+            "Cleveland Browns": -225,
+            "Indianapolis Colts": 190
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Cleveland Browns": -245,
-            "Indianapolis Colts": 203
+            "Cleveland Browns": -225,
+            "Indianapolis Colts": 189
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Cleveland Browns": -245,
-            "Indianapolis Colts": 203
+            "Cleveland Browns": -225,
+            "Indianapolis Colts": 189
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
             "Cleveland Browns": -245,
-            "Indianapolis Colts": 195
+            "Indianapolis Colts": 190
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Cleveland Browns": -232,
-            "Indianapolis Colts": 185
+            "Cleveland Browns": -240,
+            "Indianapolis Colts": 190
           }
         },
         "betmgm": {
@@ -610,36 +549,57 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Dallas Cowboys": -154,
-            "New York Giants": 130
+            "Dallas Cowboys": -160,
+            "New York Giants": 135
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Dallas Cowboys": -156,
-            "New York Giants": 132
+            "Dallas Cowboys": -164,
+            "New York Giants": 138
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Dallas Cowboys": -165,
+            "New York Giants": 142
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Dallas Cowboys": -165,
+            "New York Giants": 145
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Dallas Cowboys": -165,
+            "New York Giants": 145
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Dallas Cowboys": -155,
-            "New York Giants": 125
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Dallas Cowboys": -158,
-            "New York Giants": 129
+            "Dallas Cowboys": -162,
+            "New York Giants": 130
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Dallas Cowboys": -155,
-            "New York Giants": 130
+            "Dallas Cowboys": -175,
+            "New York Giants": 140
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Dallas Cowboys": -168,
+            "New York Giants": 143
           }
         }
       }
@@ -657,15 +617,15 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Los Angeles Rams": -190,
-            "Tampa Bay Buccaneers": 160
+            "Los Angeles Rams": -189,
+            "Tampa Bay Buccaneers": 159
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Los Angeles Rams": -196,
-            "Tampa Bay Buccaneers": 164
+            "Los Angeles Rams": -205,
+            "Tampa Bay Buccaneers": 172
           }
         },
         "betus": {
@@ -699,8 +659,8 @@
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Los Angeles Rams": -204,
-            "Tampa Bay Buccaneers": 163
+            "Los Angeles Rams": -206,
+            "Tampa Bay Buccaneers": 165
           }
         },
         "betmgm": {
@@ -739,29 +699,29 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Minnesota Vikings": -210,
-            "New York Jets": 176
+            "Minnesota Vikings": -215,
+            "New York Jets": 180
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Minnesota Vikings": -210,
-            "New York Jets": 180
+            "Minnesota Vikings": -225,
+            "New York Jets": 190
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Minnesota Vikings": -210,
-            "New York Jets": 180
+            "Minnesota Vikings": -225,
+            "New York Jets": 189
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Minnesota Vikings": -210,
-            "New York Jets": 180
+            "Minnesota Vikings": -225,
+            "New York Jets": 189
           }
         },
         "betrivers": {
@@ -774,15 +734,15 @@
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Minnesota Vikings": -222,
-            "New York Jets": 177
+            "Minnesota Vikings": -224,
+            "New York Jets": 179
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Minnesota Vikings": -210,
-            "New York Jets": 175
+            "Minnesota Vikings": -220,
+            "New York Jets": 180
           }
         },
         "bovada": {
@@ -807,8 +767,8 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Pittsburgh Steelers": -124,
-            "Tennessee Titans": 105
+            "Pittsburgh Steelers": -126,
+            "Tennessee Titans": 107
           }
         },
         "betus": {
@@ -821,8 +781,8 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Pittsburgh Steelers": -122,
-            "Tennessee Titans": 104
+            "Pittsburgh Steelers": -126,
+            "Tennessee Titans": 108
           }
         },
         "betonlineag": {
@@ -842,15 +802,15 @@
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Pittsburgh Steelers": -127,
-            "Tennessee Titans": 102
+            "Pittsburgh Steelers": -130,
+            "Tennessee Titans": 106
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Pittsburgh Steelers": -125,
-            "Tennessee Titans": 102
+            "Pittsburgh Steelers": -127,
+            "Tennessee Titans": 104
           }
         },
         "betmgm": {
@@ -889,8 +849,8 @@
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Arizona Cardinals": 218,
-            "Las Vegas Raiders": -260
+            "Arizona Cardinals": 210,
+            "Las Vegas Raiders": -250
           }
         },
         "fanduel": {
@@ -903,15 +863,15 @@
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Arizona Cardinals": 215,
-            "Las Vegas Raiders": -260
+            "Arizona Cardinals": 207,
+            "Las Vegas Raiders": -250
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Arizona Cardinals": 215,
-            "Las Vegas Raiders": -260
+            "Arizona Cardinals": 207,
+            "Las Vegas Raiders": -250
           }
         },
         "betrivers": {
@@ -931,8 +891,8 @@
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Arizona Cardinals": 220,
-            "Las Vegas Raiders": -275
+            "Arizona Cardinals": 210,
+            "Las Vegas Raiders": -250
           }
         },
         "bovada": {
@@ -957,8 +917,8 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Philadelphia Eagles": 970,
-            "San Francisco 49ers": -1780
+            "Philadelphia Eagles": 920,
+            "San Francisco 49ers": -1640
           }
         },
         "betus": {
@@ -992,22 +952,22 @@
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Philadelphia Eagles": 700,
-            "San Francisco 49ers": -1250
+            "Philadelphia Eagles": 650,
+            "San Francisco 49ers": -1115
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Philadelphia Eagles": 910,
+            "Philadelphia Eagles": 920,
             "San Francisco 49ers": -2000
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Philadelphia Eagles": 1150,
-            "San Francisco 49ers": -2000
+            "Philadelphia Eagles": 1100,
+            "San Francisco 49ers": -1600
           }
         },
         "bovada": {
@@ -1032,19 +992,33 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Chicago Bears": -202,
-            "Detroit Lions": 169
+            "Chicago Bears": -209,
+            "Detroit Lions": 175
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Chicago Bears": -215,
-            "Detroit Lions": 180
+            "Chicago Bears": -220,
+            "Detroit Lions": 184
           }
         },
         "betus": {
           "title": "BetUS",
+          "h2h": {
+            "Chicago Bears": -225,
+            "Detroit Lions": 190
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Chicago Bears": -215,
+            "Detroit Lions": 183
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
           "h2h": {
             "Chicago Bears": -215,
             "Detroit Lions": 183
@@ -1060,15 +1034,22 @@
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Chicago Bears": -216,
-            "Detroit Lions": 173
+            "Chicago Bears": -220,
+            "Detroit Lions": 175
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Chicago Bears": -210,
-            "Detroit Lions": 175
+            "Chicago Bears": -220,
+            "Detroit Lions": 180
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Chicago Bears": -220,
+            "Detroit Lions": 180
           }
         }
       }
@@ -1086,8 +1067,8 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Denver Broncos": -155,
-            "New England Patriots": 131
+            "Denver Broncos": -152,
+            "New England Patriots": 129
           }
         },
         "fanduel": {
@@ -1107,35 +1088,35 @@
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Denver Broncos": -160,
-            "New England Patriots": 140
+            "Denver Broncos": -157,
+            "New England Patriots": 137
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Denver Broncos": -160,
-            "New England Patriots": 140
+            "Denver Broncos": -157,
+            "New England Patriots": 137
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Denver Broncos": -175,
-            "New England Patriots": 140
+            "Denver Broncos": -157,
+            "New England Patriots": 128
           }
         },
         "mybookieag": {
           "title": "MyBookie.ag",
           "h2h": {
-            "Denver Broncos": -183,
-            "New England Patriots": 148
+            "Denver Broncos": -164,
+            "New England Patriots": 133
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Denver Broncos": -165,
+            "Denver Broncos": -160,
             "New England Patriots": 135
           }
         },
@@ -1168,345 +1149,57 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Green Bay Packers": -188,
-            "Houston Texans": 156
+            "Green Bay Packers": -198,
+            "Houston Texans": 166
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Green Bay Packers": -195,
-            "Houston Texans": 167
-          }
-        },
-        "betonlineag": {
-          "title": "BetOnline.ag",
-          "h2h": {
-            "Green Bay Packers": -195,
-            "Houston Texans": 170
-          }
-        },
-        "lowvig": {
-          "title": "LowVig.ag",
-          "h2h": {
-            "Green Bay Packers": -195,
-            "Houston Texans": 170
-          }
-        },
-        "betrivers": {
-          "title": "BetRivers",
-          "h2h": {
-            "Green Bay Packers": -205,
+            "Green Bay Packers": -190,
             "Houston Texans": 163
           }
         },
-        "mybookieag": {
-          "title": "MyBookie.ag",
+        "betonlineag": {
+          "title": "BetOnline.ag",
           "h2h": {
-            "Green Bay Packers": -195,
-            "Houston Texans": 157
+            "Green Bay Packers": -188,
+            "Houston Texans": 164
           }
         },
-        "betmgm": {
-          "title": "BetMGM",
+        "lowvig": {
+          "title": "LowVig.ag",
           "h2h": {
-            "Green Bay Packers": -190,
+            "Green Bay Packers": -188,
+            "Houston Texans": 164
+          }
+        },
+        "betrivers": {
+          "title": "BetRivers",
+          "h2h": {
+            "Green Bay Packers": -200,
             "Houston Texans": 160
           }
         },
-        "bovada": {
-          "title": "Bovada",
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Green Bay Packers": -193,
+            "Houston Texans": 156
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
           "h2h": {
             "Green Bay Packers": -190,
-            "Houston Texans": 165
-          }
-        }
-      }
-    },
-    {
-      "id": "ceaad85f17bd8cb38c3d891b53f18dc7",
-      "sport": "NBA",
-      "homeTeam": "Toronto Raptors",
-      "awayTeam": "New Orleans Pelicans",
-      "commenceTime": "2026-12-29T00:42:00Z",
-      "completed": false,
-      "scores": [
-        {
-          "name": "Toronto Raptors",
-          "score": "27"
-        },
-        {
-          "name": "New Orleans Pelicans",
-          "score": "28"
-        }
-      ],
-      "lastUpdate": "2026-12-29T01:12:43Z",
-      "books": {
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "New Orleans Pelicans": 132,
-            "Toronto Raptors": -170
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "New Orleans Pelicans": 170,
-            "Toronto Raptors": -222
-          }
-        },
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "New Orleans Pelicans": 159,
-            "Toronto Raptors": -208
-          }
-        },
-        "betrivers": {
-          "title": "BetRivers",
-          "h2h": {
-            "New Orleans Pelicans": 160,
-            "Toronto Raptors": -205
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "New Orleans Pelicans": 140,
-            "Toronto Raptors": -185
+            "Houston Texans": 155
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "New Orleans Pelicans": 140,
-            "Toronto Raptors": -185
-          }
-        }
-      }
-    },
-    {
-      "id": "c8af0d9a043ca46ba977a5446546b950",
-      "sport": "NBA",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Cleveland Cavaliers",
-      "commenceTime": "2026-12-29T01:13:00Z",
-      "completed": false,
-      "scores": null,
-      "lastUpdate": "2026-12-29T01:12:43Z",
-      "books": {
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Boston Celtics": -400,
-            "Cleveland Cavaliers": 315
-          }
-        },
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Boston Celtics": -389,
-            "Cleveland Cavaliers": 283
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Boston Celtics": -400,
-            "Cleveland Cavaliers": 310
-          }
-        },
-        "lowvig": {
-          "title": "LowVig.ag",
-          "h2h": {
-            "Boston Celtics": -386,
-            "Cleveland Cavaliers": 315
-          }
-        },
-        "betonlineag": {
-          "title": "BetOnline.ag",
-          "h2h": {
-            "Boston Celtics": -390,
-            "Cleveland Cavaliers": 310
-          }
-        },
-        "betrivers": {
-          "title": "BetRivers",
-          "h2h": {
-            "Boston Celtics": -420,
-            "Cleveland Cavaliers": 310
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Boston Celtics": -400,
-            "Cleveland Cavaliers": 300
-          }
-        },
-        "betus": {
-          "title": "BetUS",
-          "h2h": {
-            "Boston Celtics": -390,
-            "Cleveland Cavaliers": 312
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Boston Celtics": -403,
-            "Cleveland Cavaliers": 323
-          }
-        }
-      }
-    },
-    {
-      "id": "df23cf6e2b3e81783be2f4e3a763b484",
-      "sport": "NBA",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Golden State Warriors",
-      "commenceTime": "2026-12-29T02:10:00Z",
-      "completed": false,
-      "scores": null,
-      "lastUpdate": "2026-12-29T01:12:43Z",
-      "books": {
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Golden State Warriors": 295,
-            "Phoenix Suns": -370
-          }
-        },
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Golden State Warriors": 277,
-            "Phoenix Suns": -345
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Golden State Warriors": 275,
-            "Phoenix Suns": -350
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Golden State Warriors": 265,
-            "Phoenix Suns": -330
-          }
-        },
-        "lowvig": {
-          "title": "LowVig.ag",
-          "h2h": {
-            "Golden State Warriors": 271,
-            "Phoenix Suns": -327
-          }
-        },
-        "betonlineag": {
-          "title": "BetOnline.ag",
-          "h2h": {
-            "Golden State Warriors": 267,
-            "Phoenix Suns": -330
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Golden State Warriors": 265,
-            "Phoenix Suns": -330
-          }
-        },
-        "betrivers": {
-          "title": "BetRivers",
-          "h2h": {
-            "Golden State Warriors": 295,
-            "Phoenix Suns": -385
-          }
-        },
-        "betus": {
-          "title": "BetUS",
-          "h2h": {
-            "Golden State Warriors": 270,
-            "Phoenix Suns": -330
-          }
-        }
-      }
-    },
-    {
-      "id": "0089ab0a60332be8537d525b8b1f2d65",
-      "sport": "NBA",
-      "homeTeam": "Denver Nuggets",
-      "awayTeam": "Minnesota Timberwolves",
-      "commenceTime": "2026-12-29T03:40:00Z",
-      "completed": false,
-      "scores": null,
-      "lastUpdate": "2026-12-29T01:12:43Z",
-      "books": {
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Denver Nuggets": -245,
-            "Minnesota Timberwolves": 200
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Denver Nuggets": -242,
-            "Minnesota Timberwolves": 200
-          }
-        },
-        "betonlineag": {
-          "title": "BetOnline.ag",
-          "h2h": {
-            "Denver Nuggets": -245,
-            "Minnesota Timberwolves": 203
-          }
-        },
-        "lowvig": {
-          "title": "LowVig.ag",
-          "h2h": {
-            "Denver Nuggets": -243,
-            "Minnesota Timberwolves": 206
-          }
-        },
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Denver Nuggets": -250,
-            "Minnesota Timberwolves": 206
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Denver Nuggets": -250,
-            "Minnesota Timberwolves": 200
-          }
-        },
-        "betrivers": {
-          "title": "BetRivers",
-          "h2h": {
-            "Denver Nuggets": -240,
-            "Minnesota Timberwolves": 190
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Denver Nuggets": -245,
-            "Minnesota Timberwolves": 205
-          }
-        },
-        "betus": {
-          "title": "BetUS",
-          "h2h": {
-            "Denver Nuggets": -235,
-            "Minnesota Timberwolves": 200
+            "Green Bay Packers": -188,
+            "Houston Texans": 163
           }
         }
       }
@@ -1524,43 +1217,64 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Atlanta Hawks": -188,
-            "Chicago Bulls": 158
+            "Atlanta Hawks": -210,
+            "Chicago Bulls": 176
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Atlanta Hawks": -214,
+            "Chicago Bulls": 185
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Atlanta Hawks": -215,
+            "Chicago Bulls": 183
           }
         },
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Atlanta Hawks": -190,
-            "Chicago Bulls": 159
+            "Atlanta Hawks": -216,
+            "Chicago Bulls": 180
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Atlanta Hawks": -200,
-            "Chicago Bulls": 160
+            "Atlanta Hawks": -220,
+            "Chicago Bulls": 175
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Atlanta Hawks": -200,
-            "Chicago Bulls": 170
+            "Atlanta Hawks": -225,
+            "Chicago Bulls": 185
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Atlanta Hawks": -186,
-            "Chicago Bulls": 150
+            "Atlanta Hawks": -230,
+            "Chicago Bulls": 185
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Atlanta Hawks": -190,
-            "Chicago Bulls": 163
+            "Atlanta Hawks": -215,
+            "Chicago Bulls": 183
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Atlanta Hawks": -224,
+            "Chicago Bulls": 180
           }
         }
       }
@@ -1578,36 +1292,64 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Charlotte Hornets": -112,
-            "Orlando Magic": -104
+            "Charlotte Hornets": -118,
+            "Orlando Magic": 100
           }
         },
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Charlotte Hornets": -110,
-            "Orlando Magic": -107
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Charlotte Hornets": -110,
-            "Orlando Magic": -110
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
+        "betonlineag": {
+          "title": "BetOnline.ag",
           "h2h": {
             "Charlotte Hornets": -118,
             "Orlando Magic": -102
           }
         },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Charlotte Hornets": -116,
+            "Orlando Magic": 100
+          }
+        },
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Charlotte Hornets": -117,
+            "Orlando Magic": -101
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Charlotte Hornets": -120,
+            "Orlando Magic": 100
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Charlotte Hornets": -115,
+            "Orlando Magic": -105
+          }
+        },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Charlotte Hornets": -112,
-            "Orlando Magic": -109
+            "Charlotte Hornets": -110,
+            "Orlando Magic": -110
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Charlotte Hornets": -120,
+            "Orlando Magic": 100
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Charlotte Hornets": -118,
+            "Orlando Magic": -104
           }
         }
       }
@@ -1625,43 +1367,64 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Indiana Pacers": -270,
-            "Los Angeles Clippers": 220
+            "Indiana Pacers": -375,
+            "Los Angeles Clippers": 300
           }
         },
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Indiana Pacers": -264,
-            "Los Angeles Clippers": 217
+            "Indiana Pacers": -325,
+            "Los Angeles Clippers": 262
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Indiana Pacers": -285,
-            "Los Angeles Clippers": 235
+            "Indiana Pacers": -320,
+            "Los Angeles Clippers": 260
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Indiana Pacers": -278,
-            "Los Angeles Clippers": 215
+            "Indiana Pacers": -360,
+            "Los Angeles Clippers": 275
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Indiana Pacers": -320,
+            "Los Angeles Clippers": 260
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Indiana Pacers": -317,
+            "Los Angeles Clippers": 263
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Indiana Pacers": -275,
-            "Los Angeles Clippers": 220
+            "Indiana Pacers": -325,
+            "Los Angeles Clippers": 260
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Indiana Pacers": -275,
-            "Los Angeles Clippers": 230
+            "Indiana Pacers": -320,
+            "Los Angeles Clippers": 260
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Indiana Pacers": -319,
+            "Los Angeles Clippers": 246
           }
         }
       }
@@ -1679,43 +1442,64 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Dallas Mavericks": 102,
-            "Miami Heat": -120
+            "Dallas Mavericks": 108,
+            "Miami Heat": -126
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Dallas Mavericks": 105,
+            "Miami Heat": -125
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Dallas Mavericks": 107,
+            "Miami Heat": -123
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Dallas Mavericks": 108,
+            "Dallas Mavericks": 107,
             "Miami Heat": -130
           }
         },
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Dallas Mavericks": -101,
-            "Miami Heat": -117
+            "Dallas Mavericks": 103,
+            "Miami Heat": -122
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Dallas Mavericks": 100,
-            "Miami Heat": -120
+            "Dallas Mavericks": 105,
+            "Miami Heat": -125
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Dallas Mavericks": 100,
-            "Miami Heat": -120
+            "Dallas Mavericks": 105,
+            "Miami Heat": -125
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Dallas Mavericks": -107,
-            "Miami Heat": -113
+            "Dallas Mavericks": 105,
+            "Miami Heat": -125
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Dallas Mavericks": 100,
+            "Miami Heat": -123
           }
         }
       }
@@ -1733,22 +1517,64 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Memphis Grizzlies": 162,
-            "San Antonio Spurs": -194
+            "Memphis Grizzlies": 134,
+            "San Antonio Spurs": -158
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Memphis Grizzlies": 170,
-            "San Antonio Spurs": -215
+            "Memphis Grizzlies": 145,
+            "San Antonio Spurs": -177
           }
         },
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Memphis Grizzlies": 165,
-            "San Antonio Spurs": -197
+            "Memphis Grizzlies": 135,
+            "San Antonio Spurs": -160
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Memphis Grizzlies": 135,
+            "San Antonio Spurs": -160
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Memphis Grizzlies": 135,
+            "San Antonio Spurs": -155
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Memphis Grizzlies": 136,
+            "San Antonio Spurs": -155
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Memphis Grizzlies": 142,
+            "San Antonio Spurs": -165
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Memphis Grizzlies": 135,
+            "San Antonio Spurs": -160
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Memphis Grizzlies": 133,
+            "San Antonio Spurs": -164
           }
         }
       }
@@ -1766,384 +1592,289 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Milwaukee Bucks": 430,
-            "Oklahoma City Thunder": -590
+            "Milwaukee Bucks": 490,
+            "Oklahoma City Thunder": -670
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Milwaukee Bucks": 410,
-            "Oklahoma City Thunder": -590
+            "Milwaukee Bucks": 460,
+            "Oklahoma City Thunder": -670
           }
         },
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Milwaukee Bucks": 450,
-            "Oklahoma City Thunder": -610
+            "Milwaukee Bucks": 454,
+            "Oklahoma City Thunder": -620
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Milwaukee Bucks": 525,
-            "Oklahoma City Thunder": -800
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Milwaukee Bucks": 450,
+            "Milwaukee Bucks": 425,
             "Oklahoma City Thunder": -600
-          }
-        },
-        "betus": {
-          "title": "BetUS",
-          "h2h": {
-            "Milwaukee Bucks": 450,
-            "Oklahoma City Thunder": -600
-          }
-        }
-      }
-    },
-    {
-      "id": "48793bcb274ba526dc7fcec8f236566c",
-      "sport": "NHL",
-      "homeTeam": "Washington Capitals",
-      "awayTeam": "Edmonton Oilers",
-      "commenceTime": "2026-12-29T00:08:10Z",
-      "completed": false,
-      "scores": [
-        {
-          "name": "Washington Capitals",
-          "score": "2"
-        },
-        {
-          "name": "Edmonton Oilers",
-          "score": "2"
-        }
-      ],
-      "lastUpdate": "2026-12-29T01:12:51Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Edmonton Oilers": 124,
-            "Washington Capitals": -160
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Edmonton Oilers": 130,
-            "Washington Capitals": -160
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Edmonton Oilers": 115,
-            "Washington Capitals": -143
-          }
-        },
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Edmonton Oilers": 124,
-            "Washington Capitals": -158
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Edmonton Oilers": 120,
-            "Washington Capitals": -155
-          }
-        }
-      }
-    },
-    {
-      "id": "adacbf80f8e838205af348bb486af4ea",
-      "sport": "NHL",
-      "homeTeam": "Buffalo Sabres",
-      "awayTeam": "Detroit Red Wings",
-      "commenceTime": "2026-12-29T00:08:19Z",
-      "completed": false,
-      "scores": [
-        {
-          "name": "Buffalo Sabres",
-          "score": "0"
-        },
-        {
-          "name": "Detroit Red Wings",
-          "score": "0"
-        }
-      ],
-      "lastUpdate": "2026-12-29T01:12:51Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Buffalo Sabres": -125,
-            "Detroit Red Wings": -105
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Buffalo Sabres": -118,
-            "Detroit Red Wings": -105
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Buffalo Sabres": -120,
-            "Detroit Red Wings": -102
-          }
-        },
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Buffalo Sabres": -130,
-            "Detroit Red Wings": 102
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Buffalo Sabres": -120,
-            "Detroit Red Wings": -110
-          }
-        }
-      }
-    },
-    {
-      "id": "9bd3d6ead60b2da1986273290a6a5975",
-      "sport": "NHL",
-      "homeTeam": "Carolina Hurricanes",
-      "awayTeam": "Tampa Bay Lightning",
-      "commenceTime": "2026-12-29T00:08:55Z",
-      "completed": false,
-      "scores": [
-        {
-          "name": "Carolina Hurricanes",
-          "score": "4"
-        },
-        {
-          "name": "Tampa Bay Lightning",
-          "score": "0"
-        }
-      ],
-      "lastUpdate": "2026-12-29T01:12:51Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Carolina Hurricanes": -100000,
-            "Tampa Bay Lightning": 4000
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Carolina Hurricanes": -5000,
-            "Tampa Bay Lightning": 1150
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Carolina Hurricanes": -10000,
-            "Tampa Bay Lightning": 3300
-          }
-        }
-      }
-    },
-    {
-      "id": "ddda2bd7af9441513bebe7d0814792ea",
-      "sport": "NHL",
-      "homeTeam": "Florida Panthers",
-      "awayTeam": "Nashville Predators",
-      "commenceTime": "2026-12-29T00:08:59Z",
-      "completed": false,
-      "scores": [
-        {
-          "name": "Florida Panthers",
-          "score": "0"
-        },
-        {
-          "name": "Nashville Predators",
-          "score": "0"
-        }
-      ],
-      "lastUpdate": "2026-12-29T01:12:51Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Florida Panthers": -154,
-            "Nashville Predators": 120
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Florida Panthers": -155,
-            "Nashville Predators": 125
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Florida Panthers": -154,
-            "Nashville Predators": 125
-          }
-        },
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "Florida Panthers": -164,
-            "Nashville Predators": 128
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "Florida Panthers": -155,
-            "Nashville Predators": 120
-          }
-        }
-      }
-    },
-    {
-      "id": "ef02c612fcf65755e297bc367ff2f1d4",
-      "sport": "NHL",
-      "homeTeam": "Winnipeg Jets",
-      "awayTeam": "San Jose Sharks",
-      "commenceTime": "2026-12-29T00:13:02Z",
-      "completed": false,
-      "scores": [
-        {
-          "name": "Winnipeg Jets",
-          "score": "0"
-        },
-        {
-          "name": "San Jose Sharks",
-          "score": "3"
-        }
-      ],
-      "lastUpdate": "2026-12-29T01:12:51Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "San Jose Sharks": -1150,
-            "Winnipeg Jets": 650
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "San Jose Sharks": -1100,
-            "Winnipeg Jets": 625
-          }
-        },
-        "fanduel": {
-          "title": "FanDuel",
-          "h2h": {
-            "San Jose Sharks": -1600,
-            "Winnipeg Jets": 750
-          }
-        },
-        "bovada": {
-          "title": "Bovada",
-          "h2h": {
-            "San Jose Sharks": -1200,
-            "Winnipeg Jets": 650
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "San Jose Sharks": -1000,
-            "Winnipeg Jets": 550
-          }
-        }
-      }
-    },
-    {
-      "id": "2351c7f3eb58e0c620551c74f201849a",
-      "sport": "NHL",
-      "homeTeam": "Vancouver Canucks",
-      "awayTeam": "Los Angeles Kings",
-      "commenceTime": "2026-12-29T02:40:00Z",
-      "completed": false,
-      "scores": null,
-      "lastUpdate": "2026-12-29T01:12:51Z",
-      "books": {
-        "draftkings": {
-          "title": "DraftKings",
-          "h2h": {
-            "Los Angeles Kings": -238,
-            "Vancouver Canucks": 195
-          }
-        },
-        "betmgm": {
-          "title": "BetMGM",
-          "h2h": {
-            "Los Angeles Kings": -250,
-            "Vancouver Canucks": 200
-          }
-        },
-        "mybookieag": {
-          "title": "MyBookie.ag",
-          "h2h": {
-            "Los Angeles Kings": -236,
-            "Vancouver Canucks": 187
-          }
-        },
-        "lowvig": {
-          "title": "LowVig.ag",
-          "h2h": {
-            "Los Angeles Kings": -230,
-            "Vancouver Canucks": 200
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Los Angeles Kings": -230,
-            "Vancouver Canucks": 200
+            "Milwaukee Bucks": 452,
+            "Oklahoma City Thunder": -610
           }
         },
-        "fanduel": {
-          "title": "FanDuel",
+        "lowvig": {
+          "title": "LowVig.ag",
           "h2h": {
-            "Los Angeles Kings": -240,
-            "Vancouver Canucks": 195
+            "Milwaukee Bucks": 462,
+            "Oklahoma City Thunder": -600
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Milwaukee Bucks": 500,
+            "Oklahoma City Thunder": -650
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Los Angeles Kings": -226,
-            "Vancouver Canucks": 191
+            "Milwaukee Bucks": 455,
+            "Oklahoma City Thunder": -610
           }
         },
-        "bovada": {
-          "title": "Bovada",
+        "mybookieag": {
+          "title": "MyBookie.ag",
           "h2h": {
-            "Los Angeles Kings": -235,
-            "Vancouver Canucks": 195
+            "Milwaukee Bucks": 440,
+            "Oklahoma City Thunder": -649
+          }
+        }
+      }
+    },
+    {
+      "id": "aac71b496263ce2637259cbac589d7bd",
+      "sport": "NBA",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Brooklyn Nets",
+      "commenceTime": "2026-12-30T03:10:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "fanduel": {
+          "title": "FanDuel",
+          "h2h": {
+            "Brooklyn Nets": 285,
+            "Portland Trail Blazers": -355
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Brooklyn Nets": 271,
+            "Portland Trail Blazers": -327
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Brooklyn Nets": 267,
+            "Portland Trail Blazers": -330
+          }
+        },
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Brooklyn Nets": 270,
+            "Portland Trail Blazers": -336
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Brooklyn Nets": 270,
+            "Portland Trail Blazers": -325
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Los Angeles Kings": -250,
-            "Vancouver Canucks": 205
+            "Brooklyn Nets": 280,
+            "Portland Trail Blazers": -375
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Brooklyn Nets": 270,
+            "Portland Trail Blazers": -330
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Brooklyn Nets": 265,
+            "Portland Trail Blazers": -330
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Brooklyn Nets": 260,
+            "Portland Trail Blazers": -340
+          }
+        }
+      }
+    },
+    {
+      "id": "c8bd3a929fd86a39fe412323fdc811af",
+      "sport": "NBA",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "Philadelphia 76ers",
+      "commenceTime": "2026-12-30T03:10:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Philadelphia 76ers": -397,
+            "Sacramento Kings": 313
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Philadelphia 76ers": -395,
+            "Sacramento Kings": 321
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Philadelphia 76ers": -400,
+            "Sacramento Kings": 320
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Philadelphia 76ers": -400,
+            "Sacramento Kings": 316
+          }
+        },
+        "fanduel": {
+          "title": "FanDuel",
+          "h2h": {
+            "Philadelphia 76ers": -350,
+            "Sacramento Kings": 285
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Philadelphia 76ers": -370,
+            "Sacramento Kings": 280
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Philadelphia 76ers": -400,
+            "Sacramento Kings": 310
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Philadelphia 76ers": -400,
+            "Sacramento Kings": 300
+          }
+        },
+        "betrivers": {
+          "title": "BetRivers",
+          "h2h": {
+            "Philadelphia 76ers": -385,
+            "Sacramento Kings": 295
+          }
+        }
+      }
+    },
+    {
+      "id": "d71e6cdb6fb61191229763c7fbf314cb",
+      "sport": "NBA",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Houston Rockets",
+      "commenceTime": "2026-12-30T03:40:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "fanduel": {
+          "title": "FanDuel",
+          "h2h": {
+            "Houston Rockets": -142,
+            "Los Angeles Lakers": 120
+          }
+        },
+        "betrivers": {
+          "title": "BetRivers",
+          "h2h": {
+            "Houston Rockets": -148,
+            "Los Angeles Lakers": 120
+          }
+        },
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Houston Rockets": -147,
+            "Los Angeles Lakers": 124
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Houston Rockets": -145,
+            "Los Angeles Lakers": 125
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Houston Rockets": -140,
+            "Los Angeles Lakers": 120
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Houston Rockets": -138,
+            "Los Angeles Lakers": 122
+          }
+        },
+        "bovada": {
+          "title": "Bovada",
+          "h2h": {
+            "Houston Rockets": -145,
+            "Los Angeles Lakers": 125
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Houston Rockets": -140,
+            "Los Angeles Lakers": 120
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Houston Rockets": -148,
+            "Los Angeles Lakers": 120
           }
         }
       }
@@ -2161,36 +1892,64 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Carolina Hurricanes": -205,
-            "Pittsburgh Penguins": 170
+            "Carolina Hurricanes": -225,
+            "Pittsburgh Penguins": 185
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Carolina Hurricanes": -220,
-            "Pittsburgh Penguins": 180
+            "Carolina Hurricanes": -225,
+            "Pittsburgh Penguins": 185
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Carolina Hurricanes": -220,
-            "Pittsburgh Penguins": 180
+            "Carolina Hurricanes": -230,
+            "Pittsburgh Penguins": 185
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Carolina Hurricanes": -220,
-            "Pittsburgh Penguins": 180
+            "Carolina Hurricanes": -230,
+            "Pittsburgh Penguins": 188
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Carolina Hurricanes": -205,
-            "Pittsburgh Penguins": 173
+            "Carolina Hurricanes": -235,
+            "Pittsburgh Penguins": 195
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Carolina Hurricanes": -225,
+            "Pittsburgh Penguins": 195
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Carolina Hurricanes": -225,
+            "Pittsburgh Penguins": 195
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Carolina Hurricanes": -225,
+            "Pittsburgh Penguins": 190
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Carolina Hurricanes": -222,
+            "Pittsburgh Penguins": 177
           }
         }
       }
@@ -2208,57 +1967,64 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Columbus Blue Jackets": 130,
-            "Montréal Canadiens": -155
+            "Columbus Blue Jackets": 124,
+            "Montréal Canadiens": -148
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Columbus Blue Jackets": 130,
-            "Montréal Canadiens": -148
+            "Columbus Blue Jackets": 125,
+            "Montréal Canadiens": -142
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Columbus Blue Jackets": 130,
-            "Montréal Canadiens": -148
+            "Columbus Blue Jackets": 125,
+            "Montréal Canadiens": -142
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Columbus Blue Jackets": 125,
-            "Montréal Canadiens": -155
+            "Columbus Blue Jackets": 120,
+            "Montréal Canadiens": -145
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Columbus Blue Jackets": 129,
-            "Montréal Canadiens": -150
+            "Columbus Blue Jackets": 120,
+            "Montréal Canadiens": -140
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Columbus Blue Jackets": 125,
-            "Montréal Canadiens": -150
+            "Columbus Blue Jackets": 128,
+            "Montréal Canadiens": -152
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Columbus Blue Jackets": 122,
-            "Montréal Canadiens": -146
+            "Columbus Blue Jackets": 116,
+            "Montréal Canadiens": -140
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Columbus Blue Jackets": 130,
-            "Montréal Canadiens": -150
+            "Columbus Blue Jackets": 125,
+            "Montréal Canadiens": -145
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Columbus Blue Jackets": 118,
+            "Montréal Canadiens": -145
           }
         }
       }
@@ -2276,57 +2042,64 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Dallas Stars": 120,
-            "Ottawa Senators": -142
+            "Dallas Stars": 130,
+            "Ottawa Senators": -155
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Dallas Stars": 119,
-            "Ottawa Senators": -135
+            "Dallas Stars": 129,
+            "Ottawa Senators": -147
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Dallas Stars": 119,
-            "Ottawa Senators": -135
+            "Dallas Stars": 129,
+            "Ottawa Senators": -147
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Dallas Stars": 118,
-            "Ottawa Senators": -145
+            "Dallas Stars": 130,
+            "Ottawa Senators": -155
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Dallas Stars": 115,
-            "Ottawa Senators": -135
+            "Dallas Stars": 125,
+            "Ottawa Senators": -145
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Dallas Stars": 128,
-            "Ottawa Senators": -152
+            "Dallas Stars": 125,
+            "Ottawa Senators": -150
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Dallas Stars": 118,
-            "Ottawa Senators": -142
+            "Dallas Stars": 132,
+            "Ottawa Senators": -160
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Dallas Stars": 117,
-            "Ottawa Senators": -137
+            "Dallas Stars": 127,
+            "Ottawa Senators": -147
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Dallas Stars": 121,
+            "Ottawa Senators": -148
           }
         }
       }
@@ -2351,36 +2124,36 @@
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Detroit Red Wings": 135,
-            "New York Rangers": -160
+            "Detroit Red Wings": 130,
+            "New York Rangers": -155
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Detroit Red Wings": 125,
-            "New York Rangers": -148
+            "Detroit Red Wings": 133,
+            "New York Rangers": -159
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Detroit Red Wings": 136,
-            "New York Rangers": -155
+            "Detroit Red Wings": 132,
+            "New York Rangers": -150
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Detroit Red Wings": 136,
-            "New York Rangers": -155
+            "Detroit Red Wings": 132,
+            "New York Rangers": -150
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Detroit Red Wings": 134,
-            "New York Rangers": -155
+            "Detroit Red Wings": 129,
+            "New York Rangers": -150
           }
         },
         "fanduel": {
@@ -2393,7 +2166,14 @@
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Detroit Red Wings": 133,
+            "Detroit Red Wings": 130,
+            "New York Rangers": -150
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Detroit Red Wings": 126,
             "New York Rangers": -155
           }
         }
@@ -2412,36 +2192,64 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Nashville Predators": 136,
-            "Tampa Bay Lightning": -162
+            "Nashville Predators": 105,
+            "Tampa Bay Lightning": -125
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Nashville Predators": 140,
-            "Tampa Bay Lightning": -170
+            "Nashville Predators": 105,
+            "Tampa Bay Lightning": -125
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Nashville Predators": 132,
-            "Tampa Bay Lightning": -157
+            "Nashville Predators": 110,
+            "Tampa Bay Lightning": -132
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Nashville Predators": 146,
-            "Tampa Bay Lightning": -178
+            "Nashville Predators": 106,
+            "Tampa Bay Lightning": -128
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Nashville Predators": 153,
-            "Tampa Bay Lightning": -177
+            "Nashville Predators": 100,
+            "Tampa Bay Lightning": -120
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Nashville Predators": 106,
+            "Tampa Bay Lightning": -120
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Nashville Predators": 106,
+            "Tampa Bay Lightning": -120
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Nashville Predators": 100,
+            "Tampa Bay Lightning": -120
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Nashville Predators": 101,
+            "Tampa Bay Lightning": -124
           }
         }
       }
@@ -2466,15 +2274,15 @@
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Calgary Flames": -125,
+            "Calgary Flames": -130,
             "San Jose Sharks": 105
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Calgary Flames": -115,
-            "San Jose Sharks": -104
+            "Calgary Flames": -122,
+            "San Jose Sharks": 104
           }
         },
         "lowvig": {
@@ -2501,15 +2309,22 @@
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Calgary Flames": -126,
-            "San Jose Sharks": 105
+            "Calgary Flames": -125,
+            "San Jose Sharks": 104
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Calgary Flames": -120,
-            "San Jose Sharks": 100
+            "Calgary Flames": -128,
+            "San Jose Sharks": 107
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Calgary Flames": -125,
+            "San Jose Sharks": 102
           }
         }
       }
@@ -2527,15 +2342,15 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Chicago Blackhawks": 154,
-            "Vegas Golden Knights": -185
+            "Chicago Blackhawks": 150,
+            "Vegas Golden Knights": -180
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Chicago Blackhawks": 150,
-            "Vegas Golden Knights": -185
+            "Chicago Blackhawks": 145,
+            "Vegas Golden Knights": -175
           }
         },
         "betrivers": {
@@ -2548,36 +2363,43 @@
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Chicago Blackhawks": 159,
-            "Vegas Golden Knights": -181
+            "Chicago Blackhawks": 147,
+            "Vegas Golden Knights": -167
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Chicago Blackhawks": 159,
-            "Vegas Golden Knights": -181
+            "Chicago Blackhawks": 147,
+            "Vegas Golden Knights": -167
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Chicago Blackhawks": 155,
-            "Vegas Golden Knights": -180
+            "Chicago Blackhawks": 142,
+            "Vegas Golden Knights": -165
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Chicago Blackhawks": 146,
-            "Vegas Golden Knights": -176
+            "Chicago Blackhawks": 138,
+            "Vegas Golden Knights": -166
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Chicago Blackhawks": 160,
-            "Vegas Golden Knights": -185
+            "Chicago Blackhawks": 147,
+            "Vegas Golden Knights": -172
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Chicago Blackhawks": 142,
+            "Vegas Golden Knights": -175
           }
         }
       }
@@ -2602,15 +2424,15 @@
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Colorado Avalanche": -205,
-            "St Louis Blues": 179
+            "Colorado Avalanche": -210,
+            "St Louis Blues": 183
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Colorado Avalanche": -205,
-            "St Louis Blues": 179
+            "Colorado Avalanche": -210,
+            "St Louis Blues": 183
           }
         },
         "betmgm": {
@@ -2623,8 +2445,8 @@
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Colorado Avalanche": -205,
-            "St Louis Blues": 175
+            "Colorado Avalanche": -210,
+            "St Louis Blues": 180
           }
         },
         "betrivers": {
@@ -2646,6 +2468,13 @@
           "h2h": {
             "Colorado Avalanche": -210,
             "St Louis Blues": 175
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Colorado Avalanche": -210,
+            "St Louis Blues": 168
           }
         }
       }
@@ -2670,22 +2499,22 @@
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "New Jersey Devils": -112,
-            "Utah Mammoth": -102
+            "New Jersey Devils": -108,
+            "Utah Mammoth": -106
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "New Jersey Devils": -112,
-            "Utah Mammoth": -102
+            "New Jersey Devils": -107,
+            "Utah Mammoth": -107
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "New Jersey Devils": -115,
-            "Utah Mammoth": -105
+            "New Jersey Devils": -110,
+            "Utah Mammoth": -110
           }
         },
         "betus": {
@@ -2698,22 +2527,29 @@
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "New Jersey Devils": -114,
-            "Utah Mammoth": -105
+            "New Jersey Devils": -113,
+            "Utah Mammoth": -106
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "New Jersey Devils": -114,
-            "Utah Mammoth": -105
+            "New Jersey Devils": -110,
+            "Utah Mammoth": -110
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "New Jersey Devils": -112,
-            "Utah Mammoth": -108
+            "New Jersey Devils": -110,
+            "Utah Mammoth": -110
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "New Jersey Devils": -110,
+            "Utah Mammoth": -111
           }
         }
       }
@@ -2731,57 +2567,64 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Philadelphia Flyers": -125,
-            "Seattle Kraken": 105
+            "Philadelphia Flyers": -135,
+            "Seattle Kraken": 114
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Philadelphia Flyers": -125,
-            "Seattle Kraken": 110
+            "Philadelphia Flyers": -135,
+            "Seattle Kraken": 119
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Philadelphia Flyers": -125,
-            "Seattle Kraken": 110
+            "Philadelphia Flyers": -135,
+            "Seattle Kraken": 119
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Philadelphia Flyers": -130,
-            "Seattle Kraken": 105
+            "Philadelphia Flyers": -140,
+            "Seattle Kraken": 118
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Philadelphia Flyers": -125,
-            "Seattle Kraken": 105
+            "Philadelphia Flyers": -135,
+            "Seattle Kraken": 115
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Philadelphia Flyers": -124,
-            "Seattle Kraken": 104
+            "Philadelphia Flyers": -134,
+            "Seattle Kraken": 114
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Philadelphia Flyers": -134,
-            "Seattle Kraken": 112
+            "Philadelphia Flyers": -138,
+            "Seattle Kraken": 115
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Philadelphia Flyers": -128,
-            "Seattle Kraken": 107
+            "Philadelphia Flyers": -135,
+            "Seattle Kraken": 115
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Philadelphia Flyers": -138,
+            "Seattle Kraken": 113
           }
         }
       }
@@ -2799,57 +2642,257 @@
         "draftkings": {
           "title": "DraftKings",
           "h2h": {
-            "Anaheim Ducks": -122,
-            "Toronto Maple Leafs": 102
+            "Anaheim Ducks": -112,
+            "Toronto Maple Leafs": -108
           }
         },
         "betonlineag": {
           "title": "BetOnline.ag",
           "h2h": {
-            "Anaheim Ducks": -118,
-            "Toronto Maple Leafs": 104
+            "Anaheim Ducks": -107,
+            "Toronto Maple Leafs": -107
           }
         },
         "lowvig": {
           "title": "LowVig.ag",
           "h2h": {
-            "Anaheim Ducks": -118,
-            "Toronto Maple Leafs": 104
+            "Anaheim Ducks": -107,
+            "Toronto Maple Leafs": -107
           }
         },
         "betmgm": {
           "title": "BetMGM",
           "h2h": {
-            "Anaheim Ducks": -120,
-            "Toronto Maple Leafs": 100
+            "Anaheim Ducks": -110,
+            "Toronto Maple Leafs": -110
           }
         },
         "betus": {
           "title": "BetUS",
           "h2h": {
-            "Anaheim Ducks": -120,
-            "Toronto Maple Leafs": 100
+            "Anaheim Ducks": -110,
+            "Toronto Maple Leafs": -110
           }
         },
         "betrivers": {
           "title": "BetRivers",
           "h2h": {
-            "Anaheim Ducks": -121,
-            "Toronto Maple Leafs": 102
+            "Anaheim Ducks": -118,
+            "Toronto Maple Leafs": 100
           }
         },
         "fanduel": {
           "title": "FanDuel",
           "h2h": {
-            "Anaheim Ducks": -120,
-            "Toronto Maple Leafs": 100
+            "Anaheim Ducks": -110,
+            "Toronto Maple Leafs": -110
           }
         },
         "bovada": {
           "title": "Bovada",
           "h2h": {
-            "Anaheim Ducks": -122,
-            "Toronto Maple Leafs": 102
+            "Anaheim Ducks": -112,
+            "Toronto Maple Leafs": -108
+          }
+        },
+        "mybookieag": {
+          "title": "MyBookie.ag",
+          "h2h": {
+            "Anaheim Ducks": -111,
+            "Toronto Maple Leafs": -110
+          }
+        }
+      }
+    },
+    {
+      "id": "82accebb69088402498766087ab25628",
+      "sport": "NHL",
+      "homeTeam": "New York Islanders",
+      "awayTeam": "Washington Capitals",
+      "commenceTime": "2026-12-30T21:10:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "New York Islanders": 114,
+            "Washington Capitals": -135
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "New York Islanders": 121,
+            "Washington Capitals": -137
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "New York Islanders": 121,
+            "Washington Capitals": -137
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "New York Islanders": 115,
+            "Washington Capitals": -140
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "New York Islanders": 115,
+            "Washington Capitals": -135
+          }
+        }
+      }
+    },
+    {
+      "id": "07ccd6d514e65a8a31a3dd41323b6560",
+      "sport": "NHL",
+      "homeTeam": "Florida Panthers",
+      "awayTeam": "Buffalo Sabres",
+      "commenceTime": "2026-12-31T00:10:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Buffalo Sabres": 136,
+            "Florida Panthers": -162
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Buffalo Sabres": 145,
+            "Florida Panthers": -165
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Buffalo Sabres": 145,
+            "Florida Panthers": -165
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Buffalo Sabres": 140,
+            "Florida Panthers": -170
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Buffalo Sabres": 142,
+            "Florida Panthers": -165
+          }
+        }
+      }
+    },
+    {
+      "id": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "sport": "NHL",
+      "homeTeam": "Boston Bruins",
+      "awayTeam": "Edmonton Oilers",
+      "commenceTime": "2026-12-31T00:40:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Boston Bruins": 110,
+            "Edmonton Oilers": -130
+          }
+        },
+        "lowvig": {
+          "title": "LowVig.ag",
+          "h2h": {
+            "Boston Bruins": 120,
+            "Edmonton Oilers": -136
+          }
+        },
+        "betonlineag": {
+          "title": "BetOnline.ag",
+          "h2h": {
+            "Boston Bruins": 120,
+            "Edmonton Oilers": -136
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Boston Bruins": 115,
+            "Edmonton Oilers": -140
+          }
+        },
+        "betus": {
+          "title": "BetUS",
+          "h2h": {
+            "Boston Bruins": 115,
+            "Edmonton Oilers": -135
+          }
+        }
+      }
+    },
+    {
+      "id": "0b27e75fa01799a7ccb12fc471360ca3",
+      "sport": "NHL",
+      "homeTeam": "Vancouver Canucks",
+      "awayTeam": "Seattle Kraken",
+      "commenceTime": "2026-12-31T02:40:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Seattle Kraken": -112,
+            "Vancouver Canucks": -108
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Seattle Kraken": -110,
+            "Vancouver Canucks": -110
+          }
+        }
+      }
+    },
+    {
+      "id": "a0fd3f9821500a51ecf57afc386f6547",
+      "sport": "NHL",
+      "homeTeam": "Los Angeles Kings",
+      "awayTeam": "Toronto Maple Leafs",
+      "commenceTime": "2026-12-31T03:10:00Z",
+      "completed": false,
+      "scores": null,
+      "lastUpdate": null,
+      "books": {
+        "draftkings": {
+          "title": "DraftKings",
+          "h2h": {
+            "Los Angeles Kings": -192,
+            "Toronto Maple Leafs": 160
+          }
+        },
+        "betmgm": {
+          "title": "BetMGM",
+          "h2h": {
+            "Los Angeles Kings": -190,
+            "Toronto Maple Leafs": 155
           }
         }
       }
