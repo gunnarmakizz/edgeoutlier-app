@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T19:43:32.094Z",
+  "updatedAt": "2026-12-29T20:36:59.029Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -315,7 +315,7 @@
       "statusText": "12/29 - 8:00 PM EST",
       "venue": "United Center",
       "broadcast": "ESPN+",
-      "odds": "VGK -180 · O/U 6.5",
+      "odds": "VGK -166 · O/U 6.5",
       "away": {
         "code": "VGK",
         "name": "Vegas Golden Knights",
