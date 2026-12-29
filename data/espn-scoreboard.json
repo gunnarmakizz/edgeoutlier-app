@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T22:28:21.421Z",
+  "updatedAt": "2026-12-29T23:03:30.113Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -18,7 +18,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "State Farm Arena",
       "broadcast": "NBA League Pass",
-      "odds": "ATL -5.5 · O/U 233.5",
+      "odds": "ATL -5.5 · O/U 234.5",
       "away": {
         "code": "CHI",
         "name": "Chicago Bulls",
@@ -72,7 +72,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "Gainbridge Fieldhouse",
       "broadcast": "NBA League Pass",
-      "odds": "IND -9.5 · O/U 222.5",
+      "odds": "IND -9.5 · O/U 220.5",
       "away": {
         "code": "LAC",
         "name": "LA Clippers",
@@ -153,7 +153,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "Benchmark International Arena",
       "broadcast": "ESPN+",
-      "odds": "TB -125 · O/U 5.5",
+      "odds": "TB -120 · O/U 5.5",
       "away": {
         "code": "NSH",
         "name": "Nashville Predators",
@@ -234,7 +234,7 @@
       "statusText": "12/29 - 8:00 PM EST",
       "venue": "American Airlines Center",
       "broadcast": "NBC",
-      "odds": "MIA -1.5 · O/U 230.5",
+      "odds": "MIA -2.5 · O/U 230.5",
       "away": {
         "code": "MIA",
         "name": "Miami Heat",
@@ -342,7 +342,7 @@
       "statusText": "12/29 - 8:00 PM EST",
       "venue": "Scotiabank Saddledome",
       "broadcast": "ESPN+",
-      "odds": "CGY -125 · O/U 6.5",
+      "odds": "CGY -130 · O/U 6.5",
       "away": {
         "code": "SJ",
         "name": "San Jose Sharks",
@@ -504,7 +504,7 @@
       "statusText": "12/29 - 10:00 PM EST",
       "venue": "Honda Center",
       "broadcast": "ESPN+",
-      "odds": "ANA -112 · O/U 6.5",
+      "odds": "ANA -108 · O/U 6.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Maple Leafs",
