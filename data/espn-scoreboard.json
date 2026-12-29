@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T05:24:52.898Z",
+  "updatedAt": "2026-12-29T06:48:19.926Z",
   "counts": {
     "NFL": 16,
     "NBA": 4,
@@ -9,33 +9,6 @@
   "totalGames": 27,
   "errors": [],
   "games": [
-    {
-      "id": "401910210",
-      "sport": "NBA",
-      "date": "2026-12-29T03:30Z",
-      "shortName": "MIN @ DEN",
-      "state": "in",
-      "statusText": "2:33 - 3rd",
-      "venue": "Ball Arena",
-      "broadcast": "NBC",
-      "odds": "",
-      "away": {
-        "code": "MIN",
-        "name": "Minnesota Timberwolves",
-        "shortName": "Timberwolves",
-        "score": 83,
-        "record": "21-12",
-        "winner": false
-      },
-      "home": {
-        "code": "DEN",
-        "name": "Denver Nuggets",
-        "shortName": "Nuggets",
-        "score": 69,
-        "record": "18-12",
-        "winner": false
-      }
-    },
     {
       "id": "401873140",
       "sport": "NFL",
@@ -735,6 +708,33 @@
         "shortName": "Canucks",
         "score": 2,
         "record": "8-31-2",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910210",
+      "sport": "NBA",
+      "date": "2026-12-29T03:30Z",
+      "shortName": "MIN @ DEN",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Ball Arena",
+      "broadcast": "NBC",
+      "odds": "",
+      "away": {
+        "code": "MIN",
+        "name": "Minnesota Timberwolves",
+        "shortName": "Timberwolves",
+        "score": 113,
+        "record": "22-12",
+        "winner": true
+      },
+      "home": {
+        "code": "DEN",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "score": 101,
+        "record": "18-13",
         "winner": false
       }
     }
