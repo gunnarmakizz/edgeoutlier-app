@@ -1,58 +1,16 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-28T17:52:16.414Z",
+  "updatedAt": "2026-12-29T17:50:15.813Z",
   "eventsFetched": 2,
-  "propsUpdated": 4,
-  "totalProps": 6,
+  "propsUpdated": 3,
+  "totalProps": 8,
   "quota": {
-    "remaining": 385,
-    "used": 115,
+    "remaining": 370,
+    "used": 130,
     "buffer": 80
   },
   "errors": [],
   "props": {
-    "joe-burrow-cin": {
-      "id": "joe-burrow-cin",
-      "player": "Joe Burrow",
-      "sport": "NFL",
-      "market": "player_pass_yds",
-      "stat": "PASS YDS",
-      "eventId": "ca8982dccb6c3ae01525800317287f02",
-      "awayTeam": "Cincinnati Bengals",
-      "homeTeam": "Indianapolis Colts",
-      "commenceTime": "2026-12-26T21:30:00Z",
-      "fetchedAt": "2026-12-26T17:38:30.429Z",
-      "books": {
-        "DK": {
-          "bookTitle": "DraftKings",
-          "line": 300.5,
-          "over": -111,
-          "under": -113,
-          "lastUpdate": "2026-12-26T17:38:14Z"
-        },
-        "FD": {
-          "bookTitle": "FanDuel",
-          "line": 294.5,
-          "over": -113,
-          "under": -113,
-          "lastUpdate": "2026-12-26T17:38:20Z"
-        },
-        "BR": {
-          "bookTitle": "BetRivers",
-          "line": 298.5,
-          "over": -114,
-          "under": -115,
-          "lastUpdate": "2026-12-26T17:37:41Z"
-        },
-        "MGM": {
-          "bookTitle": "BetMGM",
-          "line": 297.5,
-          "over": -115,
-          "under": -115,
-          "lastUpdate": "2026-12-26T17:36:08Z"
-        }
-      }
-    },
     "connor-mcdavid-edm": {
       "id": "connor-mcdavid-edm",
       "player": "Connor McDavid",
@@ -204,6 +162,132 @@
           "over": -295,
           "under": 210,
           "lastUpdate": "2026-12-28T17:51:33Z"
+        }
+      }
+    },
+    "giannis-mia": {
+      "id": "giannis-mia",
+      "player": "Giannis Antetokounmpo",
+      "sport": "NBA",
+      "market": "player_points",
+      "stat": "PTS",
+      "eventId": "b219621a6cfcc507d0aaf8290c2600e0",
+      "awayTeam": "Miami Heat",
+      "homeTeam": "Dallas Mavericks",
+      "commenceTime": "2026-12-30T01:10:00Z",
+      "fetchedAt": "2026-12-29T17:50:15.813Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 26.5,
+          "over": 102,
+          "under": -136,
+          "lastUpdate": "2026-12-29T17:49:58Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 26.5,
+          "over": -108,
+          "under": -127,
+          "lastUpdate": "2026-12-29T17:49:25Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 26.5,
+          "over": -104,
+          "under": -123,
+          "lastUpdate": "2026-12-29T17:49:34Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 25.5,
+          "over": -120,
+          "under": -110,
+          "lastUpdate": "2026-12-29T17:49:15Z"
+        }
+      }
+    },
+    "cooper-flagg-dal": {
+      "id": "cooper-flagg-dal",
+      "player": "Cooper Flagg",
+      "sport": "NBA",
+      "market": "player_points_rebounds_assists",
+      "stat": "PRA",
+      "eventId": "b219621a6cfcc507d0aaf8290c2600e0",
+      "awayTeam": "Miami Heat",
+      "homeTeam": "Dallas Mavericks",
+      "commenceTime": "2026-12-30T01:10:00Z",
+      "fetchedAt": "2026-12-29T17:50:15.813Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 47.5,
+          "over": -106,
+          "under": -125,
+          "lastUpdate": "2026-12-29T17:49:58Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 46.5,
+          "over": -124,
+          "under": -109,
+          "lastUpdate": "2026-12-29T17:49:25Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 47.5,
+          "over": -107,
+          "under": -123,
+          "lastUpdate": "2026-12-29T17:49:34Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 45.5,
+          "over": -125,
+          "under": -105,
+          "lastUpdate": "2026-12-29T17:49:15Z"
+        }
+      }
+    },
+    "victor-wembanyama-sas": {
+      "id": "victor-wembanyama-sas",
+      "player": "Victor Wembanyama",
+      "sport": "NBA",
+      "market": "player_rebounds",
+      "stat": "REB",
+      "eventId": "0fbfb5212bfa372cab98c23f8177d015",
+      "awayTeam": "San Antonio Spurs",
+      "homeTeam": "Memphis Grizzlies",
+      "commenceTime": "2026-12-30T01:10:00Z",
+      "fetchedAt": "2026-12-29T17:50:15.813Z",
+      "books": {
+        "FD": {
+          "bookTitle": "FanDuel",
+          "line": 11.5,
+          "over": 106,
+          "under": -140,
+          "lastUpdate": "2026-12-29T17:49:14Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 11.5,
+          "over": -113,
+          "under": -120,
+          "lastUpdate": "2026-12-29T17:49:58Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 11.5,
+          "over": -104,
+          "under": -126,
+          "lastUpdate": "2026-12-29T17:49:06Z"
+        },
+        "MGM": {
+          "bookTitle": "BetMGM",
+          "line": 11.5,
+          "over": -105,
+          "under": -125,
+          "lastUpdate": "2026-12-29T17:49:48Z"
         }
       }
     }
