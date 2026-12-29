@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T21:33:09.733Z",
+  "updatedAt": "2026-12-29T22:28:21.421Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -72,7 +72,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "Gainbridge Fieldhouse",
       "broadcast": "NBA League Pass",
-      "odds": "IND -8.5 · O/U 221.5",
+      "odds": "IND -9.5 · O/U 222.5",
       "away": {
         "code": "LAC",
         "name": "LA Clippers",
