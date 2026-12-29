@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T23:03:30.113Z",
+  "updatedAt": "2026-12-29T23:59:56.533Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -72,7 +72,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "Gainbridge Fieldhouse",
       "broadcast": "NBA League Pass",
-      "odds": "IND -9.5 · O/U 220.5",
+      "odds": "IND -8.5 · O/U 220.5",
       "away": {
         "code": "LAC",
         "name": "LA Clippers",
@@ -207,7 +207,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "PPG Paints Arena",
       "broadcast": "ESPN+",
-      "odds": "CAR -225 · O/U 6.5",
+      "odds": "CAR -218 · O/U 6.5",
       "away": {
         "code": "CAR",
         "name": "Carolina Hurricanes",
@@ -261,7 +261,7 @@
       "statusText": "12/29 - 8:00 PM EST",
       "venue": "FedExForum",
       "broadcast": "NBA League Pass",
-      "odds": "SA -3.5 · O/U 218.5",
+      "odds": "SA -4.5 · O/U 218.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
@@ -531,7 +531,7 @@
       "statusText": "12/29 - 10:30 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "NBC",
-      "odds": "HOU -1.5 · O/U 224.5",
+      "odds": "HOU -3.5 · O/U 223.5",
       "away": {
         "code": "HOU",
         "name": "Houston Rockets",
