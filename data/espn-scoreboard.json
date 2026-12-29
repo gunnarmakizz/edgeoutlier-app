@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T18:42:03.803Z",
+  "updatedAt": "2026-12-29T19:43:32.094Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -45,7 +45,7 @@
       "statusText": "12/29 - 7:00 PM EST",
       "venue": "Spectrum Center",
       "broadcast": "NBA League Pass",
-      "odds": "CHA -1.5 · O/U 202.5",
+      "odds": "CHA -1.5 · O/U 203.5",
       "away": {
         "code": "ORL",
         "name": "Orlando Magic",
@@ -234,7 +234,7 @@
       "statusText": "12/29 - 8:00 PM EST",
       "venue": "American Airlines Center",
       "broadcast": "NBC",
-      "odds": "MIA -1.5 · O/U 229.5",
+      "odds": "MIA -1.5 · O/U 230.5",
       "away": {
         "code": "MIA",
         "name": "Miami Heat",
@@ -396,7 +396,7 @@
       "statusText": "12/29 - 9:00 PM EST",
       "venue": "Delta Center",
       "broadcast": "ESPN+",
-      "odds": "NJ -115 · O/U 6.5",
+      "odds": "UTAH -118 · O/U 6.5",
       "away": {
         "code": "NJ",
         "name": "New Jersey Devils",
@@ -477,7 +477,7 @@
       "statusText": "12/29 - 10:00 PM EST",
       "venue": "Golden 1 Center",
       "broadcast": "NBA League Pass",
-      "odds": "PHI -9.5 · O/U 229.5",
+      "odds": "PHI -9.5 · O/U 228.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -531,7 +531,7 @@
       "statusText": "12/29 - 10:30 PM EST",
       "venue": "crypto.com Arena",
       "broadcast": "NBC",
-      "odds": "HOU -2.5 · O/U 225.5",
+      "odds": "HOU -1.5 · O/U 224.5",
       "away": {
         "code": "HOU",
         "name": "Houston Rockets",
