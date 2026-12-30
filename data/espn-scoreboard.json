@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-30T04:48:53.447Z",
+  "updatedAt": "2026-12-30T05:46:27.929Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -10,120 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401893028",
-      "sport": "NHL",
-      "date": "2026-12-30T02:40Z",
-      "shortName": "PHI @ SEA",
-      "state": "in",
-      "statusText": "11:28 - 3rd",
-      "venue": "Climate Pledge Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "PHI",
-        "name": "Philadelphia Flyers",
-        "shortName": "Flyers",
-        "score": 0,
-        "record": "15-18-7",
-        "winner": false
-      },
-      "home": {
-        "code": "SEA",
-        "name": "Seattle Kraken",
-        "shortName": "Kraken",
-        "score": 2,
-        "record": "15-14-7",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910217",
-      "sport": "NBA",
-      "date": "2026-12-30T03:00Z",
-      "shortName": "BKN @ POR",
-      "state": "in",
-      "statusText": "2:29 - 3rd",
-      "venue": "Moda Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "BKN",
-        "name": "Brooklyn Nets",
-        "shortName": "Nets",
-        "score": 83,
-        "record": "12-20",
-        "winner": false
-      },
-      "home": {
-        "code": "POR",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "score": 95,
-        "record": "17-15",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910218",
-      "sport": "NBA",
-      "date": "2026-12-30T03:00Z",
-      "shortName": "PHI @ SAC",
-      "state": "in",
-      "statusText": "3:13 - 3rd",
-      "venue": "Golden 1 Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "PHI",
-        "name": "Philadelphia 76ers",
-        "shortName": "76ers",
-        "score": 89,
-        "record": "21-11",
-        "winner": false
-      },
-      "home": {
-        "code": "SAC",
-        "name": "Sacramento Kings",
-        "shortName": "Kings",
-        "score": 45,
-        "record": "4-26",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893029",
-      "sport": "NHL",
-      "date": "2026-12-30T03:00Z",
-      "shortName": "TOR @ ANA",
-      "state": "in",
-      "statusText": "End of 2nd",
-      "venue": "Honda Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "TOR",
-        "name": "Toronto Maple Leafs",
-        "shortName": "Maple Leafs",
-        "score": 4,
-        "record": "12-21-7",
-        "winner": false
-      },
-      "home": {
-        "code": "ANA",
-        "name": "Anaheim Ducks",
-        "shortName": "Ducks",
-        "score": 2,
-        "record": "19-18-3",
-        "winner": false
-      }
-    },
-    {
       "id": "401910219",
       "sport": "NBA",
       "date": "2026-12-30T03:30Z",
       "shortName": "HOU @ LAL",
       "state": "in",
-      "statusText": "25.4 - 2nd",
+      "statusText": "9:15 - 4th",
       "venue": "crypto.com Arena",
       "broadcast": "NBC",
       "odds": "",
@@ -131,7 +23,7 @@
         "code": "HOU",
         "name": "Houston Rockets",
         "shortName": "Rockets",
-        "score": 57,
+        "score": 86,
         "record": "22-9",
         "winner": false
       },
@@ -139,441 +31,441 @@
         "code": "LAL",
         "name": "Los Angeles Lakers",
         "shortName": "Lakers",
-        "score": 60,
+        "score": 102,
         "record": "24-8",
         "winner": false
       }
     },
     {
-      "id": "401873140",
+      "id": "401873156",
       "sport": "NFL",
-      "date": "2026-12-25T01:15Z",
-      "shortName": "HOU @ PHI",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Lincoln Financial Field",
+      "date": "2027-01-01T01:15Z",
+      "shortName": "BAL @ CIN",
+      "state": "pre",
+      "statusText": "12/31 - 8:15 PM EST",
+      "venue": "Paycor Stadium",
       "broadcast": "Prime Video",
-      "odds": "",
+      "odds": "CIN -10.5 · O/U 51.5",
       "away": {
-        "code": "HOU",
-        "name": "Houston Texans",
-        "shortName": "Texans",
-        "score": 17,
-        "record": "6-9",
-        "winner": true
+        "code": "BAL",
+        "name": "Baltimore Ravens",
+        "shortName": "Ravens",
+        "score": 0,
+        "record": "5-9-1",
+        "winner": false
       },
       "home": {
-        "code": "PHI",
-        "name": "Philadelphia Eagles",
-        "shortName": "Eagles",
-        "score": 13,
-        "record": "4-11",
+        "code": "CIN",
+        "name": "Cincinnati Bengals",
+        "shortName": "Bengals",
+        "score": 0,
+        "record": "10-5",
         "winner": false
       }
     },
     {
-      "id": "401873141",
+      "id": "401873160",
       "sport": "NFL",
-      "date": "2026-12-25T18:00Z",
-      "shortName": "GB @ CHI",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Soldier Field",
-      "broadcast": "Netflix",
-      "odds": "",
+      "date": "2027-01-02T21:30Z",
+      "shortName": "WSH @ JAX",
+      "state": "pre",
+      "statusText": "1/2 - 4:30 PM EST",
+      "venue": "EverBank Stadium",
+      "broadcast": "NBC",
+      "odds": "JAX -6.5 · O/U 43.5",
       "away": {
-        "code": "GB",
-        "name": "Green Bay Packers",
-        "shortName": "Packers",
-        "score": 19,
-        "record": "8-7",
+        "code": "WSH",
+        "name": "Washington Commanders",
+        "shortName": "Commanders",
+        "score": 0,
+        "record": "7-7-1",
         "winner": false
       },
       "home": {
-        "code": "CHI",
-        "name": "Chicago Bears",
-        "shortName": "Bears",
-        "score": 21,
-        "record": "12-3",
-        "winner": true
-      }
-    },
-    {
-      "id": "401873142",
-      "sport": "NFL",
-      "date": "2026-12-25T21:30Z",
-      "shortName": "BUF @ DEN",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Empower Field at Mile High",
-      "broadcast": "Netflix",
-      "odds": "",
-      "away": {
-        "code": "BUF",
-        "name": "Buffalo Bills",
-        "shortName": "Bills",
-        "score": 24,
-        "record": "13-2",
-        "winner": true
-      },
-      "home": {
-        "code": "DEN",
-        "name": "Denver Broncos",
-        "shortName": "Broncos",
-        "score": 20,
+        "code": "JAX",
+        "name": "Jacksonville Jaguars",
+        "shortName": "Jaguars",
+        "score": 0,
         "record": "11-4",
         "winner": false
       }
     },
     {
-      "id": "401873143",
+      "id": "401873158",
       "sport": "NFL",
-      "date": "2026-12-26T01:15Z",
-      "shortName": "LAR @ SEA",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Lumen Field",
-      "broadcast": "Fox",
-      "odds": "",
+      "date": "2027-01-03T01:00Z",
+      "shortName": "KC @ LAC",
+      "state": "pre",
+      "statusText": "1/2 - 8:00 PM EST",
+      "venue": "SoFi Stadium",
+      "broadcast": "Peacock",
+      "odds": "KC -7.5 · O/U 43.5",
       "away": {
-        "code": "LAR",
-        "name": "Los Angeles Rams",
-        "shortName": "Rams",
-        "score": 13,
-        "record": "8-7",
+        "code": "KC",
+        "name": "Kansas City Chiefs",
+        "shortName": "Chiefs",
+        "score": 0,
+        "record": "10-5",
         "winner": false
       },
       "home": {
-        "code": "SEA",
-        "name": "Seattle Seahawks",
-        "shortName": "Seahawks",
-        "score": 20,
-        "record": "10-5",
-        "winner": true
-      }
-    },
-    {
-      "id": "401873145",
-      "sport": "NFL",
-      "date": "2026-12-26T21:30Z",
-      "shortName": "CIN @ IND",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Lucas Oil Stadium",
-      "broadcast": "NFL Net",
-      "odds": "",
-      "away": {
-        "code": "CIN",
-        "name": "Cincinnati Bengals",
-        "shortName": "Bengals",
-        "score": 41,
-        "record": "10-5",
-        "winner": true
-      },
-      "home": {
-        "code": "IND",
-        "name": "Indianapolis Colts",
-        "shortName": "Colts",
-        "score": 23,
-        "record": "4-11",
+        "code": "LAC",
+        "name": "Los Angeles Chargers",
+        "shortName": "Chargers",
+        "score": 0,
+        "record": "3-12",
         "winner": false
       }
     },
     {
-      "id": "401873147",
+      "id": "401873164",
       "sport": "NFL",
-      "date": "2026-12-27T01:00Z",
-      "shortName": "WSH @ MIN",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "U.S. Bank Stadium",
-      "broadcast": "NFL Net",
-      "odds": "",
-      "away": {
-        "code": "WSH",
-        "name": "Washington Commanders",
-        "shortName": "Commanders",
-        "score": 17,
-        "record": "7-7-1",
-        "winner": true
-      },
-      "home": {
-        "code": "MIN",
-        "name": "Minnesota Vikings",
-        "shortName": "Vikings",
-        "score": 10,
-        "record": "10-5",
-        "winner": false
-      }
-    },
-    {
-      "id": "401873146",
-      "sport": "NFL",
-      "date": "2026-12-27T18:00Z",
-      "shortName": "TB @ ATL",
-      "state": "post",
-      "statusText": "Final",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "NO @ ATL",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
       "venue": "Mercedes-Benz Stadium",
-      "broadcast": "CBS",
-      "odds": "",
+      "broadcast": "Fox",
+      "odds": "NO -3 · O/U 44.5",
       "away": {
-        "code": "TB",
-        "name": "Tampa Bay Buccaneers",
-        "shortName": "Buccaneers",
-        "score": 26,
-        "record": "6-9",
-        "winner": true
+        "code": "NO",
+        "name": "New Orleans Saints",
+        "shortName": "Saints",
+        "score": 0,
+        "record": "5-10",
+        "winner": false
       },
       "home": {
         "code": "ATL",
         "name": "Atlanta Falcons",
         "shortName": "Falcons",
-        "score": 9,
+        "score": 0,
         "record": "4-11",
         "winner": false
       }
     },
     {
-      "id": "401873150",
+      "id": "401873162",
       "sport": "NFL",
-      "date": "2026-12-27T18:00Z",
-      "shortName": "LAC @ MIA",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Hard Rock Stadium",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "IND @ CLE",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
+      "venue": "Huntington Bank Field",
       "broadcast": "Fox",
-      "odds": "",
+      "odds": "CLE -4.5 · O/U 40.5",
       "away": {
-        "code": "LAC",
-        "name": "Los Angeles Chargers",
-        "shortName": "Chargers",
-        "score": 22,
+        "code": "IND",
+        "name": "Indianapolis Colts",
+        "shortName": "Colts",
+        "score": 0,
+        "record": "4-11",
+        "winner": false
+      },
+      "home": {
+        "code": "CLE",
+        "name": "Cleveland Browns",
+        "shortName": "Browns",
+        "score": 0,
+        "record": "8-7",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873165",
+      "sport": "NFL",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "NYG @ DAL",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
+      "venue": "AT&T Stadium",
+      "broadcast": "Fox",
+      "odds": "DAL -3.5 · O/U 53.5",
+      "away": {
+        "code": "NYG",
+        "name": "New York Giants",
+        "shortName": "Giants",
+        "score": 0,
+        "record": "8-6-1",
+        "winner": false
+      },
+      "home": {
+        "code": "DAL",
+        "name": "Dallas Cowboys",
+        "shortName": "Cowboys",
+        "score": 0,
+        "record": "5-10",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873166",
+      "sport": "NFL",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "PIT @ TEN",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
+      "venue": "Nissan Stadium",
+      "broadcast": "CBS",
+      "odds": "PIT -2.5 · O/U 37.5",
+      "away": {
+        "code": "PIT",
+        "name": "Pittsburgh Steelers",
+        "shortName": "Steelers",
+        "score": 0,
+        "record": "8-6-1",
+        "winner": false
+      },
+      "home": {
+        "code": "TEN",
+        "name": "Tennessee Titans",
+        "shortName": "Titans",
+        "score": 0,
         "record": "3-12",
-        "winner": true
+        "winner": false
+      }
+    },
+    {
+      "id": "401873161",
+      "sport": "NFL",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "BUF @ MIA",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
+      "venue": "Hard Rock Stadium",
+      "broadcast": "CBS",
+      "odds": "BUF -17.5 · O/U 43.5",
+      "away": {
+        "code": "BUF",
+        "name": "Buffalo Bills",
+        "shortName": "Bills",
+        "score": 0,
+        "record": "13-2",
+        "winner": false
       },
       "home": {
         "code": "MIA",
         "name": "Miami Dolphins",
         "shortName": "Dolphins",
-        "score": 20,
+        "score": 0,
         "record": "1-14",
         "winner": false
       }
     },
     {
-      "id": "401873148",
+      "id": "401873163",
       "sport": "NFL",
-      "date": "2026-12-27T18:00Z",
-      "shortName": "ARI @ NO",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Caesars Superdome",
-      "broadcast": "Fox",
-      "odds": "",
-      "away": {
-        "code": "ARI",
-        "name": "Arizona Cardinals",
-        "shortName": "Cardinals",
-        "score": 16,
-        "record": "4-11",
-        "winner": false
-      },
-      "home": {
-        "code": "NO",
-        "name": "New Orleans Saints",
-        "shortName": "Saints",
-        "score": 41,
-        "record": "5-10",
-        "winner": true
-      }
-    },
-    {
-      "id": "401873151",
-      "sport": "NFL",
-      "date": "2026-12-27T18:00Z",
-      "shortName": "NE @ NYJ",
-      "state": "post",
-      "statusText": "Final",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "MIN @ NYJ",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
-      "odds": "",
+      "odds": "MIN -4.5 · O/U 37.5",
       "away": {
-        "code": "NE",
-        "name": "New England Patriots",
-        "shortName": "Patriots",
+        "code": "MIN",
+        "name": "Minnesota Vikings",
+        "shortName": "Vikings",
         "score": 0,
-        "record": "8-7",
+        "record": "10-5",
         "winner": false
       },
       "home": {
         "code": "NYJ",
         "name": "New York Jets",
         "shortName": "Jets",
-        "score": 34,
+        "score": 0,
         "record": "6-9",
-        "winner": true
-      }
-    },
-    {
-      "id": "401873144",
-      "sport": "NFL",
-      "date": "2026-12-27T18:00Z",
-      "shortName": "CAR @ PIT",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Acrisure Stadium",
-      "broadcast": "Fox",
-      "odds": "",
-      "away": {
-        "code": "CAR",
-        "name": "Carolina Panthers",
-        "shortName": "Panthers",
-        "score": 16,
-        "record": "9-6",
-        "winner": true
-      },
-      "home": {
-        "code": "PIT",
-        "name": "Pittsburgh Steelers",
-        "shortName": "Steelers",
-        "score": 6,
-        "record": "8-6-1",
         "winner": false
       }
     },
     {
-      "id": "401873149",
+      "id": "401873159",
       "sport": "NFL",
-      "date": "2026-12-27T18:00Z",
-      "shortName": "CLE @ BAL",
-      "state": "post",
-      "statusText": "Final/OT",
-      "venue": "M&T Bank Stadium",
-      "broadcast": "CBS",
-      "odds": "",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "LAR @ TB",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
+      "venue": "Raymond James Stadium",
+      "broadcast": "Fox",
+      "odds": "LAR -3.5 · O/U 40.5",
       "away": {
-        "code": "CLE",
-        "name": "Cleveland Browns",
-        "shortName": "Browns",
-        "score": 20,
+        "code": "LAR",
+        "name": "Los Angeles Rams",
+        "shortName": "Rams",
+        "score": 0,
         "record": "8-7",
         "winner": false
       },
       "home": {
-        "code": "BAL",
-        "name": "Baltimore Ravens",
-        "shortName": "Ravens",
-        "score": 23,
-        "record": "5-9-1",
-        "winner": true
+        "code": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "shortName": "Buccaneers",
+        "score": 0,
+        "record": "6-9",
+        "winner": false
       }
     },
     {
-      "id": "401873152",
+      "id": "401873167",
       "sport": "NFL",
-      "date": "2026-12-27T21:05Z",
-      "shortName": "TEN @ LV",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Allegiant Stadium",
-      "broadcast": "Fox",
-      "odds": "",
+      "date": "2027-01-03T18:00Z",
+      "shortName": "SEA @ CAR",
+      "state": "pre",
+      "statusText": "1/3 - 1:00 PM EST",
+      "venue": "Bank of America Stadium",
+      "broadcast": "CBS",
+      "odds": "SEA -3.5 · O/U 45.5",
       "away": {
-        "code": "TEN",
-        "name": "Tennessee Titans",
-        "shortName": "Titans",
-        "score": 10,
-        "record": "3-12",
+        "code": "SEA",
+        "name": "Seattle Seahawks",
+        "shortName": "Seahawks",
+        "score": 0,
+        "record": "10-5",
         "winner": false
       },
       "home": {
+        "code": "CAR",
+        "name": "Carolina Panthers",
+        "shortName": "Panthers",
+        "score": 0,
+        "record": "9-6",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873168",
+      "sport": "NFL",
+      "date": "2027-01-03T21:05Z",
+      "shortName": "LV @ ARI",
+      "state": "pre",
+      "statusText": "1/3 - 4:05 PM EST",
+      "venue": "State Farm Stadium",
+      "broadcast": "CBS",
+      "odds": "LV -6 · O/U 46.5",
+      "away": {
         "code": "LV",
         "name": "Las Vegas Raiders",
         "shortName": "Raiders",
-        "score": 16,
+        "score": 0,
         "record": "6-9",
-        "winner": true
-      }
-    },
-    {
-      "id": "401873153",
-      "sport": "NFL",
-      "date": "2026-12-27T21:25Z",
-      "shortName": "SF @ KC",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Arrowhead Stadium",
-      "broadcast": "CBS",
-      "odds": "",
-      "away": {
-        "code": "SF",
-        "name": "San Francisco 49ers",
-        "shortName": "49ers",
-        "score": 9,
-        "record": "13-2",
         "winner": false
       },
       "home": {
-        "code": "KC",
-        "name": "Kansas City Chiefs",
-        "shortName": "Chiefs",
-        "score": 20,
-        "record": "10-5",
-        "winner": true
-      }
-    },
-    {
-      "id": "401873154",
-      "sport": "NFL",
-      "date": "2026-12-28T01:20Z",
-      "shortName": "JAX @ DAL",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "AT&T Stadium",
-      "broadcast": "NBC",
-      "odds": "",
-      "away": {
-        "code": "JAX",
-        "name": "Jacksonville Jaguars",
-        "shortName": "Jaguars",
-        "score": 30,
-        "record": "11-4",
-        "winner": true
-      },
-      "home": {
-        "code": "DAL",
-        "name": "Dallas Cowboys",
-        "shortName": "Cowboys",
-        "score": 24,
-        "record": "5-10",
+        "code": "ARI",
+        "name": "Arizona Cardinals",
+        "shortName": "Cardinals",
+        "score": 0,
+        "record": "4-11",
         "winner": false
       }
     },
     {
-      "id": "401873155",
+      "id": "401873169",
       "sport": "NFL",
-      "date": "2026-12-29T01:15Z",
-      "shortName": "NYG @ DET",
-      "state": "post",
-      "statusText": "Final",
-      "venue": "Ford Field",
-      "broadcast": "ESPN",
-      "odds": "",
+      "date": "2027-01-03T21:25Z",
+      "shortName": "DET @ CHI",
+      "state": "pre",
+      "statusText": "1/3 - 4:25 PM EST",
+      "venue": "Soldier Field",
+      "broadcast": "Fox",
+      "odds": "CHI -5.5 · O/U 49.5",
       "away": {
-        "code": "NYG",
-        "name": "New York Giants",
-        "shortName": "Giants",
-        "score": 10,
-        "record": "8-6-1",
-        "winner": false
-      },
-      "home": {
         "code": "DET",
         "name": "Detroit Lions",
         "shortName": "Lions",
-        "score": 17,
+        "score": 0,
         "record": "12-3",
-        "winner": true
+        "winner": false
+      },
+      "home": {
+        "code": "CHI",
+        "name": "Chicago Bears",
+        "shortName": "Bears",
+        "score": 0,
+        "record": "12-3",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873170",
+      "sport": "NFL",
+      "date": "2027-01-03T21:25Z",
+      "shortName": "PHI @ SF",
+      "state": "pre",
+      "statusText": "1/3 - 4:25 PM EST",
+      "venue": "Levi's Stadium",
+      "broadcast": "Fox",
+      "odds": "SF -16.5 · O/U 40.5",
+      "away": {
+        "code": "PHI",
+        "name": "Philadelphia Eagles",
+        "shortName": "Eagles",
+        "score": 0,
+        "record": "4-11",
+        "winner": false
+      },
+      "home": {
+        "code": "SF",
+        "name": "San Francisco 49ers",
+        "shortName": "49ers",
+        "score": 0,
+        "record": "13-2",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873157",
+      "sport": "NFL",
+      "date": "2027-01-04T01:20Z",
+      "shortName": "DEN @ NE",
+      "state": "pre",
+      "statusText": "1/3 - 8:20 PM EST",
+      "venue": "Gillette Stadium",
+      "broadcast": "NBC",
+      "odds": "DEN -2.5 · O/U 38.5",
+      "away": {
+        "code": "DEN",
+        "name": "Denver Broncos",
+        "shortName": "Broncos",
+        "score": 0,
+        "record": "11-4",
+        "winner": false
+      },
+      "home": {
+        "code": "NE",
+        "name": "New England Patriots",
+        "shortName": "Patriots",
+        "score": 0,
+        "record": "8-7",
+        "winner": false
+      }
+    },
+    {
+      "id": "401873171",
+      "sport": "NFL",
+      "date": "2027-01-05T01:15Z",
+      "shortName": "HOU @ GB",
+      "state": "pre",
+      "statusText": "1/4 - 8:15 PM EST",
+      "venue": "Lambeau Field",
+      "broadcast": "ESPN",
+      "odds": "GB -3.5 · O/U 41.5",
+      "away": {
+        "code": "HOU",
+        "name": "Houston Texans",
+        "shortName": "Texans",
+        "score": 0,
+        "record": "6-9",
+        "winner": false
+      },
+      "home": {
+        "code": "GB",
+        "name": "Green Bay Packers",
+        "shortName": "Packers",
+        "score": 0,
+        "record": "8-7",
+        "winner": false
       }
     },
     {
@@ -979,6 +871,114 @@
         "score": 5,
         "record": "21-15-5",
         "winner": true
+      }
+    },
+    {
+      "id": "401893028",
+      "sport": "NHL",
+      "date": "2026-12-30T02:40Z",
+      "shortName": "PHI @ SEA",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Climate Pledge Arena",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "PHI",
+        "name": "Philadelphia Flyers",
+        "shortName": "Flyers",
+        "score": 1,
+        "record": "15-19-7",
+        "winner": false
+      },
+      "home": {
+        "code": "SEA",
+        "name": "Seattle Kraken",
+        "shortName": "Kraken",
+        "score": 3,
+        "record": "16-14-7",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910217",
+      "sport": "NBA",
+      "date": "2026-12-30T03:00Z",
+      "shortName": "BKN @ POR",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Moda Center",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "BKN",
+        "name": "Brooklyn Nets",
+        "shortName": "Nets",
+        "score": 118,
+        "record": "12-21",
+        "winner": false
+      },
+      "home": {
+        "code": "POR",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "score": 132,
+        "record": "18-15",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910218",
+      "sport": "NBA",
+      "date": "2026-12-30T03:00Z",
+      "shortName": "PHI @ SAC",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Golden 1 Center",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "PHI",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "score": 128,
+        "record": "22-11",
+        "winner": true
+      },
+      "home": {
+        "code": "SAC",
+        "name": "Sacramento Kings",
+        "shortName": "Kings",
+        "score": 85,
+        "record": "4-27",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893029",
+      "sport": "NHL",
+      "date": "2026-12-30T03:00Z",
+      "shortName": "TOR @ ANA",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Honda Center",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "TOR",
+        "name": "Toronto Maple Leafs",
+        "shortName": "Maple Leafs",
+        "score": 5,
+        "record": "13-21-7",
+        "winner": true
+      },
+      "home": {
+        "code": "ANA",
+        "name": "Anaheim Ducks",
+        "shortName": "Ducks",
+        "score": 2,
+        "record": "19-19-3",
+        "winner": false
       }
     }
   ]
