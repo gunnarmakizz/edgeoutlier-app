@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-30T16:39:26.159Z",
+  "updatedAt": "2026-12-30T17:37:48.193Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -45,7 +45,7 @@
       "statusText": "12/30 - 7:00 PM EST",
       "venue": "Little Caesars Arena",
       "broadcast": "NBA League Pass",
-      "odds": "DET -8.5 · O/U 219.5",
+      "odds": "DET -9.5 · O/U 219.5",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
@@ -180,7 +180,7 @@
       "statusText": "12/30 - 9:00 PM EST",
       "venue": "Mortgage Matchup Center",
       "broadcast": "NBA League Pass",
-      "odds": "PHX -3.5 · O/U 220.5",
+      "odds": "PHX -3.5 · O/U 221.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -261,7 +261,7 @@
       "statusText": "12/30 - 10:00 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA TV",
-      "odds": "HOU -8.5 · O/U 221.5",
+      "odds": "HOU -8.5 · O/U 223.5",
       "away": {
         "code": "HOU",
         "name": "Houston Rockets",
@@ -477,7 +477,7 @@
       "statusText": "1/3 - 1:00 PM EST",
       "venue": "Nissan Stadium",
       "broadcast": "CBS",
-      "odds": "PIT -2.5 · O/U 37.5",
+      "odds": "PIT -2.5 · O/U 38.5",
       "away": {
         "code": "PIT",
         "name": "Pittsburgh Steelers",
@@ -504,7 +504,7 @@
       "statusText": "1/3 - 1:00 PM EST",
       "venue": "Hard Rock Stadium",
       "broadcast": "CBS",
-      "odds": "BUF -16.5 · O/U 43.5",
+      "odds": "BUF -15.5 · O/U 43.5",
       "away": {
         "code": "BUF",
         "name": "Buffalo Bills",
@@ -531,7 +531,7 @@
       "statusText": "1/3 - 1:00 PM EST",
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
-      "odds": "MIN -4.5 · O/U 37.5",
+      "odds": "MIN -4.5 · O/U 38.5",
       "away": {
         "code": "MIN",
         "name": "Minnesota Vikings",
