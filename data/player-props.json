@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-29T17:50:15.813Z",
+  "updatedAt": "2026-12-30T17:48:10.959Z",
   "eventsFetched": 2,
   "propsUpdated": 3,
-  "totalProps": 8,
+  "totalProps": 7,
   "quota": {
-    "remaining": 370,
-    "used": 130,
+    "remaining": 355,
+    "used": 145,
     "buffer": 80
   },
   "errors": [],
@@ -17,25 +17,25 @@
       "sport": "NHL",
       "market": "player_points",
       "stat": "PTS",
-      "eventId": "48793bcb274ba526dc7fcec8f236566c",
+      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
       "awayTeam": "Edmonton Oilers",
-      "homeTeam": "Washington Capitals",
-      "commenceTime": "2026-12-29T00:10:00Z",
-      "fetchedAt": "2026-12-28T17:52:16.414Z",
+      "homeTeam": "Boston Bruins",
+      "commenceTime": "2026-12-31T00:40:00Z",
+      "fetchedAt": "2026-12-30T17:48:10.959Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 1.5,
-          "over": 115,
-          "under": -155,
-          "lastUpdate": "2026-12-28T17:52:15Z"
+          "over": -130,
+          "under": -105,
+          "lastUpdate": "2026-12-30T17:47:29Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 1.5,
-          "over": 125,
-          "under": -165,
-          "lastUpdate": "2026-12-28T17:52:04Z"
+          "over": -125,
+          "under": -105,
+          "lastUpdate": "2026-12-30T17:47:47Z"
         }
       }
     },
@@ -45,25 +45,25 @@
       "sport": "NHL",
       "market": "player_points",
       "stat": "PTS",
-      "eventId": "48793bcb274ba526dc7fcec8f236566c",
+      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
       "awayTeam": "Edmonton Oilers",
-      "homeTeam": "Washington Capitals",
-      "commenceTime": "2026-12-29T00:10:00Z",
-      "fetchedAt": "2026-12-28T17:52:16.414Z",
+      "homeTeam": "Boston Bruins",
+      "commenceTime": "2026-12-31T00:40:00Z",
+      "fetchedAt": "2026-12-30T17:48:10.959Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 1.5,
-          "over": 115,
-          "under": -155,
-          "lastUpdate": "2026-12-28T17:52:15Z"
+          "over": -105,
+          "under": -130,
+          "lastUpdate": "2026-12-30T17:47:29Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 1.5,
-          "over": 140,
-          "under": -190,
-          "lastUpdate": "2026-12-28T17:52:04Z"
+          "over": 100,
+          "under": -135,
+          "lastUpdate": "2026-12-30T17:47:47Z"
         }
       }
     },
@@ -73,67 +73,25 @@
       "sport": "NHL",
       "market": "player_assists",
       "stat": "AST",
-      "eventId": "48793bcb274ba526dc7fcec8f236566c",
+      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
       "awayTeam": "Edmonton Oilers",
-      "homeTeam": "Washington Capitals",
-      "commenceTime": "2026-12-29T00:10:00Z",
-      "fetchedAt": "2026-12-28T17:52:16.414Z",
+      "homeTeam": "Boston Bruins",
+      "commenceTime": "2026-12-31T00:40:00Z",
+      "fetchedAt": "2026-12-30T17:48:10.959Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 0.5,
-          "over": -140,
-          "under": 105,
-          "lastUpdate": "2026-12-28T17:52:15Z"
+          "over": -170,
+          "under": 125,
+          "lastUpdate": "2026-12-30T17:47:29Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 0.5,
-          "over": -111,
-          "under": -120,
-          "lastUpdate": "2026-12-28T17:52:04Z"
-        }
-      }
-    },
-    "shedeur-sanders-cle": {
-      "id": "shedeur-sanders-cle",
-      "player": "Shedeur Sanders",
-      "sport": "NFL",
-      "market": "player_pass_yds",
-      "stat": "PASS YDS",
-      "eventId": "0f23afce92c2f0af28973c0a7533763e",
-      "awayTeam": "Cleveland Browns",
-      "homeTeam": "Baltimore Ravens",
-      "commenceTime": "2026-12-27T18:00:00Z",
-      "fetchedAt": "2026-12-27T17:37:33.045Z",
-      "books": {
-        "DK": {
-          "bookTitle": "DraftKings",
-          "line": 216.5,
-          "over": -113,
-          "under": -111,
-          "lastUpdate": "2026-12-27T17:36:38Z"
-        },
-        "FD": {
-          "bookTitle": "FanDuel",
-          "line": 215.5,
-          "over": -113,
-          "under": -113,
-          "lastUpdate": "2026-12-27T17:36:57Z"
-        },
-        "BR": {
-          "bookTitle": "BetRivers",
-          "line": 213.5,
-          "over": -125,
-          "under": -106,
-          "lastUpdate": "2026-12-27T17:36:33Z"
-        },
-        "MGM": {
-          "bookTitle": "BetMGM",
-          "line": 212.5,
-          "over": -115,
-          "under": -115,
-          "lastUpdate": "2026-12-27T17:36:17Z"
+          "over": -155,
+          "under": 115,
+          "lastUpdate": "2026-12-30T17:47:47Z"
         }
       }
     },
