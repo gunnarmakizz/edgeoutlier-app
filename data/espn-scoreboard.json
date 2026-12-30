@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-30T05:46:27.929Z",
+  "updatedAt": "2026-12-30T06:53:17.075Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -9,33 +9,6 @@
   "totalGames": 36,
   "errors": [],
   "games": [
-    {
-      "id": "401910219",
-      "sport": "NBA",
-      "date": "2026-12-30T03:30Z",
-      "shortName": "HOU @ LAL",
-      "state": "in",
-      "statusText": "9:15 - 4th",
-      "venue": "crypto.com Arena",
-      "broadcast": "NBC",
-      "odds": "",
-      "away": {
-        "code": "HOU",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "score": 86,
-        "record": "22-9",
-        "winner": false
-      },
-      "home": {
-        "code": "LAL",
-        "name": "Los Angeles Lakers",
-        "shortName": "Lakers",
-        "score": 102,
-        "record": "24-8",
-        "winner": false
-      }
-    },
     {
       "id": "401873156",
       "sport": "NFL",
@@ -979,6 +952,33 @@
         "score": 2,
         "record": "19-19-3",
         "winner": false
+      }
+    },
+    {
+      "id": "401910219",
+      "sport": "NBA",
+      "date": "2026-12-30T03:30Z",
+      "shortName": "HOU @ LAL",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "crypto.com Arena",
+      "broadcast": "NBC",
+      "odds": "",
+      "away": {
+        "code": "HOU",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "score": 113,
+        "record": "22-10",
+        "winner": false
+      },
+      "home": {
+        "code": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "score": 131,
+        "record": "25-8",
+        "winner": true
       }
     }
   ]
