@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-30T19:43:36.149Z",
+  "updatedAt": "2026-12-30T20:36:54.778Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -180,7 +180,7 @@
       "statusText": "12/30 - 9:00 PM EST",
       "venue": "Mortgage Matchup Center",
       "broadcast": "NBA League Pass",
-      "odds": "PHX -3.5 · O/U 222.5",
+      "odds": "PHX -4.5 · O/U 221.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -207,7 +207,7 @@
       "statusText": "12/30 - 9:00 PM EST",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
-      "odds": "NY -5.5 · O/U 225.5",
+      "odds": "NY -5.5 · O/U 224.5",
       "away": {
         "code": "NY",
         "name": "New York Knicks",
@@ -261,7 +261,7 @@
       "statusText": "12/30 - 10:00 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA TV",
-      "odds": "HOU -8.5 · O/U 223.5",
+      "odds": "HOU -8.5 · O/U 222.5",
       "away": {
         "code": "HOU",
         "name": "Houston Rockets",
