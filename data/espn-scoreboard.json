@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-30T20:36:54.778Z",
+  "updatedAt": "2026-12-30T21:32:11.059Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -14,11 +14,11 @@
       "sport": "NHL",
       "date": "2026-12-30T21:00Z",
       "shortName": "WSH @ NYI",
-      "state": "pre",
-      "statusText": "12/30 - 4:00 PM EST",
+      "state": "in",
+      "statusText": "8:32 - 1st",
       "venue": "UBS Arena",
       "broadcast": "ESPN+",
-      "odds": "WSH -148 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "WSH",
         "name": "Washington Capitals",
@@ -99,7 +99,7 @@
       "statusText": "12/30 - 7:30 PM EST",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA TV",
-      "odds": "TOR -8.5 · O/U 217.5",
+      "odds": "TOR -8.5 · O/U 218.5",
       "away": {
         "code": "WSH",
         "name": "Washington Wizards",
@@ -234,7 +234,7 @@
       "statusText": "12/30 - 9:30 PM EST",
       "venue": "Rogers Arena",
       "broadcast": "ESPN+",
-      "odds": "SEA -112 · O/U 6.5",
+      "odds": "SEA -118 · O/U 6.5",
       "away": {
         "code": "SEA",
         "name": "Seattle Kraken",
@@ -261,7 +261,7 @@
       "statusText": "12/30 - 10:00 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA TV",
-      "odds": "HOU -8.5 · O/U 222.5",
+      "odds": "HOU -4.5 · O/U 218.5",
       "away": {
         "code": "HOU",
         "name": "Houston Rockets",
@@ -315,7 +315,7 @@
       "statusText": "12/31 - 8:15 PM EST",
       "venue": "Paycor Stadium",
       "broadcast": "Prime Video",
-      "odds": "CIN -10.5 · O/U 51.5",
+      "odds": "CIN -11.5 · O/U 51.5",
       "away": {
         "code": "BAL",
         "name": "Baltimore Ravens",
