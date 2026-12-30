@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-29T23:59:56.533Z",
+  "updatedAt": "2026-12-30T00:56:37.580Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -14,16 +14,16 @@
       "sport": "NBA",
       "date": "2026-12-30T00:00Z",
       "shortName": "CHI @ ATL",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "3:07 - 2nd",
       "venue": "State Farm Arena",
       "broadcast": "NBA League Pass",
-      "odds": "ATL -5.5 · O/U 234.5",
+      "odds": "",
       "away": {
         "code": "CHI",
         "name": "Chicago Bulls",
         "shortName": "Bulls",
-        "score": 0,
+        "score": 46,
         "record": "13-18",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "ATL",
         "name": "Atlanta Hawks",
         "shortName": "Hawks",
-        "score": 0,
+        "score": 33,
         "record": "18-13",
         "winner": false
       }
@@ -41,16 +41,16 @@
       "sport": "NBA",
       "date": "2026-12-30T00:00Z",
       "shortName": "ORL @ CHA",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "7:11 - 2nd",
       "venue": "Spectrum Center",
       "broadcast": "NBA League Pass",
-      "odds": "CHA -1.5 · O/U 204.5",
+      "odds": "",
       "away": {
         "code": "ORL",
         "name": "Orlando Magic",
         "shortName": "Magic",
-        "score": 0,
+        "score": 32,
         "record": "17-14",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "CHA",
         "name": "Charlotte Hornets",
         "shortName": "Hornets",
-        "score": 0,
+        "score": 41,
         "record": "13-18",
         "winner": false
       }
@@ -68,16 +68,16 @@
       "sport": "NBA",
       "date": "2026-12-30T00:00Z",
       "shortName": "LAC @ IND",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "4:31 - 2nd",
       "venue": "Gainbridge Fieldhouse",
       "broadcast": "NBA League Pass",
-      "odds": "IND -8.5 · O/U 220.5",
+      "odds": "",
       "away": {
         "code": "LAC",
         "name": "LA Clippers",
         "shortName": "Clippers",
-        "score": 0,
+        "score": 50,
         "record": "6-25",
         "winner": false
       },
@@ -85,7 +85,7 @@
         "code": "IND",
         "name": "Indiana Pacers",
         "shortName": "Pacers",
-        "score": 0,
+        "score": 45,
         "record": "14-18",
         "winner": false
       }
@@ -95,16 +95,16 @@
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
       "shortName": "CBJ @ MTL",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Bell Centre",
       "broadcast": "ESPN+",
-      "odds": "MTL -135 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "CBJ",
         "name": "Columbus Blue Jackets",
         "shortName": "Blue Jackets",
-        "score": 0,
+        "score": 2,
         "record": "18-18-2",
         "winner": false
       },
@@ -122,16 +122,16 @@
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
       "shortName": "DAL @ OTT",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Canadian Tire Centre",
       "broadcast": "ESPN+",
-      "odds": "OTT -155 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "DAL",
         "name": "Dallas Stars",
         "shortName": "Stars",
-        "score": 0,
+        "score": 1,
         "record": "22-12-3",
         "winner": false
       },
@@ -139,7 +139,7 @@
         "code": "OTT",
         "name": "Ottawa Senators",
         "shortName": "Senators",
-        "score": 0,
+        "score": 4,
         "record": "23-11-5",
         "winner": false
       }
@@ -149,16 +149,16 @@
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
       "shortName": "NSH @ TB",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Benchmark International Arena",
       "broadcast": "ESPN+",
-      "odds": "TB -120 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "NSH",
         "name": "Nashville Predators",
         "shortName": "Predators",
-        "score": 0,
+        "score": 1,
         "record": "20-10-9",
         "winner": false
       },
@@ -166,7 +166,7 @@
         "code": "TB",
         "name": "Tampa Bay Lightning",
         "shortName": "Lightning",
-        "score": 0,
+        "score": 2,
         "record": "20-14-5",
         "winner": false
       }
@@ -176,16 +176,16 @@
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
       "shortName": "DET @ NYR",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Madison Square Garden",
       "broadcast": "ESPN+",
-      "odds": "NYR -155 · O/U 5.5",
+      "odds": "",
       "away": {
         "code": "DET",
         "name": "Detroit Red Wings",
         "shortName": "Red Wings",
-        "score": 0,
+        "score": 1,
         "record": "15-19-5",
         "winner": false
       },
@@ -193,7 +193,7 @@
         "code": "NYR",
         "name": "New York Rangers",
         "shortName": "Rangers",
-        "score": 0,
+        "score": 3,
         "record": "20-16-3",
         "winner": false
       }
@@ -203,16 +203,16 @@
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
       "shortName": "CAR @ PIT",
-      "state": "pre",
-      "statusText": "12/29 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "PPG Paints Arena",
       "broadcast": "ESPN+",
-      "odds": "CAR -218 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "CAR",
         "name": "Carolina Hurricanes",
         "shortName": "Hurricanes",
-        "score": 0,
+        "score": 4,
         "record": "29-6-3",
         "winner": false
       },
@@ -220,7 +220,7 @@
         "code": "PIT",
         "name": "Pittsburgh Penguins",
         "shortName": "Penguins",
-        "score": 0,
+        "score": 2,
         "record": "15-20-3",
         "winner": false
       }
@@ -261,7 +261,7 @@
       "statusText": "12/29 - 8:00 PM EST",
       "venue": "FedExForum",
       "broadcast": "NBA League Pass",
-      "odds": "SA -4.5 · O/U 218.5",
+      "odds": "SA -5.5 · O/U 218.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
@@ -369,7 +369,7 @@
       "statusText": "12/29 - 9:00 PM EST",
       "venue": "Ball Arena",
       "broadcast": "ESPN+",
-      "odds": "COL -205 · O/U 6.5",
+      "odds": "COL -218 · O/U 6.5",
       "away": {
         "code": "STL",
         "name": "St. Louis Blues",
@@ -477,7 +477,7 @@
       "statusText": "12/29 - 10:00 PM EST",
       "venue": "Golden 1 Center",
       "broadcast": "NBA League Pass",
-      "odds": "PHI -8.5 · O/U 227.5",
+      "odds": "PHI -8.5 · O/U 226.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
