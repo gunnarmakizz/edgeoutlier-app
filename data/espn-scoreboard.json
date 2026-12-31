@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-31T00:03:31.504Z",
+  "updatedAt": "2026-12-31T01:32:06.728Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -14,16 +14,16 @@
       "sport": "NBA",
       "date": "2026-12-31T00:00Z",
       "shortName": "NO @ DET",
-      "state": "pre",
-      "statusText": "12/30 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "11:24 - 3rd",
       "venue": "Little Caesars Arena",
       "broadcast": "NBA League Pass",
-      "odds": "DET -9.5 · O/U 217.5",
+      "odds": "",
       "away": {
         "code": "NO",
         "name": "New Orleans Pelicans",
         "shortName": "Pelicans",
-        "score": 0,
+        "score": 57,
         "record": "8-26",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "DET",
         "name": "Detroit Pistons",
         "shortName": "Pistons",
-        "score": 0,
+        "score": 54,
         "record": "19-13",
         "winner": false
       }
@@ -41,16 +41,16 @@
       "sport": "NHL",
       "date": "2026-12-31T00:00Z",
       "shortName": "BUF @ FLA",
-      "state": "pre",
-      "statusText": "12/30 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "7:17 - 2nd",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -198 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "BUF",
         "name": "Buffalo Sabres",
         "shortName": "Sabres",
-        "score": 0,
+        "score": 3,
         "record": "20-14-5",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "FLA",
         "name": "Florida Panthers",
         "shortName": "Panthers",
-        "score": 0,
+        "score": 2,
         "record": "23-11-5",
         "winner": false
       }
@@ -68,16 +68,16 @@
       "sport": "NBA",
       "date": "2026-12-31T00:30Z",
       "shortName": "WSH @ TOR",
-      "state": "pre",
-      "statusText": "12/30 - 7:30 PM EST",
+      "state": "in",
+      "statusText": "6:54 - 2nd",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA TV",
-      "odds": "TOR -7.5 · O/U 218.5",
+      "odds": "",
       "away": {
         "code": "WSH",
         "name": "Washington Wizards",
         "shortName": "Wizards",
-        "score": 0,
+        "score": 36,
         "record": "12-21",
         "winner": false
       },
@@ -85,7 +85,7 @@
         "code": "TOR",
         "name": "Toronto Raptors",
         "shortName": "Raptors",
-        "score": 0,
+        "score": 49,
         "record": "13-19",
         "winner": false
       }
@@ -95,16 +95,16 @@
       "sport": "NHL",
       "date": "2026-12-31T00:30Z",
       "shortName": "EDM @ BOS",
-      "state": "pre",
-      "statusText": "12/30 - 7:30 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "TD Garden",
       "broadcast": "ESPN+",
-      "odds": "EDM -142 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "EDM",
         "name": "Edmonton Oilers",
         "shortName": "Oilers",
-        "score": 0,
+        "score": 2,
         "record": "28-9-4",
         "winner": false
       },
@@ -112,7 +112,7 @@
         "code": "BOS",
         "name": "Boston Bruins",
         "shortName": "Bruins",
-        "score": 0,
+        "score": 1,
         "record": "21-17-1",
         "winner": false
       }
@@ -122,16 +122,16 @@
       "sport": "NBA",
       "date": "2026-12-31T01:00Z",
       "shortName": "BOS @ CHI",
-      "state": "pre",
-      "statusText": "12/30 - 8:00 PM EST",
+      "state": "in",
+      "statusText": "1:57 - 1st",
       "venue": "United Center",
       "broadcast": "NBA League Pass",
-      "odds": "BOS -12.5 · O/U 225.5",
+      "odds": "",
       "away": {
         "code": "BOS",
         "name": "Boston Celtics",
         "shortName": "Celtics",
-        "score": 0,
+        "score": 26,
         "record": "24-8",
         "winner": false
       },
@@ -139,7 +139,7 @@
         "code": "CHI",
         "name": "Chicago Bulls",
         "shortName": "Bulls",
-        "score": 0,
+        "score": 21,
         "record": "13-19",
         "winner": false
       }
@@ -234,7 +234,7 @@
       "statusText": "12/30 - 10:00 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA TV",
-      "odds": "HOU -4.5 · O/U 219.5",
+      "odds": "HOU -4.5 · O/U 220.5",
       "away": {
         "code": "HOU",
         "name": "Houston Rockets",
