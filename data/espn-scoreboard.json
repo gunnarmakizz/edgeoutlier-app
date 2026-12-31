@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-31T01:32:06.728Z",
+  "updatedAt": "2026-12-31T02:43:37.793Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -10,39 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401910220",
-      "sport": "NBA",
-      "date": "2026-12-31T00:00Z",
-      "shortName": "NO @ DET",
-      "state": "in",
-      "statusText": "11:24 - 3rd",
-      "venue": "Little Caesars Arena",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "NO",
-        "name": "New Orleans Pelicans",
-        "shortName": "Pelicans",
-        "score": 57,
-        "record": "8-26",
-        "winner": false
-      },
-      "home": {
-        "code": "DET",
-        "name": "Detroit Pistons",
-        "shortName": "Pistons",
-        "score": 54,
-        "record": "19-13",
-        "winner": false
-      }
-    },
-    {
       "id": "401893031",
       "sport": "NHL",
       "date": "2026-12-31T00:00Z",
       "shortName": "BUF @ FLA",
       "state": "in",
-      "statusText": "7:17 - 2nd",
+      "statusText": "0:49 - 3rd",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -58,7 +31,7 @@
         "code": "FLA",
         "name": "Florida Panthers",
         "shortName": "Panthers",
-        "score": 2,
+        "score": 3,
         "record": "23-11-5",
         "winner": false
       }
@@ -69,7 +42,7 @@
       "date": "2026-12-31T00:30Z",
       "shortName": "WSH @ TOR",
       "state": "in",
-      "statusText": "6:54 - 2nd",
+      "statusText": "7:32 - 4th",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA TV",
       "odds": "",
@@ -77,7 +50,7 @@
         "code": "WSH",
         "name": "Washington Wizards",
         "shortName": "Wizards",
-        "score": 36,
+        "score": 85,
         "record": "12-21",
         "winner": false
       },
@@ -85,7 +58,7 @@
         "code": "TOR",
         "name": "Toronto Raptors",
         "shortName": "Raptors",
-        "score": 49,
+        "score": 97,
         "record": "13-19",
         "winner": false
       }
@@ -96,7 +69,7 @@
       "date": "2026-12-31T00:30Z",
       "shortName": "EDM @ BOS",
       "state": "in",
-      "statusText": "End of 1st",
+      "statusText": "End of 2nd",
       "venue": "TD Garden",
       "broadcast": "ESPN+",
       "odds": "",
@@ -123,7 +96,7 @@
       "date": "2026-12-31T01:00Z",
       "shortName": "BOS @ CHI",
       "state": "in",
-      "statusText": "1:57 - 1st",
+      "statusText": "2:52 - 3rd",
       "venue": "United Center",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -131,7 +104,7 @@
         "code": "BOS",
         "name": "Boston Celtics",
         "shortName": "Celtics",
-        "score": 26,
+        "score": 80,
         "record": "24-8",
         "winner": false
       },
@@ -139,7 +112,7 @@
         "code": "CHI",
         "name": "Chicago Bulls",
         "shortName": "Bulls",
-        "score": 21,
+        "score": 76,
         "record": "13-19",
         "winner": false
       }
@@ -149,16 +122,16 @@
       "sport": "NBA",
       "date": "2026-12-31T02:00Z",
       "shortName": "PHI @ PHX",
-      "state": "pre",
-      "statusText": "12/30 - 9:00 PM EST",
+      "state": "in",
+      "statusText": "10:31 - 2nd",
       "venue": "Mortgage Matchup Center",
       "broadcast": "NBA League Pass",
-      "odds": "PHX -3.5 · O/U 221.5",
+      "odds": "",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
         "shortName": "76ers",
-        "score": 0,
+        "score": 40,
         "record": "22-11",
         "winner": false
       },
@@ -166,7 +139,7 @@
         "code": "PHX",
         "name": "Phoenix Suns",
         "shortName": "Suns",
-        "score": 0,
+        "score": 31,
         "record": "16-16",
         "winner": false
       }
@@ -176,16 +149,16 @@
       "sport": "NBA",
       "date": "2026-12-31T02:00Z",
       "shortName": "NY @ UTAH",
-      "state": "pre",
-      "statusText": "12/30 - 9:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
-      "odds": "NY -5.5 · O/U 224.5",
+      "odds": "",
       "away": {
         "code": "NY",
         "name": "New York Knicks",
         "shortName": "Knicks",
-        "score": 0,
+        "score": 44,
         "record": "16-16",
         "winner": false
       },
@@ -193,7 +166,7 @@
         "code": "UTAH",
         "name": "Utah Jazz",
         "shortName": "Jazz",
-        "score": 0,
+        "score": 29,
         "record": "9-24",
         "winner": false
       }
@@ -203,11 +176,11 @@
       "sport": "NHL",
       "date": "2026-12-31T02:30Z",
       "shortName": "SEA @ VAN",
-      "state": "pre",
-      "statusText": "12/30 - 9:30 PM EST",
+      "state": "in",
+      "statusText": "16:43 - 1st",
       "venue": "Rogers Arena",
       "broadcast": "ESPN+",
-      "odds": "SEA -118 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "SEA",
         "name": "Seattle Kraken",
@@ -220,7 +193,7 @@
         "code": "VAN",
         "name": "Vancouver Canucks",
         "shortName": "Canucks",
-        "score": 0,
+        "score": 1,
         "record": "8-31-2",
         "winner": false
       }
@@ -736,6 +709,33 @@
         "score": 2,
         "record": "19-14-7",
         "winner": false
+      }
+    },
+    {
+      "id": "401910220",
+      "sport": "NBA",
+      "date": "2026-12-31T00:00Z",
+      "shortName": "NO @ DET",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Little Caesars Arena",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "NO",
+        "name": "New Orleans Pelicans",
+        "shortName": "Pelicans",
+        "score": 97,
+        "record": "8-27",
+        "winner": false
+      },
+      "home": {
+        "code": "DET",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "score": 115,
+        "record": "20-13",
+        "winner": true
       }
     }
   ]
