@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-31T04:48:42.315Z",
+  "updatedAt": "2026-12-31T05:45:35.497Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -9,114 +9,6 @@
   "totalGames": 27,
   "errors": [],
   "games": [
-    {
-      "id": "401910224",
-      "sport": "NBA",
-      "date": "2026-12-31T02:00Z",
-      "shortName": "NY @ UTAH",
-      "state": "in",
-      "statusText": "5.0 - 4th",
-      "venue": "Delta Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "NY",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "score": 111,
-        "record": "16-16",
-        "winner": false
-      },
-      "home": {
-        "code": "UTAH",
-        "name": "Utah Jazz",
-        "shortName": "Jazz",
-        "score": 108,
-        "record": "9-24",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893033",
-      "sport": "NHL",
-      "date": "2026-12-31T02:30Z",
-      "shortName": "SEA @ VAN",
-      "state": "in",
-      "statusText": "6:47 - 3rd",
-      "venue": "Rogers Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "SEA",
-        "name": "Seattle Kraken",
-        "shortName": "Kraken",
-        "score": 1,
-        "record": "16-14-7",
-        "winner": false
-      },
-      "home": {
-        "code": "VAN",
-        "name": "Vancouver Canucks",
-        "shortName": "Canucks",
-        "score": 2,
-        "record": "8-31-2",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910225",
-      "sport": "NBA",
-      "date": "2026-12-31T03:00Z",
-      "shortName": "HOU @ GS",
-      "state": "in",
-      "statusText": "45.0 - 3rd",
-      "venue": "Chase Center",
-      "broadcast": "NBA TV",
-      "odds": "",
-      "away": {
-        "code": "HOU",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "score": 84,
-        "record": "22-10",
-        "winner": false
-      },
-      "home": {
-        "code": "GS",
-        "name": "Golden State Warriors",
-        "shortName": "Warriors",
-        "score": 81,
-        "record": "16-17",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893034",
-      "sport": "NHL",
-      "date": "2026-12-31T03:00Z",
-      "shortName": "TOR @ LA",
-      "state": "in",
-      "statusText": "End of 2nd",
-      "venue": "crypto.com Arena",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "TOR",
-        "name": "Toronto Maple Leafs",
-        "shortName": "Maple Leafs",
-        "score": 2,
-        "record": "13-21-7",
-        "winner": false
-      },
-      "home": {
-        "code": "LA",
-        "name": "Los Angeles Kings",
-        "shortName": "Kings",
-        "score": 1,
-        "record": "17-17-3",
-        "winner": false
-      }
-    },
     {
       "id": "401873156",
       "sport": "NFL",
@@ -735,6 +627,114 @@
         "shortName": "Suns",
         "score": 123,
         "record": "17-16",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910224",
+      "sport": "NBA",
+      "date": "2026-12-31T02:00Z",
+      "shortName": "NY @ UTAH",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Delta Center",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "score": 115,
+        "record": "17-16",
+        "winner": true
+      },
+      "home": {
+        "code": "UTAH",
+        "name": "Utah Jazz",
+        "shortName": "Jazz",
+        "score": 111,
+        "record": "9-25",
+        "winner": false
+      }
+    },
+    {
+      "id": "401893033",
+      "sport": "NHL",
+      "date": "2026-12-31T02:30Z",
+      "shortName": "SEA @ VAN",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Rogers Arena",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "SEA",
+        "name": "Seattle Kraken",
+        "shortName": "Kraken",
+        "score": 1,
+        "record": "16-15-7",
+        "winner": false
+      },
+      "home": {
+        "code": "VAN",
+        "name": "Vancouver Canucks",
+        "shortName": "Canucks",
+        "score": 3,
+        "record": "9-31-2",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910225",
+      "sport": "NBA",
+      "date": "2026-12-31T03:00Z",
+      "shortName": "HOU @ GS",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Chase Center",
+      "broadcast": "NBA TV",
+      "odds": "",
+      "away": {
+        "code": "HOU",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "score": 105,
+        "record": "22-11",
+        "winner": false
+      },
+      "home": {
+        "code": "GS",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "score": 106,
+        "record": "17-17",
+        "winner": true
+      }
+    },
+    {
+      "id": "401893034",
+      "sport": "NHL",
+      "date": "2026-12-31T03:00Z",
+      "shortName": "TOR @ LA",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "crypto.com Arena",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "TOR",
+        "name": "Toronto Maple Leafs",
+        "shortName": "Maple Leafs",
+        "score": 2,
+        "record": "13-22-7",
+        "winner": false
+      },
+      "home": {
+        "code": "LA",
+        "name": "Los Angeles Kings",
+        "shortName": "Kings",
+        "score": 3,
+        "record": "18-17-3",
         "winner": true
       }
     }
