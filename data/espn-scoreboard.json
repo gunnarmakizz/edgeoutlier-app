@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T18:45:01.758Z",
+  "updatedAt": "2027-01-01T19:38:29.549Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -14,16 +14,16 @@
       "sport": "NHL",
       "date": "2027-01-01T19:00Z",
       "shortName": "FLA @ NSH",
-      "state": "pre",
-      "statusText": "1/1 - 2:00 PM EST",
+      "state": "in",
+      "statusText": "4:34 - 1st",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -148 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "FLA",
         "name": "Florida Panthers",
         "shortName": "Panthers",
-        "score": 0,
+        "score": 2,
         "record": "24-11-5",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "NSH",
         "name": "Nashville Predators",
         "shortName": "Predators",
-        "score": 0,
+        "score": 2,
         "record": "21-10-9",
         "winner": false
       }
@@ -45,7 +45,7 @@
       "statusText": "1/1 - 3:00 PM EST",
       "venue": "United Center",
       "broadcast": "ESPN+",
-      "odds": "BOS -135 · O/U 6.5",
+      "odds": "BOS -130 · O/U 6.5",
       "away": {
         "code": "BOS",
         "name": "Boston Bruins",
@@ -288,7 +288,7 @@
       "statusText": "1/1 - 9:30 PM EST",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
-      "odds": "BOS -8.5 · O/U 225.5",
+      "odds": "BOS -7.5 · O/U 223.5",
       "away": {
         "code": "BOS",
         "name": "Boston Celtics",
