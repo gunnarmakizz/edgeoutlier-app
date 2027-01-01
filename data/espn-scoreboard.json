@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T21:11:30.258Z",
+  "updatedAt": "2027-01-01T22:01:36.622Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -15,7 +15,7 @@
       "date": "2027-01-01T19:00Z",
       "shortName": "FLA @ NSH",
       "state": "in",
-      "statusText": "17:28 - 3rd",
+      "statusText": "In SO",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "FLA",
         "name": "Florida Panthers",
         "shortName": "Panthers",
-        "score": 2,
+        "score": 3,
         "record": "24-11-5",
         "winner": false
       },
@@ -42,7 +42,7 @@
       "date": "2027-01-01T20:00Z",
       "shortName": "BOS @ CHI",
       "state": "in",
-      "statusText": "17:27 - 2nd",
+      "statusText": "End of 2nd",
       "venue": "United Center",
       "broadcast": "ESPN+",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "BOS",
         "name": "Boston Bruins",
         "shortName": "Bruins",
-        "score": 0,
+        "score": 1,
         "record": "21-18-1",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "CHI",
         "name": "Chicago Blackhawks",
         "shortName": "Blackhawks",
-        "score": 1,
+        "score": 3,
         "record": "14-22-2",
         "winner": false
       }
@@ -69,7 +69,7 @@
       "date": "2027-01-01T21:00Z",
       "shortName": "NJ @ ANA",
       "state": "in",
-      "statusText": "17:39 - 1st",
+      "statusText": "End of 1st",
       "venue": "Honda Center",
       "broadcast": "ESPN+",
       "odds": "",
@@ -96,7 +96,7 @@
       "date": "2027-01-01T21:00Z",
       "shortName": "PHI @ SJ",
       "state": "in",
-      "statusText": "18:16 - 1st",
+      "statusText": "19:25 - 2nd",
       "venue": "SAP Center at San Jose",
       "broadcast": "ESPN+",
       "odds": "",
@@ -104,7 +104,7 @@
         "code": "PHI",
         "name": "Philadelphia Flyers",
         "shortName": "Flyers",
-        "score": 0,
+        "score": 1,
         "record": "15-19-7",
         "winner": false
       },
@@ -126,7 +126,7 @@
       "statusText": "1/1 - 5:00 PM EST",
       "venue": "Capital One Arena",
       "broadcast": "NBA TV",
-      "odds": "SA -11.5 · O/U 216.5",
+      "odds": "SA -11.5 · O/U 215.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
@@ -234,7 +234,7 @@
       "statusText": "1/1 - 8:00 PM EST",
       "venue": "Fiserv Forum",
       "broadcast": "NBA League Pass",
-      "odds": "PHI -12.5 · O/U 229.5",
+      "odds": "PHI -11.5 · O/U 229.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -612,7 +612,7 @@
       "statusText": "1/3 - 4:25 PM EST",
       "venue": "Soldier Field",
       "broadcast": "Fox",
-      "odds": "CHI -6 · O/U 49.5",
+      "odds": "CHI -5.5 · O/U 49.5",
       "away": {
         "code": "DET",
         "name": "Detroit Lions",
