@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2026-12-31T23:58:43.291Z",
+  "updatedAt": "2027-01-01T00:57:29.726Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -15,7 +15,7 @@
       "date": "2026-12-31T23:00Z",
       "shortName": "BKN @ SAC",
       "state": "in",
-      "statusText": "2:57 - 2nd",
+      "statusText": "10:54 - 4th",
       "venue": "Golden 1 Center",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "BKN",
         "name": "Brooklyn Nets",
         "shortName": "Nets",
-        "score": 53,
+        "score": 101,
         "record": "12-21",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "SAC",
         "name": "Sacramento Kings",
         "shortName": "Kings",
-        "score": 49,
+        "score": 81,
         "record": "4-27",
         "winner": false
       }
@@ -42,7 +42,7 @@
       "date": "2026-12-31T23:00Z",
       "shortName": "COL @ UTA",
       "state": "in",
-      "statusText": "2:15 - 1st",
+      "statusText": "2:08 - 2nd",
       "venue": "Rice-Eccles Stadium",
       "broadcast": "TNT",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "COL",
         "name": "Colorado Avalanche",
         "shortName": "Avalanche",
-        "score": 0,
+        "score": 1,
         "record": "23-10-5",
         "winner": false
       },
@@ -72,7 +72,7 @@
       "statusText": "12/31 - 8:00 PM EST",
       "venue": "Smoothie King Center",
       "broadcast": "NBA League Pass",
-      "odds": "LAL -10.5 · O/U 226.5",
+      "odds": "LAL -11.5 · O/U 226.5",
       "away": {
         "code": "LAL",
         "name": "Los Angeles Lakers",
@@ -99,7 +99,7 @@
       "statusText": "12/31 - 8:00 PM EST",
       "venue": "Paycom Center",
       "broadcast": "NBA League Pass",
-      "odds": "OKC -2.5 · O/U 226.5",
+      "odds": "OKC -2.5 · O/U 225.5",
       "away": {
         "code": "MIA",
         "name": "Miami Heat",
@@ -126,7 +126,7 @@
       "statusText": "12/31 - 8:00 PM EST",
       "venue": "Scotiabank Saddledome",
       "broadcast": "ESPN+",
-      "odds": "WPG -135 · O/U 6.5",
+      "odds": "WPG -142 · O/U 6.5",
       "away": {
         "code": "WPG",
         "name": "Winnipeg Jets",
@@ -153,7 +153,7 @@
       "statusText": "12/31 - 8:15 PM EST",
       "venue": "Paycor Stadium",
       "broadcast": "Prime Video",
-      "odds": "CIN -10.5 · O/U 51.5",
+      "odds": "CIN -11.5 · O/U 52.5",
       "away": {
         "code": "BAL",
         "name": "Baltimore Ravens",
