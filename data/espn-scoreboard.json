@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T03:48:49.766Z",
+  "updatedAt": "2027-01-01T04:52:20.598Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -9,87 +9,6 @@
   "totalGames": 33,
   "errors": [],
   "games": [
-    {
-      "id": "401873156",
-      "sport": "NFL",
-      "date": "2027-01-01T01:15Z",
-      "shortName": "BAL @ CIN",
-      "state": "in",
-      "statusText": "9:23 - 4th",
-      "venue": "Paycor Stadium",
-      "broadcast": "Prime Video",
-      "odds": "",
-      "away": {
-        "code": "BAL",
-        "name": "Baltimore Ravens",
-        "shortName": "Ravens",
-        "score": 27,
-        "record": "5-9-1",
-        "winner": false
-      },
-      "home": {
-        "code": "CIN",
-        "name": "Cincinnati Bengals",
-        "shortName": "Bengals",
-        "score": 23,
-        "record": "10-5",
-        "winner": false
-      }
-    },
-    {
-      "id": "401910234",
-      "sport": "NBA",
-      "date": "2027-01-01T02:00Z",
-      "shortName": "NY @ PHX",
-      "state": "in",
-      "statusText": "5:40 - 3rd",
-      "venue": "Mortgage Matchup Center",
-      "broadcast": "NBA TV",
-      "odds": "",
-      "away": {
-        "code": "NY",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "score": 69,
-        "record": "17-16",
-        "winner": false
-      },
-      "home": {
-        "code": "PHX",
-        "name": "Phoenix Suns",
-        "shortName": "Suns",
-        "score": 82,
-        "record": "17-16",
-        "winner": false
-      }
-    },
-    {
-      "id": "401893041",
-      "sport": "NHL",
-      "date": "2027-01-01T02:00Z",
-      "shortName": "NYR @ DAL",
-      "state": "in",
-      "statusText": "0:21 - 2nd",
-      "venue": "American Airlines Center",
-      "broadcast": "ESPN+",
-      "odds": "",
-      "away": {
-        "code": "NYR",
-        "name": "New York Rangers",
-        "shortName": "Rangers",
-        "score": 3,
-        "record": "21-16-3",
-        "winner": false
-      },
-      "home": {
-        "code": "DAL",
-        "name": "Dallas Stars",
-        "shortName": "Stars",
-        "score": 4,
-        "record": "22-13-3",
-        "winner": false
-      }
-    },
     {
       "id": "401873160",
       "sport": "NFL",
@@ -234,7 +153,7 @@
       "statusText": "1/3 - 1:00 PM EST",
       "venue": "Nissan Stadium",
       "broadcast": "CBS",
-      "odds": "PIT -2.5 · O/U 38.5",
+      "odds": "PIT -3 · O/U 38.5",
       "away": {
         "code": "PIT",
         "name": "Pittsburgh Steelers",
@@ -898,6 +817,87 @@
         "score": 5,
         "record": "17-20-4",
         "winner": true
+      }
+    },
+    {
+      "id": "401873156",
+      "sport": "NFL",
+      "date": "2027-01-01T01:15Z",
+      "shortName": "BAL @ CIN",
+      "state": "post",
+      "statusText": "Final/OT",
+      "venue": "Paycor Stadium",
+      "broadcast": "Prime Video",
+      "odds": "",
+      "away": {
+        "code": "BAL",
+        "name": "Baltimore Ravens",
+        "shortName": "Ravens",
+        "score": 30,
+        "record": "5-10-1",
+        "winner": false
+      },
+      "home": {
+        "code": "CIN",
+        "name": "Cincinnati Bengals",
+        "shortName": "Bengals",
+        "score": 37,
+        "record": "11-5",
+        "winner": true
+      }
+    },
+    {
+      "id": "401910234",
+      "sport": "NBA",
+      "date": "2027-01-01T02:00Z",
+      "shortName": "NY @ PHX",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Mortgage Matchup Center",
+      "broadcast": "NBA TV",
+      "odds": "",
+      "away": {
+        "code": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "score": 102,
+        "record": "17-17",
+        "winner": false
+      },
+      "home": {
+        "code": "PHX",
+        "name": "Phoenix Suns",
+        "shortName": "Suns",
+        "score": 121,
+        "record": "18-16",
+        "winner": true
+      }
+    },
+    {
+      "id": "401893041",
+      "sport": "NHL",
+      "date": "2027-01-01T02:00Z",
+      "shortName": "NYR @ DAL",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "American Airlines Center",
+      "broadcast": "ESPN+",
+      "odds": "",
+      "away": {
+        "code": "NYR",
+        "name": "New York Rangers",
+        "shortName": "Rangers",
+        "score": 5,
+        "record": "22-16-3",
+        "winner": true
+      },
+      "home": {
+        "code": "DAL",
+        "name": "Dallas Stars",
+        "shortName": "Stars",
+        "score": 4,
+        "record": "22-14-3",
+        "winner": false
       }
     }
   ]
