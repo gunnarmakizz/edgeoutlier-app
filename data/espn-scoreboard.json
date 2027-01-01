@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T20:29:37.544Z",
+  "updatedAt": "2027-01-01T21:11:30.258Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -15,7 +15,7 @@
       "date": "2027-01-01T19:00Z",
       "shortName": "FLA @ NSH",
       "state": "in",
-      "statusText": "8:51 - 2nd",
+      "statusText": "17:28 - 3rd",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -42,7 +42,7 @@
       "date": "2027-01-01T20:00Z",
       "shortName": "BOS @ CHI",
       "state": "in",
-      "statusText": "9:27 - 1st",
+      "statusText": "17:27 - 2nd",
       "venue": "United Center",
       "broadcast": "ESPN+",
       "odds": "",
@@ -58,7 +58,7 @@
         "code": "CHI",
         "name": "Chicago Blackhawks",
         "shortName": "Blackhawks",
-        "score": 0,
+        "score": 1,
         "record": "14-22-2",
         "winner": false
       }
@@ -68,11 +68,11 @@
       "sport": "NHL",
       "date": "2027-01-01T21:00Z",
       "shortName": "NJ @ ANA",
-      "state": "pre",
-      "statusText": "1/1 - 4:00 PM EST",
+      "state": "in",
+      "statusText": "17:39 - 1st",
       "venue": "Honda Center",
       "broadcast": "ESPN+",
-      "odds": "NJ -148 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "NJ",
         "name": "New Jersey Devils",
@@ -95,11 +95,11 @@
       "sport": "NHL",
       "date": "2027-01-01T21:00Z",
       "shortName": "PHI @ SJ",
-      "state": "pre",
-      "statusText": "1/1 - 4:00 PM EST",
+      "state": "in",
+      "statusText": "18:16 - 1st",
       "venue": "SAP Center at San Jose",
       "broadcast": "ESPN+",
-      "odds": "SJ -118 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "PHI",
         "name": "Philadelphia Flyers",
@@ -126,7 +126,7 @@
       "statusText": "1/1 - 5:00 PM EST",
       "venue": "Capital One Arena",
       "broadcast": "NBA TV",
-      "odds": "SA -12.5 · O/U 216.5",
+      "odds": "SA -11.5 · O/U 216.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
