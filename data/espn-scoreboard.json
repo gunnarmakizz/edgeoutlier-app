@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T08:09:13.172Z",
+  "updatedAt": "2027-01-01T09:18:04.355Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -45,7 +45,7 @@
       "statusText": "1/2 - 8:00 PM EST",
       "venue": "SoFi Stadium",
       "broadcast": "Peacock",
-      "odds": "KC -7.5 · O/U 43.5",
+      "odds": "KC -7.5 · O/U 44.5",
       "away": {
         "code": "KC",
         "name": "Kansas City Chiefs",
