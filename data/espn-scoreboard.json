@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T16:14:16.793Z",
+  "updatedAt": "2027-01-01T17:11:03.618Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -261,7 +261,7 @@
       "statusText": "1/1 - 8:30 PM EST",
       "venue": "Toyota Center (Houston)",
       "broadcast": "NBA TV",
-      "odds": "HOU -13.5 · O/U 221.5",
+      "odds": "HOU -13.5 · O/U 219.5",
       "away": {
         "code": "DAL",
         "name": "Dallas Mavericks",
@@ -693,7 +693,7 @@
       "statusText": "1/4 - 8:15 PM EST",
       "venue": "Lambeau Field",
       "broadcast": "ESPN",
-      "odds": "GB -3.5 · O/U 40.5",
+      "odds": "GB -3.5 · O/U 41.5",
       "away": {
         "code": "HOU",
         "name": "Houston Texans",
