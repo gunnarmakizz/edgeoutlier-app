@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T19:38:29.549Z",
+  "updatedAt": "2027-01-01T20:29:37.544Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -15,7 +15,7 @@
       "date": "2027-01-01T19:00Z",
       "shortName": "FLA @ NSH",
       "state": "in",
-      "statusText": "4:34 - 1st",
+      "statusText": "8:51 - 2nd",
       "venue": "Bridgestone Arena",
       "broadcast": "ESPN+",
       "odds": "",
@@ -31,7 +31,7 @@
         "code": "NSH",
         "name": "Nashville Predators",
         "shortName": "Predators",
-        "score": 2,
+        "score": 3,
         "record": "21-10-9",
         "winner": false
       }
@@ -41,11 +41,11 @@
       "sport": "NHL",
       "date": "2027-01-01T20:00Z",
       "shortName": "BOS @ CHI",
-      "state": "pre",
-      "statusText": "1/1 - 3:00 PM EST",
+      "state": "in",
+      "statusText": "9:27 - 1st",
       "venue": "United Center",
       "broadcast": "ESPN+",
-      "odds": "BOS -130 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "BOS",
         "name": "Boston Bruins",
@@ -126,7 +126,7 @@
       "statusText": "1/1 - 5:00 PM EST",
       "venue": "Capital One Arena",
       "broadcast": "NBA TV",
-      "odds": "SA -11.5 · O/U 216.5",
+      "odds": "SA -12.5 · O/U 216.5",
       "away": {
         "code": "SA",
         "name": "San Antonio Spurs",
@@ -180,7 +180,7 @@
       "statusText": "1/1 - 7:30 PM EST",
       "venue": "Little Caesars Arena",
       "broadcast": "",
-      "odds": "DET -6.5 · O/U 212.5",
+      "odds": "DET -6.5 · O/U 213.5",
       "away": {
         "code": "ORL",
         "name": "Orlando Magic",
@@ -207,7 +207,7 @@
       "statusText": "1/1 - 7:30 PM EST",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA League Pass",
-      "odds": "TOR -9.5 · O/U 218.5",
+      "odds": "TOR -9.5 · O/U 217.5",
       "away": {
         "code": "LAC",
         "name": "LA Clippers",
@@ -234,7 +234,7 @@
       "statusText": "1/1 - 8:00 PM EST",
       "venue": "Fiserv Forum",
       "broadcast": "NBA League Pass",
-      "odds": "PHI -13.5 · O/U 229.5",
+      "odds": "PHI -12.5 · O/U 229.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia 76ers",
@@ -288,7 +288,7 @@
       "statusText": "1/1 - 9:30 PM EST",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
-      "odds": "BOS -7.5 · O/U 223.5",
+      "odds": "BOS -8.5 · O/U 224.5",
       "away": {
         "code": "BOS",
         "name": "Boston Celtics",
@@ -342,7 +342,7 @@
       "statusText": "1/2 - 8:00 PM EST",
       "venue": "SoFi Stadium",
       "broadcast": "Peacock",
-      "odds": "KC -7.5 · O/U 44.5",
+      "odds": "KC -7 · O/U 43.5",
       "away": {
         "code": "KC",
         "name": "Kansas City Chiefs",
