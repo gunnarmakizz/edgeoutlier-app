@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2026-12-31T17:49:47.551Z",
+  "updatedAt": "2027-01-01T17:40:26.266Z",
   "eventsFetched": 2,
   "propsUpdated": 2,
   "totalProps": 8,
   "quota": {
-    "remaining": 341,
-    "used": 159,
+    "remaining": 486,
+    "used": 14,
     "buffer": 80
   },
   "errors": [],
@@ -101,25 +101,25 @@
       "sport": "NHL",
       "market": "player_points",
       "stat": "PTS",
-      "eventId": "25b713fba7117a73a8bc7aa6d4c2f4f4",
-      "awayTeam": "Vegas Golden Knights",
-      "homeTeam": "Minnesota Wild",
-      "commenceTime": "2026-12-28T19:10:00Z",
-      "fetchedAt": "2026-12-28T17:52:16.414Z",
+      "eventId": "ea45dd769f60f2e0e0770554f0f1d3fe",
+      "awayTeam": "Minnesota Wild",
+      "homeTeam": "Pittsburgh Penguins",
+      "commenceTime": "2027-01-01T23:10:00Z",
+      "fetchedAt": "2027-01-01T17:40:26.266Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 1.5,
-          "over": 140,
-          "under": -195,
-          "lastUpdate": "2026-12-28T17:51:49Z"
+          "over": 135,
+          "under": -185,
+          "lastUpdate": "2027-01-01T17:40:14Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
-          "line": 0.5,
-          "over": -295,
-          "under": 210,
-          "lastUpdate": "2026-12-28T17:51:33Z"
+          "line": 1.5,
+          "over": 135,
+          "under": -185,
+          "lastUpdate": "2027-01-01T17:40:04Z"
         }
       }
     },
@@ -213,39 +213,32 @@
       "sport": "NBA",
       "market": "player_rebounds",
       "stat": "REB",
-      "eventId": "387a0bb14c3c956ac5d8064d804c8442",
+      "eventId": "6aaf2faa33b42f9639075b084d480ddb",
       "awayTeam": "San Antonio Spurs",
-      "homeTeam": "Charlotte Hornets",
-      "commenceTime": "2026-12-31T18:10:00Z",
-      "fetchedAt": "2026-12-31T17:49:47.551Z",
+      "homeTeam": "Washington Wizards",
+      "commenceTime": "2027-01-01T22:10:00Z",
+      "fetchedAt": "2027-01-01T17:40:26.266Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
           "line": 11.5,
-          "over": 112,
-          "under": -142,
-          "lastUpdate": "2026-12-31T17:49:32Z"
-        },
-        "BR": {
-          "bookTitle": "BetRivers",
-          "line": 10.5,
-          "over": -130,
-          "under": -104,
-          "lastUpdate": "2026-12-31T17:49:33Z"
+          "over": -138,
+          "under": 104,
+          "lastUpdate": "2027-01-01T17:40:08Z"
         },
         "DK": {
           "bookTitle": "DraftKings",
-          "line": 10.5,
-          "over": -140,
-          "under": 106,
-          "lastUpdate": "2026-12-31T17:49:30Z"
-        },
-        "MGM": {
-          "bookTitle": "BetMGM",
           "line": 11.5,
-          "over": -105,
-          "under": -125,
-          "lastUpdate": "2026-12-31T17:49:44Z"
+          "over": -120,
+          "under": -109,
+          "lastUpdate": "2027-01-01T17:39:30Z"
+        },
+        "BR": {
+          "bookTitle": "BetRivers",
+          "line": 12.5,
+          "over": 107,
+          "under": -148,
+          "lastUpdate": "2027-01-01T17:39:54Z"
         }
       }
     },
