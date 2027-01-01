@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-01T00:57:29.726Z",
+  "updatedAt": "2027-01-01T01:59:48.703Z",
   "counts": {
     "NFL": 16,
     "NBA": 9,
@@ -10,39 +10,12 @@
   "errors": [],
   "games": [
     {
-      "id": "401910231",
-      "sport": "NBA",
-      "date": "2026-12-31T23:00Z",
-      "shortName": "BKN @ SAC",
-      "state": "in",
-      "statusText": "10:54 - 4th",
-      "venue": "Golden 1 Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "BKN",
-        "name": "Brooklyn Nets",
-        "shortName": "Nets",
-        "score": 101,
-        "record": "12-21",
-        "winner": false
-      },
-      "home": {
-        "code": "SAC",
-        "name": "Sacramento Kings",
-        "shortName": "Kings",
-        "score": 81,
-        "record": "4-27",
-        "winner": false
-      }
-    },
-    {
       "id": "401891812",
       "sport": "NHL",
       "date": "2026-12-31T23:00Z",
       "shortName": "COL @ UTA",
       "state": "in",
-      "statusText": "2:08 - 2nd",
+      "statusText": "3:05 - 3rd",
       "venue": "Rice-Eccles Stadium",
       "broadcast": "TNT",
       "odds": "",
@@ -58,7 +31,7 @@
         "code": "UTA",
         "name": "Utah Mammoth",
         "shortName": "Mammoth",
-        "score": 0,
+        "score": 1,
         "record": "21-15-5",
         "winner": false
       }
@@ -68,16 +41,16 @@
       "sport": "NBA",
       "date": "2027-01-01T01:00Z",
       "shortName": "LAL @ NO",
-      "state": "pre",
-      "statusText": "12/31 - 8:00 PM EST",
+      "state": "in",
+      "statusText": "3:20 - 2nd",
       "venue": "Smoothie King Center",
       "broadcast": "NBA League Pass",
-      "odds": "LAL -11.5 · O/U 226.5",
+      "odds": "",
       "away": {
         "code": "LAL",
         "name": "Los Angeles Lakers",
         "shortName": "Lakers",
-        "score": 0,
+        "score": 53,
         "record": "25-8",
         "winner": false
       },
@@ -85,7 +58,7 @@
         "code": "NO",
         "name": "New Orleans Pelicans",
         "shortName": "Pelicans",
-        "score": 0,
+        "score": 49,
         "record": "8-27",
         "winner": false
       }
@@ -95,16 +68,16 @@
       "sport": "NBA",
       "date": "2027-01-01T01:00Z",
       "shortName": "MIA @ OKC",
-      "state": "pre",
-      "statusText": "12/31 - 8:00 PM EST",
+      "state": "in",
+      "statusText": "4:34 - 2nd",
       "venue": "Paycom Center",
       "broadcast": "NBA League Pass",
-      "odds": "OKC -2.5 · O/U 225.5",
+      "odds": "",
       "away": {
         "code": "MIA",
         "name": "Miami Heat",
         "shortName": "Heat",
-        "score": 0,
+        "score": 41,
         "record": "20-13",
         "winner": false
       },
@@ -112,7 +85,7 @@
         "code": "OKC",
         "name": "Oklahoma City Thunder",
         "shortName": "Thunder",
-        "score": 0,
+        "score": 45,
         "record": "19-14",
         "winner": false
       }
@@ -122,11 +95,11 @@
       "sport": "NHL",
       "date": "2027-01-01T01:00Z",
       "shortName": "WPG @ CGY",
-      "state": "pre",
-      "statusText": "12/31 - 8:00 PM EST",
+      "state": "in",
+      "statusText": "End of 1st",
       "venue": "Scotiabank Saddledome",
       "broadcast": "ESPN+",
-      "odds": "WPG -142 · O/U 6.5",
+      "odds": "",
       "away": {
         "code": "WPG",
         "name": "Winnipeg Jets",
@@ -139,7 +112,7 @@
         "code": "CGY",
         "name": "Calgary Flames",
         "shortName": "Flames",
-        "score": 0,
+        "score": 2,
         "record": "16-20-4",
         "winner": false
       }
@@ -149,16 +122,16 @@
       "sport": "NFL",
       "date": "2027-01-01T01:15Z",
       "shortName": "BAL @ CIN",
-      "state": "pre",
-      "statusText": "12/31 - 8:15 PM EST",
+      "state": "in",
+      "statusText": "14:57 - 2nd",
       "venue": "Paycor Stadium",
       "broadcast": "Prime Video",
-      "odds": "CIN -11.5 · O/U 52.5",
+      "odds": "",
       "away": {
         "code": "BAL",
         "name": "Baltimore Ravens",
         "shortName": "Ravens",
-        "score": 0,
+        "score": 7,
         "record": "5-9-1",
         "winner": false
       },
@@ -166,7 +139,7 @@
         "code": "CIN",
         "name": "Cincinnati Bengals",
         "shortName": "Bengals",
-        "score": 0,
+        "score": 7,
         "record": "10-5",
         "winner": false
       }
@@ -180,7 +153,7 @@
       "statusText": "12/31 - 9:00 PM EST",
       "venue": "Mortgage Matchup Center",
       "broadcast": "NBA TV",
-      "odds": "NY -1.5 · O/U 214.5",
+      "odds": "NY -1.5 · O/U 215.5",
       "away": {
         "code": "NY",
         "name": "New York Knicks",
@@ -207,7 +180,7 @@
       "statusText": "12/31 - 9:00 PM EST",
       "venue": "American Airlines Center",
       "broadcast": "ESPN+",
-      "odds": "DAL -135 · O/U 6.5",
+      "odds": "DAL -155 · O/U 6.5",
       "away": {
         "code": "NYR",
         "name": "New York Rangers",
@@ -558,7 +531,7 @@
       "statusText": "1/3 - 4:25 PM EST",
       "venue": "Levi's Stadium",
       "broadcast": "Fox",
-      "odds": "SF -15.5 · O/U 39.5",
+      "odds": "SF -15.5 · O/U 38.5",
       "away": {
         "code": "PHI",
         "name": "Philadelphia Eagles",
@@ -897,6 +870,33 @@
         "shortName": "Timberwolves",
         "score": 114,
         "record": "22-13",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910231",
+      "sport": "NBA",
+      "date": "2026-12-31T23:00Z",
+      "shortName": "BKN @ SAC",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Golden 1 Center",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "BKN",
+        "name": "Brooklyn Nets",
+        "shortName": "Nets",
+        "score": 129,
+        "record": "13-21",
+        "winner": true
+      },
+      "home": {
+        "code": "SAC",
+        "name": "Sacramento Kings",
+        "shortName": "Kings",
+        "score": 105,
+        "record": "4-28",
         "winner": false
       }
     }
