@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-02T04:39:17.599Z",
+  "updatedAt": "2027-01-02T05:35:35.031Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -9,33 +9,6 @@
   "totalGames": 27,
   "errors": [],
   "games": [
-    {
-      "id": "401910240",
-      "sport": "NBA",
-      "date": "2027-01-02T02:30Z",
-      "shortName": "BOS @ UTAH",
-      "state": "in",
-      "statusText": "7:17 - 4th",
-      "venue": "Delta Center",
-      "broadcast": "NBA League Pass",
-      "odds": "",
-      "away": {
-        "code": "BOS",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "score": 109,
-        "record": "25-8",
-        "winner": false
-      },
-      "home": {
-        "code": "UTAH",
-        "name": "Utah Jazz",
-        "shortName": "Jazz",
-        "score": 93,
-        "record": "9-25",
-        "winner": false
-      }
-    },
     {
       "id": "401873160",
       "sport": "NFL",
@@ -735,6 +708,33 @@
         "shortName": "Rockets",
         "score": 104,
         "record": "22-12",
+        "winner": false
+      }
+    },
+    {
+      "id": "401910240",
+      "sport": "NBA",
+      "date": "2027-01-02T02:30Z",
+      "shortName": "BOS @ UTAH",
+      "state": "post",
+      "statusText": "Final",
+      "venue": "Delta Center",
+      "broadcast": "NBA League Pass",
+      "odds": "",
+      "away": {
+        "code": "BOS",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "score": 121,
+        "record": "26-8",
+        "winner": true
+      },
+      "home": {
+        "code": "UTAH",
+        "name": "Utah Jazz",
+        "shortName": "Jazz",
+        "score": 107,
+        "record": "9-26",
         "winner": false
       }
     }
