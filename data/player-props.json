@@ -1,12 +1,12 @@
 {
   "source": "the-odds-api",
-  "updatedAt": "2027-01-01T17:40:26.266Z",
+  "updatedAt": "2027-01-02T17:37:33.180Z",
   "eventsFetched": 2,
-  "propsUpdated": 2,
-  "totalProps": 8,
+  "propsUpdated": 4,
+  "totalProps": 6,
   "quota": {
-    "remaining": 486,
-    "used": 14,
+    "remaining": 471,
+    "used": 29,
     "buffer": 80
   },
   "errors": [],
@@ -17,25 +17,25 @@
       "sport": "NHL",
       "market": "player_points",
       "stat": "PTS",
-      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "eventId": "24d63aab529a18d41b492f81eb361a90",
       "awayTeam": "Edmonton Oilers",
-      "homeTeam": "Boston Bruins",
-      "commenceTime": "2026-12-31T00:40:00Z",
-      "fetchedAt": "2026-12-30T17:48:10.959Z",
+      "homeTeam": "Detroit Red Wings",
+      "commenceTime": "2027-01-02T20:30:00Z",
+      "fetchedAt": "2027-01-02T17:37:33.180Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 1.5,
-          "over": -130,
-          "under": -105,
-          "lastUpdate": "2026-12-30T17:47:29Z"
+          "over": -140,
+          "under": 105,
+          "lastUpdate": "2027-01-02T17:37:28Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 1.5,
-          "over": -125,
-          "under": -105,
-          "lastUpdate": "2026-12-30T17:47:47Z"
+          "over": -140,
+          "under": 105,
+          "lastUpdate": "2027-01-02T17:37:28Z"
         }
       }
     },
@@ -45,25 +45,25 @@
       "sport": "NHL",
       "market": "player_points",
       "stat": "PTS",
-      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "eventId": "24d63aab529a18d41b492f81eb361a90",
       "awayTeam": "Edmonton Oilers",
-      "homeTeam": "Boston Bruins",
-      "commenceTime": "2026-12-31T00:40:00Z",
-      "fetchedAt": "2026-12-30T17:48:10.959Z",
+      "homeTeam": "Detroit Red Wings",
+      "commenceTime": "2027-01-02T20:30:00Z",
+      "fetchedAt": "2027-01-02T17:37:33.180Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 1.5,
           "over": -105,
           "under": -130,
-          "lastUpdate": "2026-12-30T17:47:29Z"
+          "lastUpdate": "2027-01-02T17:37:28Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 1.5,
           "over": 100,
           "under": -135,
-          "lastUpdate": "2026-12-30T17:47:47Z"
+          "lastUpdate": "2027-01-02T17:37:28Z"
         }
       }
     },
@@ -73,25 +73,25 @@
       "sport": "NHL",
       "market": "player_assists",
       "stat": "AST",
-      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "eventId": "24d63aab529a18d41b492f81eb361a90",
       "awayTeam": "Edmonton Oilers",
-      "homeTeam": "Boston Bruins",
-      "commenceTime": "2026-12-31T00:40:00Z",
-      "fetchedAt": "2026-12-30T17:48:10.959Z",
+      "homeTeam": "Detroit Red Wings",
+      "commenceTime": "2027-01-02T20:30:00Z",
+      "fetchedAt": "2027-01-02T17:37:33.180Z",
       "books": {
         "DK": {
           "bookTitle": "DraftKings",
           "line": 0.5,
-          "over": -170,
+          "over": -175,
           "under": 125,
-          "lastUpdate": "2026-12-30T17:47:29Z"
+          "lastUpdate": "2027-01-02T17:37:28Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
           "line": 0.5,
           "over": -155,
           "under": 115,
-          "lastUpdate": "2026-12-30T17:47:47Z"
+          "lastUpdate": "2027-01-02T17:37:28Z"
         }
       }
     },
@@ -120,90 +120,6 @@
           "over": 135,
           "under": -185,
           "lastUpdate": "2027-01-01T17:40:04Z"
-        }
-      }
-    },
-    "giannis-mia": {
-      "id": "giannis-mia",
-      "player": "Giannis Antetokounmpo",
-      "sport": "NBA",
-      "market": "player_points",
-      "stat": "PTS",
-      "eventId": "b219621a6cfcc507d0aaf8290c2600e0",
-      "awayTeam": "Miami Heat",
-      "homeTeam": "Dallas Mavericks",
-      "commenceTime": "2026-12-30T01:10:00Z",
-      "fetchedAt": "2026-12-29T17:50:15.813Z",
-      "books": {
-        "FD": {
-          "bookTitle": "FanDuel",
-          "line": 26.5,
-          "over": 102,
-          "under": -136,
-          "lastUpdate": "2026-12-29T17:49:58Z"
-        },
-        "BR": {
-          "bookTitle": "BetRivers",
-          "line": 26.5,
-          "over": -108,
-          "under": -127,
-          "lastUpdate": "2026-12-29T17:49:25Z"
-        },
-        "DK": {
-          "bookTitle": "DraftKings",
-          "line": 26.5,
-          "over": -104,
-          "under": -123,
-          "lastUpdate": "2026-12-29T17:49:34Z"
-        },
-        "MGM": {
-          "bookTitle": "BetMGM",
-          "line": 25.5,
-          "over": -120,
-          "under": -110,
-          "lastUpdate": "2026-12-29T17:49:15Z"
-        }
-      }
-    },
-    "cooper-flagg-dal": {
-      "id": "cooper-flagg-dal",
-      "player": "Cooper Flagg",
-      "sport": "NBA",
-      "market": "player_points_rebounds_assists",
-      "stat": "PRA",
-      "eventId": "b219621a6cfcc507d0aaf8290c2600e0",
-      "awayTeam": "Miami Heat",
-      "homeTeam": "Dallas Mavericks",
-      "commenceTime": "2026-12-30T01:10:00Z",
-      "fetchedAt": "2026-12-29T17:50:15.813Z",
-      "books": {
-        "FD": {
-          "bookTitle": "FanDuel",
-          "line": 47.5,
-          "over": -106,
-          "under": -125,
-          "lastUpdate": "2026-12-29T17:49:58Z"
-        },
-        "BR": {
-          "bookTitle": "BetRivers",
-          "line": 46.5,
-          "over": -124,
-          "under": -109,
-          "lastUpdate": "2026-12-29T17:49:25Z"
-        },
-        "DK": {
-          "bookTitle": "DraftKings",
-          "line": 47.5,
-          "over": -107,
-          "under": -123,
-          "lastUpdate": "2026-12-29T17:49:34Z"
-        },
-        "MGM": {
-          "bookTitle": "BetMGM",
-          "line": 45.5,
-          "over": -125,
-          "under": -105,
-          "lastUpdate": "2026-12-29T17:49:15Z"
         }
       }
     },
@@ -248,39 +164,39 @@
       "sport": "NBA",
       "market": "player_points_rebounds_assists",
       "stat": "PRA",
-      "eventId": "ca33b55d99e905c3ed048ef900ce25c4",
-      "awayTeam": "Denver Nuggets",
-      "homeTeam": "Minnesota Timberwolves",
-      "commenceTime": "2026-12-31T21:10:00Z",
-      "fetchedAt": "2026-12-31T17:49:47.551Z",
+      "eventId": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "awayTeam": "New York Knicks",
+      "homeTeam": "Denver Nuggets",
+      "commenceTime": "2027-01-02T22:10:00Z",
+      "fetchedAt": "2027-01-02T17:37:33.180Z",
       "books": {
         "FD": {
           "bookTitle": "FanDuel",
-          "line": 46.5,
-          "over": -106,
-          "under": -120,
-          "lastUpdate": "2026-12-31T17:49:04Z"
-        },
-        "DK": {
-          "bookTitle": "DraftKings",
-          "line": 46.5,
-          "over": -117,
-          "under": -113,
-          "lastUpdate": "2026-12-31T17:49:46Z"
+          "line": 42.5,
+          "over": -118,
+          "under": -112,
+          "lastUpdate": "2027-01-02T17:37:18Z"
         },
         "BR": {
           "bookTitle": "BetRivers",
-          "line": 46.5,
-          "over": -109,
-          "under": -124,
-          "lastUpdate": "2026-12-31T17:49:39Z"
+          "line": 43.5,
+          "over": -117,
+          "under": -115,
+          "lastUpdate": "2027-01-02T17:37:30Z"
+        },
+        "DK": {
+          "bookTitle": "DraftKings",
+          "line": 43.5,
+          "over": -114,
+          "under": -115,
+          "lastUpdate": "2027-01-02T17:37:09Z"
         },
         "MGM": {
           "bookTitle": "BetMGM",
-          "line": 45.5,
+          "line": 42.5,
           "over": -120,
           "under": -110,
-          "lastUpdate": "2026-12-31T17:49:33Z"
+          "lastUpdate": "2027-01-02T17:36:29Z"
         }
       }
     }
