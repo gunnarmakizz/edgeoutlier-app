@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-02T17:24:56.499Z",
+  "updatedAt": "2027-01-02T17:56:56.460Z",
   "counts": {
     "NFL": 16,
     "NBA": 10,
@@ -45,7 +45,7 @@
       "statusText": "1/2 - 1:00 PM EST",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -155 · O/U 6.5",
+      "odds": "FLA -166 · O/U 6.5",
       "away": {
         "code": "MTL",
         "name": "Montreal Canadiens",
@@ -72,7 +72,7 @@
       "statusText": "1/2 - 3:30 PM EST",
       "venue": "Little Caesars Arena",
       "broadcast": "ESPN+",
-      "odds": "EDM -142 · O/U 5.5",
+      "odds": "EDM -135 · O/U 5.5",
       "away": {
         "code": "EDM",
         "name": "Edmonton Oilers",
@@ -261,7 +261,7 @@
       "statusText": "1/2 - 7:00 PM EST",
       "venue": "Lenovo Center",
       "broadcast": "ESPN+",
-      "odds": "CAR -375 · O/U 6.5",
+      "odds": "CAR -345 · O/U 6.5",
       "away": {
         "code": "NSH",
         "name": "Nashville Predators",
@@ -369,7 +369,7 @@
       "statusText": "1/2 - 7:00 PM EST",
       "venue": "SAP Center at San Jose",
       "broadcast": "ESPN+",
-      "odds": "TOR -148 · O/U 6.5",
+      "odds": "TOR -155 · O/U 6.5",
       "away": {
         "code": "TOR",
         "name": "Toronto Maple Leafs",
@@ -450,7 +450,7 @@
       "statusText": "1/2 - 8:00 PM EST",
       "venue": "United Center",
       "broadcast": "NBA League Pass",
-      "odds": "LAL -7.5 · O/U 231.5",
+      "odds": "LAL -7.5 · O/U 230.5",
       "away": {
         "code": "LAL",
         "name": "Los Angeles Lakers",
@@ -639,7 +639,7 @@
       "statusText": "1/2 - 10:00 PM EST",
       "venue": "Delta Center",
       "broadcast": "ESPN+",
-      "odds": "UTAH -340 · O/U 6.5",
+      "odds": "UTAH -305 · O/U 6.5",
       "away": {
         "code": "VAN",
         "name": "Vancouver Canucks",
