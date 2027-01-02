@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-02T16:35:20.027Z",
+  "updatedAt": "2027-01-02T17:24:56.499Z",
   "counts": {
     "NFL": 16,
     "NBA": 10,
@@ -45,7 +45,7 @@
       "statusText": "1/2 - 1:00 PM EST",
       "venue": "Amerant Bank Arena",
       "broadcast": "ESPN+",
-      "odds": "FLA -142 · O/U 6.5",
+      "odds": "FLA -155 · O/U 6.5",
       "away": {
         "code": "MTL",
         "name": "Montreal Canadiens",
@@ -126,7 +126,7 @@
       "statusText": "1/2 - 5:00 PM EST",
       "venue": "Ball Arena",
       "broadcast": "NBA TV",
-      "odds": "DEN -3.5 · O/U 226.5",
+      "odds": "DEN -3.5 · O/U 225.5",
       "away": {
         "code": "NY",
         "name": "New York Knicks",
@@ -207,7 +207,7 @@
       "statusText": "1/2 - 7:00 PM EST",
       "venue": "Benchmark International Arena",
       "broadcast": "ESPN+",
-      "odds": "TB -115 · O/U 6.5",
+      "odds": "TB -118 · O/U 6.5",
       "away": {
         "code": "BUF",
         "name": "Buffalo Sabres",
@@ -477,7 +477,7 @@
       "statusText": "1/2 - 8:00 PM EST",
       "venue": "Paycom Center",
       "broadcast": "NBA League Pass",
-      "odds": "OKC -12.5 · O/U 228.5",
+      "odds": "OKC -12.5 · O/U 227.5",
       "away": {
         "code": "UTAH",
         "name": "Utah Jazz",
@@ -504,7 +504,7 @@
       "statusText": "1/2 - 8:00 PM EST",
       "venue": "American Airlines Center",
       "broadcast": "ESPN+",
-      "odds": "DAL -278 · O/U 5.5",
+      "odds": "DAL -265 · O/U 5.5",
       "away": {
         "code": "CHI",
         "name": "Chicago Blackhawks",
@@ -531,7 +531,7 @@
       "statusText": "1/2 - 8:30 PM EST",
       "venue": "Chase Center",
       "broadcast": "NBA League Pass",
-      "odds": "GS -7.5 · O/U 225.5",
+      "odds": "GS -7.5 · O/U 227.5",
       "away": {
         "code": "BKN",
         "name": "Brooklyn Nets",
@@ -558,7 +558,7 @@
       "statusText": "1/2 - 9:00 PM EST",
       "venue": "Mortgage Matchup Center",
       "broadcast": "NBA League Pass",
-      "odds": "PHX -13.5 · O/U 225.5",
+      "odds": "PHX -12.5 · O/U 225.5",
       "away": {
         "code": "SAC",
         "name": "Sacramento Kings",
@@ -612,7 +612,7 @@
       "statusText": "1/2 - 10:00 PM EST",
       "venue": "Moda Center",
       "broadcast": "NBA TV",
-      "odds": "BOS -1.5 · O/U 222.5",
+      "odds": "BOS -1.5 · O/U 223.5",
       "away": {
         "code": "BOS",
         "name": "Boston Celtics",
@@ -936,7 +936,7 @@
       "statusText": "1/3 - 4:05 PM EST",
       "venue": "State Farm Stadium",
       "broadcast": "CBS",
-      "odds": "LV -4.5 · O/U 46.5",
+      "odds": "LV -4.5 · O/U 45.5",
       "away": {
         "code": "LV",
         "name": "Las Vegas Raiders",
