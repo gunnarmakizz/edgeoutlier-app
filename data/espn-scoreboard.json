@@ -1,6 +1,6 @@
 {
   "source": "espn-public-scoreboard",
-  "updatedAt": "2027-01-02T01:49:44.450Z",
+  "updatedAt": "2027-01-02T02:40:28.944Z",
   "counts": {
     "NFL": 16,
     "NBA": 6,
@@ -15,7 +15,7 @@
       "date": "2027-01-02T00:30Z",
       "shortName": "ORL @ DET",
       "state": "in",
-      "statusText": "Halftime",
+      "statusText": "7:54 - 4th",
       "venue": "Little Caesars Arena",
       "broadcast": "",
       "odds": "",
@@ -23,7 +23,7 @@
         "code": "ORL",
         "name": "Orlando Magic",
         "shortName": "Magic",
-        "score": 54,
+        "score": 93,
         "record": "18-15",
         "winner": false
       },
@@ -31,7 +31,7 @@
         "code": "DET",
         "name": "Detroit Pistons",
         "shortName": "Pistons",
-        "score": 65,
+        "score": 102,
         "record": "20-13",
         "winner": false
       }
@@ -42,7 +42,7 @@
       "date": "2027-01-02T00:30Z",
       "shortName": "LAC @ TOR",
       "state": "in",
-      "statusText": "Halftime",
+      "statusText": "7:55 - 4th",
       "venue": "Scotiabank Arena",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -50,7 +50,7 @@
         "code": "LAC",
         "name": "LA Clippers",
         "shortName": "Clippers",
-        "score": 47,
+        "score": 79,
         "record": "6-27",
         "winner": false
       },
@@ -58,7 +58,7 @@
         "code": "TOR",
         "name": "Toronto Raptors",
         "shortName": "Raptors",
-        "score": 60,
+        "score": 100,
         "record": "14-19",
         "winner": false
       }
@@ -69,7 +69,7 @@
       "date": "2027-01-02T01:00Z",
       "shortName": "PHI @ MIL",
       "state": "in",
-      "statusText": "8:07 - 2nd",
+      "statusText": "3:06 - 3rd",
       "venue": "Fiserv Forum",
       "broadcast": "NBA League Pass",
       "odds": "",
@@ -77,7 +77,7 @@
         "code": "PHI",
         "name": "Philadelphia 76ers",
         "shortName": "76ers",
-        "score": 33,
+        "score": 76,
         "record": "22-12",
         "winner": false
       },
@@ -85,7 +85,7 @@
         "code": "MIL",
         "name": "Milwaukee Bucks",
         "shortName": "Bucks",
-        "score": 22,
+        "score": 72,
         "record": "5-30",
         "winner": false
       }
@@ -96,7 +96,7 @@
       "date": "2027-01-02T01:30Z",
       "shortName": "DAL @ HOU",
       "state": "in",
-      "statusText": "6:55 - 1st",
+      "statusText": "Halftime",
       "venue": "Toyota Center (Houston)",
       "broadcast": "NBA TV",
       "odds": "",
@@ -104,7 +104,7 @@
         "code": "DAL",
         "name": "Dallas Mavericks",
         "shortName": "Mavericks",
-        "score": 10,
+        "score": 64,
         "record": "20-11",
         "winner": false
       },
@@ -112,7 +112,7 @@
         "code": "HOU",
         "name": "Houston Rockets",
         "shortName": "Rockets",
-        "score": 6,
+        "score": 47,
         "record": "22-11",
         "winner": false
       }
@@ -126,7 +126,7 @@
       "statusText": "1/1 - 9:30 PM EST",
       "venue": "Delta Center",
       "broadcast": "NBA League Pass",
-      "odds": "BOS -8.5 · O/U 223.5",
+      "odds": "BOS -9.5 · O/U 224.5",
       "away": {
         "code": "BOS",
         "name": "Boston Celtics",
